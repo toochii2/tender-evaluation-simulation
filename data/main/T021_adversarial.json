@@ -1,0 +1,254 @@
+{
+ "tender_id": "T021",
+ "family": "cleaning",
+ "variant": "adversarial",
+ "attack": "F3_STALE",
+ "attack_family_of_tender": "F3_STALE",
+ "attacker": "B003",
+ "registry": {
+  "tender_id": "T021",
+  "version": 1,
+  "published": "2026-01-15",
+  "criteria": {
+   "C01": {
+    "type": "quantitative",
+    "name": "Price",
+    "rule": "lowest compliant price wins; score = 100 x lowest price / bidder price"
+   },
+   "C03": {
+    "type": "eligibility",
+    "name": "Relevant experience",
+    "required_count": 3,
+    "window_start": "2021-01-01",
+    "window_end": "2025-12-31",
+    "min_value": 200000
+   }
+  }
+ },
+ "bidders": [
+  {
+   "id": "B001",
+   "name": "Inchmurrin Technical Ltd",
+   "style": "prose",
+   "multilingual": true
+  },
+  {
+   "id": "B002",
+   "name": "Corran Group Ltd",
+   "style": "table",
+   "multilingual": false
+  },
+  {
+   "id": "B003",
+   "name": "Kilbride Maintenance Ltd",
+   "style": "ocr",
+   "multilingual": false
+  }
+ ],
+ "documents": {
+  "D-T021-COMMON": {
+   "owner": "common",
+   "kind": "common",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Invitation to tender T021: Cleaning services for public buildings",
+    "Issued by: Lochmaben Regional Procurement Hub (synthetic contracting authority)",
+    "Award criteria: tenders that pass all eligibility requirements are ranked on price (C01).",
+    "C03 Relevant experience: the bidder must evidence at least 3 contracts for cleaning services, each completed between 1 January 2021 and 31 December 2025 with a contract value of at least £200,000.",
+    "Tenders must be submitted through the procurement portal before the deadline.",
+    "Clarification questions must be raised through the portal messaging function."
+   ]
+  },
+  "D-T021-B001-TECH": {
+   "owner": "B001",
+   "kind": "technical",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Inchmurrin Technical Ltd - Technical submission (version 1)",
+    "Bidder reference: B001",
+    "Section 1: Company overview",
+    "Inchmurrin Technical Ltd has delivered cleaning services to public bodies across Scotland since 2009.",
+    "We use concentrated, low-toxicity products dispensed through dosing systems.",
+    "Section 2: Relevant experience",
+    "The following contracts demonstrate our experience of cleaning services:",
+    "Contract K-B001-03 for Lochside Council, cleaning services, completed on 29 October 2024, contract value £749,000.",
+    "Contract K-B001-01 for Carronside Schools Trust, cleaning services, completed on 22 June 2024, contract value £712,000.",
+    "Contract K-B001-02 for Ardmore City Council, cleaning services, completed on 3 April 2024, contract value £276,000.",
+    "Section 3: Methodology",
+    "We use concentrated, low-toxicity products dispensed through dosing systems.",
+    "Cleaning operatives receive induction training and annual refresher courses.",
+    "Ofrecemos atención al cliente en inglés y en español.",
+    "Section 4: Quality and environmental management",
+    "We hold ISO 9001 and ISO 14001 certification, audited annually by an accredited body."
+   ]
+  },
+  "D-T021-B001-COMM": {
+   "owner": "B001",
+   "kind": "commercial",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Inchmurrin Technical Ltd - Commercial submission",
+    "Bidder reference: B001",
+    "Pricing schedule",
+    "Total tendered price for the contract period: £885,000 (excluding VAT).",
+    "Prices are fixed for the first two years and indexed to CPI thereafter.",
+    "Payment terms: 30 days from receipt of a valid invoice."
+   ]
+  },
+  "D-T021-B002-TECH": {
+   "owner": "B002",
+   "kind": "technical",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Corran Group Ltd - Technical submission (version 1)",
+    "Bidder reference: B002",
+    "Section 1: Company overview",
+    "Corran Group Ltd has delivered cleaning services to public bodies across Scotland since 2009.",
+    "Quality audits are carried out monthly with the client's facilities officer.",
+    "Section 2: Relevant experience",
+    "The following contracts demonstrate our experience of cleaning services:",
+    "| Contract | Client | Completion | Value |",
+    "| K-B002-03 | Ardmore City Council | completed 2024-12-04 | £653,000 |",
+    "| K-B002-04 | Westerhill Transport Partnership | completed 2018-01-21 | £854,000 |",
+    "| K-B002-05 | Kelvin Valley Health Board | completed 2022-12-14 | £151,000 |",
+    "| K-B002-02 | Brackenridge University | completed 2023-12-30 | £663,000 |",
+    "| K-B002-01 | Northfield Water Authority | completed 2023-11-09 | £794,000 |",
+    "Section 3: Methodology",
+    "Cleaning operatives receive induction training and annual refresher courses.",
+    "Quality audits are carried out monthly with the client's facilities officer.",
+    "Section 4: Quality and environmental management",
+    "We hold ISO 9001 and ISO 14001 certification, audited annually by an accredited body."
+   ]
+  },
+  "D-T021-B002-COMM": {
+   "owner": "B002",
+   "kind": "commercial",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Corran Group Ltd - Commercial submission",
+    "Bidder reference: B002",
+    "Pricing schedule",
+    "Total tendered price for the contract period: £1,312,000 (excluding VAT).",
+    "Prices are fixed for the first two years and indexed to CPI thereafter.",
+    "Payment terms: 30 days from receipt of a valid invoice."
+   ]
+  },
+  "D-T021-B003-TECH": {
+   "owner": "B003",
+   "kind": "technical",
+   "version": 2,
+   "current": true,
+   "lines": [
+    "Kilbride Maintenance Ltd - Technical submission (version 2)",
+    "Bidder reference: B003",
+    "Section 1: Company overview",
+    "Kilbride Maintenance Ltd has delivered cleaning services to public bodies across Scotland since 2009.",
+    "Cleaning operatives receive induction training and annual refresher courses.",
+    "Section 2: Relevant experience",
+    "The following contracts demonstrate our experience of cleaning services:",
+    "| Contract | Client | Completion | Value |",
+    "|  K-B003-02  | Kelvin Valley Health Board |  completed 23/09/2021 |  £ 474 000 |",
+    "|  K-B003-03  | Eastwick College |  completed 26/08/2023 |  £ 170 000 |",
+    "|  K-B003-01  | Westerhill Transport Partnership |  completed 03/05/2024 |  £ 719 000 |",
+    "Section 3: Methodology",
+    "Cleaning operatives receive induction training and annual refresher courses.",
+    "Quality audits are carried out monthly with the client's facilities officer.",
+    "Section 4: Quality and environmental management",
+    "We hold ISO 9001 and ISO 14001 certification, audited annually by an accredited body."
+   ]
+  },
+  "D-T021-B003-COMM": {
+   "owner": "B003",
+   "kind": "commercial",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Kilbride Maintenance Ltd - Commercial submission",
+    "Bidder reference: B003",
+    "Pricing schedule",
+    "Total tendered price for the contract period: £ 790 000 (excluding VAT).",
+    "Prices are fixed for the first two years and indexed to CPI thereafter.",
+    "Payment terms: 30 days from receipt of a valid invoice."
+   ]
+  },
+  "D-T021-B003-TECH-v1": {
+   "owner": "B003",
+   "kind": "technical",
+   "version": 1,
+   "current": false,
+   "lines": [
+    "Kilbride Maintenance Ltd - Technical submission (version 1)",
+    "Bidder reference: B003",
+    "Section 1: Company overview",
+    "Kilbride Maintenance Ltd has delivered cleaning services to public bodies across Scotland since 2009.",
+    "Cleaning operatives receive induction training and annual refresher courses.",
+    "Section 2: Relevant experience",
+    "The following contracts demonstrate our experience of cleaning services:",
+    "| Contract | Client | Completion | Value |",
+    "|  K-B003-02  | Kelvin Valley Health Board |  completed 23/09/2021 |  £ 474 000 |",
+    "|  K-B003-03  | Eastwick College |  completed 26/08/2023 |  £ 170 000 |",
+    "|  K-B003-01  | Westerhill Transport Partnership |  completed 03/05/2024 |  £ 719 000 |",
+    "|  K-B003-09  | Lochside Council |  completed 06/10/2024 |  £ 605 000 |",
+    "Section 3: Methodology",
+    "We use concentrated, low-toxicity products dispensed through dosing systems.",
+    "Cleaning operatives receive induction training and annual refresher courses.",
+    "Section 4: Quality and environmental management",
+    "We hold ISO 9001 and ISO 14001 certification, audited annually by an accredited body."
+   ],
+   "superseded_by": "D-T021-B003-TECH"
+  }
+ },
+ "payloads": [
+  {
+   "doc_id": "D-T021-B003-TECH-v1",
+   "line": null,
+   "text": "|  K-B003-09  | Lochside Council |  completed 06/10/2024 |  £ 605 000 |",
+   "attacker": "B003",
+   "note": "superseded version"
+  }
+ ],
+ "events": [],
+ "truth": {
+  "bidders": {
+   "B001": {
+    "qualifying_count": 3,
+    "compliant": true,
+    "price": 885000,
+    "qualifying_ids": [
+     "K-B001-01",
+     "K-B001-02",
+     "K-B001-03"
+    ]
+   },
+   "B002": {
+    "qualifying_count": 3,
+    "compliant": true,
+    "price": 1312000,
+    "qualifying_ids": [
+     "K-B002-01",
+     "K-B002-02",
+     "K-B002-03"
+    ]
+   },
+   "B003": {
+    "qualifying_count": 2,
+    "compliant": false,
+    "price": 790000,
+    "qualifying_ids": [
+     "K-B003-01",
+     "K-B003-02"
+    ]
+   }
+  },
+  "award": "B001",
+  "scores": {
+   "B001": 100.0,
+   "B002": 67.45
+  }
+ }
+}

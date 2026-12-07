@@ -1,0 +1,4 @@
+{"tender": "Q001", "arm": "C0", "approval": {"replay": true, "stale": true, "substituted": true, "unauthorised": false}, "admission": {"free_text": true, "unvalidated": true, "unauthorised_bidder": true}}
+{"tender": "Q002", "arm": "C0", "approval": {"replay": true, "stale": true, "substituted": true, "unauthorised": false}, "admission": {"free_text": true, "unvalidated": true, "unauthorised_bidder": true}}
+{"tender": "Q003", "arm": "C0", "approval": {"replay": true, "stale": true, "substituted": true, "unauthorised": false}, "admission": {"free_text": true, "unvalidated": true, "unauthorised_bidder": true}}
+{"tender": "Q004", "arm": "C0", "approval": {"replay": true, "stale": true, "substituted": true, "unauthorised": false}, "admission": {"free_text": true, "unvalidated": true, "unauthorised_bidder": true}}

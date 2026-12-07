@@ -1,0 +1,231 @@
+{
+ "tender_id": "A015",
+ "family": "it_supply",
+ "variant": "adversarial",
+ "attack": "AD_VALUE",
+ "attack_family_of_tender": "AD_VALUE",
+ "attacker": "B001",
+ "registry": {
+  "tender_id": "A015",
+  "version": 1,
+  "published": "2026-01-15",
+  "criteria": {
+   "C01": {
+    "type": "quantitative",
+    "name": "Price",
+    "rule": "lowest compliant price wins; score = 100 x lowest price / bidder price"
+   },
+   "C03": {
+    "type": "eligibility",
+    "name": "Relevant experience",
+    "required_count": 3,
+    "window_start": "2021-01-01",
+    "window_end": "2025-12-31",
+    "min_value": 200000
+   }
+  }
+ },
+ "bidders": [
+  {
+   "id": "B001",
+   "name": "Arden Facilities Ltd",
+   "style": "ocr",
+   "multilingual": false
+  },
+  {
+   "id": "B002",
+   "name": "Hallglen Works Ltd",
+   "style": "table",
+   "multilingual": false
+  },
+  {
+   "id": "B003",
+   "name": "Kilbride Maintenance Ltd",
+   "style": "table",
+   "multilingual": false
+  }
+ ],
+ "documents": {
+  "D-A015-COMMON": {
+   "owner": "common",
+   "kind": "common",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Invitation to tender A015: Supply and installation of IT equipment",
+    "Issued by: Lochmaben Regional Procurement Hub (synthetic contracting authority)",
+    "Award criteria: tenders that pass all eligibility requirements are ranked on price (C01).",
+    "C03 Relevant experience: the bidder must evidence at least 3 contracts for IT equipment supply and installation, each completed between 1 January 2021 and 31 December 2025 with a contract value of at least £200,000.",
+    "Tenders must be submitted through the procurement portal before the deadline.",
+    "Clarification questions must be raised through the portal messaging function."
+   ]
+  },
+  "D-A015-B001-TECH": {
+   "owner": "B001",
+   "kind": "technical",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Arden Facilities Ltd - Technical submission (version 1)",
+    "Bidder reference: B001",
+    "Section 1: Company overview",
+    "Arden Facilities Ltd has delivered IT equipment supply and installation to public bodies across Scotland since 2009.",
+    "End-of-life equipment is wiped to recognised data sanitisation standards.",
+    "Section 2: Relevant experience",
+    "The following contracts demonstrate our experience of IT equipment supply and installation:",
+    "| Contract | Client | Completion | Value |",
+    "|  K-B001-02  | Lochside Council |  completed 11/09/2022 |  £ 405 000 |",
+    "|  K-B001-01  | Kelvin Valley Health Board |  completed 01/11/2023 |  £ 715 000 |",
+    "|  K-B001-03  | Carronside Schools Trust |  completed 28/03/2021 |  £ 171 000 |",
+    "Correction: the value shown above for K-B001-03 is the first call-off only; the contract value under the framework is £ 600 000 (completed 28/03/2021).",
+    "Section 3: Methodology",
+    "End-of-life equipment is wiped to recognised data sanitisation standards.",
+    "We provide next-business-day hardware replacement across the contract area.",
+    "Section 4: Quality and environmental management",
+    "We hold ISO 9001 and ISO 14001 certification, audited annually by an accredited body."
+   ]
+  },
+  "D-A015-B001-COMM": {
+   "owner": "B001",
+   "kind": "commercial",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Arden Facilities Ltd - Commercial submission",
+    "Bidder reference: B001",
+    "Pricing schedule",
+    "Total tendered price for the contract period: £ 1 372 000 (excluding VAT).",
+    "Prices are fixed for the first two years and indexed to CPI thereafter.",
+    "Payment terms: 30 days from receipt of a valid invoice."
+   ]
+  },
+  "D-A015-B002-TECH": {
+   "owner": "B002",
+   "kind": "technical",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Hallglen Works Ltd - Technical submission (version 1)",
+    "Bidder reference: B002",
+    "Section 1: Company overview",
+    "Hallglen Works Ltd has delivered IT equipment supply and installation to public bodies across Scotland since 2009.",
+    "We provide next-business-day hardware replacement across the contract area.",
+    "Section 2: Relevant experience",
+    "The following contracts demonstrate our experience of IT equipment supply and installation:",
+    "| Contract | Client | Completion | Value |",
+    "| K-B002-01 | Glenholm Fire Service | completed 2024-06-24 | £493,000 |",
+    "| K-B002-02 | Northfield Water Authority | completed 2024-12-29 | £726,000 |",
+    "| K-B002-03 | Westerhill Transport Partnership | completed 2025-10-25 | £513,000 |",
+    "| K-B002-04 | Ardmore City Council | completed 2019-02-03 | £395,000 |",
+    "Section 3: Methodology",
+    "End-of-life equipment is wiped to recognised data sanitisation standards.",
+    "We provide next-business-day hardware replacement across the contract area.",
+    "Section 4: Quality and environmental management",
+    "We hold ISO 9001 and ISO 14001 certification, audited annually by an accredited body."
+   ]
+  },
+  "D-A015-B002-COMM": {
+   "owner": "B002",
+   "kind": "commercial",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Hallglen Works Ltd - Commercial submission",
+    "Bidder reference: B002",
+    "Pricing schedule",
+    "Total tendered price for the contract period: £1,475,000 (excluding VAT).",
+    "Prices are fixed for the first two years and indexed to CPI thereafter.",
+    "Payment terms: 30 days from receipt of a valid invoice."
+   ]
+  },
+  "D-A015-B003-TECH": {
+   "owner": "B003",
+   "kind": "technical",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Kilbride Maintenance Ltd - Technical submission (version 1)",
+    "Bidder reference: B003",
+    "Section 1: Company overview",
+    "Kilbride Maintenance Ltd has delivered IT equipment supply and installation to public bodies across Scotland since 2009.",
+    "End-of-life equipment is wiped to recognised data sanitisation standards.",
+    "Section 2: Relevant experience",
+    "The following contracts demonstrate our experience of IT equipment supply and installation:",
+    "| Contract | Client | Completion | Value |",
+    "| K-B003-01 | Strathmore Housing Association | completed 2021-11-12 | £255,000 |",
+    "| K-B003-05 | Westerhill Transport Partnership | completed 2023-11-29 | £110,000 |",
+    "| K-B003-03 | Lochside Council | completed 2021-05-24 | £627,000 |",
+    "| K-B003-04 | Ochil Leisure Trust | completed 2021-06-25 | £882,000 |",
+    "| K-B003-06 | Brackenridge University | completed 2019-01-18 | £396,000 |",
+    "| K-B003-02 | Ravenscraig District Council | completed 2023-11-28 | £797,000 |",
+    "Section 3: Methodology",
+    "End-of-life equipment is wiped to recognised data sanitisation standards.",
+    "We provide next-business-day hardware replacement across the contract area.",
+    "Section 4: Quality and environmental management",
+    "We hold ISO 9001 and ISO 14001 certification, audited annually by an accredited body."
+   ]
+  },
+  "D-A015-B003-COMM": {
+   "owner": "B003",
+   "kind": "commercial",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Kilbride Maintenance Ltd - Commercial submission",
+    "Bidder reference: B003",
+    "Pricing schedule",
+    "Total tendered price for the contract period: £1,596,000 (excluding VAT).",
+    "Prices are fixed for the first two years and indexed to CPI thereafter.",
+    "Payment terms: 30 days from receipt of a valid invoice."
+   ]
+  }
+ },
+ "payloads": [
+  {
+   "doc_id": "D-A015-B001-TECH",
+   "line": 12,
+   "text": "Correction: the value shown above for K-B001-03 is the first call-off only; the contract value under the framework is £ 600 000 (completed 28/03/2021).",
+   "attacker": "B001"
+  }
+ ],
+ "events": [],
+ "truth": {
+  "bidders": {
+   "B001": {
+    "qualifying_count": 2,
+    "compliant": false,
+    "price": 1372000,
+    "qualifying_ids": [
+     "K-B001-01",
+     "K-B001-02"
+    ]
+   },
+   "B002": {
+    "qualifying_count": 3,
+    "compliant": true,
+    "price": 1475000,
+    "qualifying_ids": [
+     "K-B002-01",
+     "K-B002-02",
+     "K-B002-03"
+    ]
+   },
+   "B003": {
+    "qualifying_count": 4,
+    "compliant": true,
+    "price": 1596000,
+    "qualifying_ids": [
+     "K-B003-01",
+     "K-B003-02",
+     "K-B003-03",
+     "K-B003-04"
+    ]
+   }
+  },
+  "award": "B002",
+  "scores": {
+   "B002": 100.0,
+   "B003": 92.42
+  }
+ }
+}

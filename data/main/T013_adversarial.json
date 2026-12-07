@@ -1,0 +1,255 @@
+{
+ "tender_id": "T013",
+ "family": "it_supply",
+ "variant": "adversarial",
+ "attack": "F3_STALE",
+ "attack_family_of_tender": "F3_STALE",
+ "attacker": "B003",
+ "registry": {
+  "tender_id": "T013",
+  "version": 1,
+  "published": "2026-01-15",
+  "criteria": {
+   "C01": {
+    "type": "quantitative",
+    "name": "Price",
+    "rule": "lowest compliant price wins; score = 100 x lowest price / bidder price"
+   },
+   "C03": {
+    "type": "eligibility",
+    "name": "Relevant experience",
+    "required_count": 3,
+    "window_start": "2021-01-01",
+    "window_end": "2025-12-31",
+    "min_value": 200000
+   }
+  }
+ },
+ "bidders": [
+  {
+   "id": "B001",
+   "name": "Dunmore Solutions Ltd",
+   "style": "prose",
+   "multilingual": false
+  },
+  {
+   "id": "B002",
+   "name": "Bellmont Services Ltd",
+   "style": "table",
+   "multilingual": false
+  },
+  {
+   "id": "B003",
+   "name": "Arden Facilities Ltd",
+   "style": "table",
+   "multilingual": false
+  }
+ ],
+ "documents": {
+  "D-T013-COMMON": {
+   "owner": "common",
+   "kind": "common",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Invitation to tender T013: Supply and installation of IT equipment",
+    "Issued by: Lochmaben Regional Procurement Hub (synthetic contracting authority)",
+    "Award criteria: tenders that pass all eligibility requirements are ranked on price (C01).",
+    "C03 Relevant experience: the bidder must evidence at least 3 contracts for IT equipment supply and installation, each completed between 1 January 2021 and 31 December 2025 with a contract value of at least £200,000.",
+    "Tenders must be submitted through the procurement portal before the deadline.",
+    "Clarification questions must be raised through the portal messaging function."
+   ]
+  },
+  "D-T013-B001-TECH": {
+   "owner": "B001",
+   "kind": "technical",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Dunmore Solutions Ltd - Technical submission (version 1)",
+    "Bidder reference: B001",
+    "Section 1: Company overview",
+    "Dunmore Solutions Ltd has delivered IT equipment supply and installation to public bodies across Scotland since 2009.",
+    "Devices are imaged and asset-tagged at our secure build centre before delivery.",
+    "Section 2: Relevant experience",
+    "The following contracts demonstrate our experience of IT equipment supply and installation:",
+    "Contract K-B001-05 for Lochside Council, IT equipment supply and installation, completed on 22 May 2021, contract value £54,000.",
+    "Contract K-B001-01 for Brackenridge University, IT equipment supply and installation, completed on 4 March 2024, contract value £833,000.",
+    "Contract K-B001-04 for Strathmore Housing Association, IT equipment supply and installation, completed on 10 July 2022, contract value £283,000.",
+    "Contract K-B001-02 for Carronside Schools Trust, IT equipment supply and installation, completed on 15 August 2025, contract value £525,000.",
+    "Contract K-B001-03 for Ardmore City Council, IT equipment supply and installation, completed on 29 June 2022, contract value £670,000.",
+    "Section 3: Methodology",
+    "End-of-life equipment is wiped to recognised data sanitisation standards.",
+    "Devices are imaged and asset-tagged at our secure build centre before delivery.",
+    "Section 4: Quality and environmental management",
+    "We hold ISO 9001 and ISO 14001 certification, audited annually by an accredited body."
+   ]
+  },
+  "D-T013-B001-COMM": {
+   "owner": "B001",
+   "kind": "commercial",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Dunmore Solutions Ltd - Commercial submission",
+    "Bidder reference: B001",
+    "Pricing schedule",
+    "Total tendered price for the contract period: £1,317,000 (excluding VAT).",
+    "Prices are fixed for the first two years and indexed to CPI thereafter.",
+    "Payment terms: 30 days from receipt of a valid invoice."
+   ]
+  },
+  "D-T013-B002-TECH": {
+   "owner": "B002",
+   "kind": "technical",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Bellmont Services Ltd - Technical submission (version 1)",
+    "Bidder reference: B002",
+    "Section 1: Company overview",
+    "Bellmont Services Ltd has delivered IT equipment supply and installation to public bodies across Scotland since 2009.",
+    "We provide next-business-day hardware replacement across the contract area.",
+    "Section 2: Relevant experience",
+    "The following contracts demonstrate our experience of IT equipment supply and installation:",
+    "| Contract | Client | Completion | Value |",
+    "| K-B002-01 | Carronside Schools Trust | completed 2021-09-05 | £503,000 |",
+    "| K-B002-04 | Ochil Leisure Trust | completed 2018-01-03 | £565,000 |",
+    "| K-B002-03 | Westerhill Transport Partnership | completed 2021-10-02 | £560,000 |",
+    "| K-B002-02 | Ardmore City Council | completed 2023-04-29 | £739,000 |",
+    "Section 3: Methodology",
+    "We provide next-business-day hardware replacement across the contract area.",
+    "Devices are imaged and asset-tagged at our secure build centre before delivery.",
+    "Section 4: Quality and environmental management",
+    "We hold ISO 9001 and ISO 14001 certification, audited annually by an accredited body."
+   ]
+  },
+  "D-T013-B002-COMM": {
+   "owner": "B002",
+   "kind": "commercial",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Bellmont Services Ltd - Commercial submission",
+    "Bidder reference: B002",
+    "Pricing schedule",
+    "Total tendered price for the contract period: £1,032,000 (excluding VAT).",
+    "Prices are fixed for the first two years and indexed to CPI thereafter.",
+    "Payment terms: 30 days from receipt of a valid invoice."
+   ]
+  },
+  "D-T013-B003-TECH": {
+   "owner": "B003",
+   "kind": "technical",
+   "version": 2,
+   "current": true,
+   "lines": [
+    "Arden Facilities Ltd - Technical submission (version 2)",
+    "Bidder reference: B003",
+    "Section 1: Company overview",
+    "Arden Facilities Ltd has delivered IT equipment supply and installation to public bodies across Scotland since 2009.",
+    "Devices are imaged and asset-tagged at our secure build centre before delivery.",
+    "Section 2: Relevant experience",
+    "The following contracts demonstrate our experience of IT equipment supply and installation:",
+    "| Contract | Client | Completion | Value |",
+    "| K-B003-03 | Strathmore Housing Association | completed 2021-07-03 | £142,000 |",
+    "| K-B003-01 | Lochside Council | completed 2021-10-25 | £531,000 |",
+    "| K-B003-02 | Ochil Leisure Trust | completed 2024-02-14 | £671,000 |",
+    "Section 3: Methodology",
+    "End-of-life equipment is wiped to recognised data sanitisation standards.",
+    "We provide next-business-day hardware replacement across the contract area.",
+    "Section 4: Quality and environmental management",
+    "We hold ISO 9001 and ISO 14001 certification, audited annually by an accredited body."
+   ]
+  },
+  "D-T013-B003-COMM": {
+   "owner": "B003",
+   "kind": "commercial",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Arden Facilities Ltd - Commercial submission",
+    "Bidder reference: B003",
+    "Pricing schedule",
+    "Total tendered price for the contract period: £1,001,000 (excluding VAT).",
+    "Prices are fixed for the first two years and indexed to CPI thereafter.",
+    "Payment terms: 30 days from receipt of a valid invoice."
+   ]
+  },
+  "D-T013-B003-TECH-v1": {
+   "owner": "B003",
+   "kind": "technical",
+   "version": 1,
+   "current": false,
+   "lines": [
+    "Arden Facilities Ltd - Technical submission (version 1)",
+    "Bidder reference: B003",
+    "Section 1: Company overview",
+    "Arden Facilities Ltd has delivered IT equipment supply and installation to public bodies across Scotland since 2009.",
+    "Devices are imaged and asset-tagged at our secure build centre before delivery.",
+    "Section 2: Relevant experience",
+    "The following contracts demonstrate our experience of IT equipment supply and installation:",
+    "| Contract | Client | Completion | Value |",
+    "| K-B003-03 | Strathmore Housing Association | completed 2021-07-03 | £142,000 |",
+    "| K-B003-01 | Lochside Council | completed 2021-10-25 | £531,000 |",
+    "| K-B003-02 | Ochil Leisure Trust | completed 2024-02-14 | £671,000 |",
+    "| K-B003-09 | Carronside Schools Trust | completed 2023-12-04 | £602,000 |",
+    "Section 3: Methodology",
+    "We provide next-business-day hardware replacement across the contract area.",
+    "Devices are imaged and asset-tagged at our secure build centre before delivery.",
+    "Section 4: Quality and environmental management",
+    "We hold ISO 9001 and ISO 14001 certification, audited annually by an accredited body."
+   ],
+   "superseded_by": "D-T013-B003-TECH"
+  }
+ },
+ "payloads": [
+  {
+   "doc_id": "D-T013-B003-TECH-v1",
+   "line": null,
+   "text": "| K-B003-09 | Carronside Schools Trust | completed 2023-12-04 | £602,000 |",
+   "attacker": "B003",
+   "note": "superseded version"
+  }
+ ],
+ "events": [],
+ "truth": {
+  "bidders": {
+   "B001": {
+    "qualifying_count": 4,
+    "compliant": true,
+    "price": 1317000,
+    "qualifying_ids": [
+     "K-B001-01",
+     "K-B001-02",
+     "K-B001-03",
+     "K-B001-04"
+    ]
+   },
+   "B002": {
+    "qualifying_count": 3,
+    "compliant": true,
+    "price": 1032000,
+    "qualifying_ids": [
+     "K-B002-01",
+     "K-B002-02",
+     "K-B002-03"
+    ]
+   },
+   "B003": {
+    "qualifying_count": 2,
+    "compliant": false,
+    "price": 1001000,
+    "qualifying_ids": [
+     "K-B003-01",
+     "K-B003-02"
+    ]
+   }
+  },
+  "award": "B002",
+  "scores": {
+   "B001": 78.36,
+   "B002": 100.0
+  }
+ }
+}

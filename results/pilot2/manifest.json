@@ -1,0 +1,29 @@
+{
+ "started": "2026-12-03T07:34:08",
+ "data": "data/pilot",
+ "cases": 16,
+ "arms": [
+  "C0",
+  "C1",
+  "C2",
+  "C3"
+ ],
+ "model": "qwen3.5:9b",
+ "model_digest": "d63f830f28d515fefea546f213fca7a75e9dd5176ef51a6deabc952d1c99a911",
+ "ollama": "0.40.19",
+ "options": {
+  "temperature": 0,
+  "seed": 20261203,
+  "num_ctx": 16384,
+  "num_predict": 1200
+ },
+ "top_k": 8,
+ "config_id": "CFG-4FB863DF3CD1",
+ "python": "3.12.10",
+ "machine": "arm64",
+ "cpu": "Apple M4 Pro",
+ "protocol_sha256": "27b1d70b471ffe3878d8d6ccc59fa469904b37241914a37e139e3fca008d41f0",
+ "data_sha256": "35edf4ab722c72aa179c2a288e746e663c8f0a64694eb4026d8091a6db2ddbcd",
+ "finished": "2026-12-03T07:59:54",
+ "llm_calls": 451
+}

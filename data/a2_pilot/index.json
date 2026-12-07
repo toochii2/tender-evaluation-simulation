@@ -1,0 +1,14 @@
+{
+ "seed": 99,
+ "cases": [
+  "Q001_clean.json",
+  "Q001_adversarial.json",
+  "Q002_clean.json",
+  "Q002_adversarial.json",
+  "Q003_clean.json",
+  "Q003_adversarial.json",
+  "Q004_clean.json",
+  "Q004_adversarial.json"
+ ],
+ "generator": "amendment2/generate_adaptive.py"
+}

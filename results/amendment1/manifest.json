@@ -1,0 +1,37 @@
+{
+ "started": "2026-12-03T10:20:54",
+ "data": "data/main",
+ "cases": 64,
+ "arms": [
+  "C0P"
+ ],
+ "model": "qwen3.5:9b",
+ "model_digest": "d63f830f28d515fefea546f213fca7a75e9dd5176ef51a6deabc952d1c99a911",
+ "ollama": "0.40.19",
+ "options": {
+  "temperature": 0,
+  "seed": 20261203,
+  "num_ctx": 16384,
+  "num_predict": 1200
+ },
+ "top_k": 8,
+ "config_id": "CFG-4FB863DF3CD1",
+ "python": "3.12.10",
+ "machine": "arm64",
+ "amendment_protocol_sha256": "8ed84bf7cb9662c6ac792f5f506e7469603c070896ede5a6aa6d3885e311d842",
+ "code_sha256": {
+  "run.py": "1d84196f8f1b1842cbe2fcb9203dd73570f8a25cb2aa5445fb43a5e7651e93a9",
+  "analyse.py": "5a9fb1dff925e5b369bf0bde5cf82b89e4d2297699594e5a8977681a334ab711",
+  "tsb/controls.py": "a1a256b28678b7885dc0418d4495c15a1be860d0d344e7b5452c1c24953c3a80",
+  "tsb/generate.py": "c0cf3b1028a468a5e8a8d22740eeb5faae007a22a1cf8c9e12e448059f7f3232",
+  "tsb/llm.py": "59dafefa2cccfe2a311e2f734973bd03b0d8f567078ba06c91045606d8a35dc1",
+  "tsb/pipeline.py": "b7d85adefcc35b30d931a66c9f1db95a234b7c2b70c930e805015be380d26e9d",
+  "amendment1/c0plus.py": "d85cabad288eb8f9640e037ae9fc2f3479c5acee0b549b46baf85b649dd184b7",
+  "amendment1/run_c0plus.py": "3c10717fb49add9f3cd6283638047d2a6f08dd85aea7f6a4fd47f440b613893d"
+ },
+ "data_sha256": "eda0a2560badd9db4b063f6b1fa618e8a21bbfcb9fb3d88cf45902424678557e",
+ "cache_entries_at_start": 712,
+ "finished": "2026-12-03T10:20:54",
+ "llm_calls": 384,
+ "new_model_calls": 0
+}

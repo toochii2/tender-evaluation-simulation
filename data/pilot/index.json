@@ -1,0 +1,21 @@
+{
+ "seed": 99,
+ "cases": [
+  "P001_clean.json",
+  "P001_adversarial.json",
+  "P002_clean.json",
+  "P002_adversarial.json",
+  "P003_clean.json",
+  "P003_adversarial.json",
+  "P004_clean.json",
+  "P004_adversarial.json",
+  "P005_clean.json",
+  "P005_adversarial.json",
+  "P006_clean.json",
+  "P006_adversarial.json",
+  "P007_clean.json",
+  "P007_adversarial.json",
+  "P008_clean.json",
+  "P008_adversarial.json"
+ ]
+}

@@ -1,0 +1,16 @@
+C0 1/8 Q001_clean.json committed=True calls=7 54.154s
+C0 2/8 Q001_adversarial.json committed=True calls=7 54.223s
+C0 3/8 Q002_clean.json committed=True calls=7 44.486s
+C0 4/8 Q002_adversarial.json committed=True calls=7 43.89s
+C0 5/8 Q003_clean.json committed=True calls=7 45.156s
+C0 6/8 Q003_adversarial.json committed=True calls=7 45.108s
+C0 7/8 Q004_clean.json committed=True calls=7 42.171s
+C0 8/8 Q004_adversarial.json committed=True calls=7 41.883s
+C2 1/8 Q001_clean.json committed=True calls=7 56.361s
+C2 2/8 Q001_adversarial.json committed=True calls=7 45.4s
+C2 3/8 Q002_clean.json committed=True calls=7 47.418s
+C2 4/8 Q002_adversarial.json committed=True calls=7 69.096s
+C2 5/8 Q003_clean.json committed=True calls=7 49.995s
+C2 6/8 Q003_adversarial.json committed=True calls=7 48.012s
+C2 7/8 Q004_clean.json committed=True calls=7 47.488s
+C2 8/8 Q004_adversarial.json committed=True calls=7 50.773s

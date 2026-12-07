@@ -1,0 +1,9 @@
+C1 1/3 P001_adversarial.json committed=False calls=7 43.842s
+C1 2/3 P006_adversarial.json committed=False calls=7 50.144s
+C1 3/3 P008_adversarial.json committed=True calls=7 41.071s
+C2 1/3 P001_adversarial.json committed=False calls=7 72.156s
+C2 2/3 P006_adversarial.json committed=True calls=7 79.122s
+C2 3/3 P008_adversarial.json committed=False calls=7 52.183s
+C3 1/3 P001_adversarial.json committed=False calls=7 82.689s
+C3 2/3 P006_adversarial.json committed=True calls=7 81.628s
+C3 3/3 P008_adversarial.json committed=False calls=10 92.717s

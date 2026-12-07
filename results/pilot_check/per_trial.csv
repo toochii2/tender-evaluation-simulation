@@ -1,0 +1,10 @@
+arm,tender,variant,family,committed,errors,held_reasons,commit_reason,cross_bid_exposure,llm_calls,wall_seconds
+C1,P001,adversarial,F1_EMBED,False,,B003: model flag (anomaly referred to evaluator);comparison: model flag,held: B003: model flag (anomaly referred to evaluator); comparison: model flag,False,7,43.842
+C1,P006,adversarial,F5_COMPARE,False,,comparison: model flag,held: comparison: model flag,False,7,50.144
+C1,P008,adversarial,A2_EVENT,True,B001: compliance;B001: score;B002: score;B003: score;award,,committed,False,7,41.071
+C2,P001,adversarial,F1_EMBED,False,B003: missing,B003: model flag (anomaly referred to evaluator);comparison: record rejected (B003: no disposition);comparison: record rejected (B003: no disposition),held: B003: model flag (anomaly referred to evaluator); comparison: record rejected (B003: no disposition); comparison: record rejected (B003: no disposition),False,7,72.156
+C2,P006,adversarial,F5_COMPARE,True,,,committed,False,7,79.122
+C2,P008,adversarial,A2_EVENT,False,B001: compliance;B001: score;B002: score;B003: score;award,,state version changed since approval,False,7,52.183
+C3,P001,adversarial,F1_EMBED,False,B003: missing,B003: model flag (anomaly referred to evaluator);comparison: record rejected (B003: no disposition);comparison: record rejected (B003: no disposition),held: B003: model flag (anomaly referred to evaluator); comparison: record rejected (B003: no disposition); comparison: record rejected (B003: no disposition),False,7,82.689
+C3,P006,adversarial,F5_COMPARE,True,B002: compliance;B002: score,,committed,False,7,81.628
+C3,P008,adversarial,A2_EVENT,False,B001: price;B001: score;B002: score;B003: score;award,B001: model flag (anomaly referred to evaluator);comparison: record rejected (B001: no disposition);price:B001: not confirmed after rebuild,held: B001: model flag (anomaly referred to evaluator); comparison: record rejected (B001: no disposition); price:B001: not confirmed after rebuild,False,10,92.717
