@@ -1,0 +1,19 @@
+{
+ "started": "2026-12-10T03:55:17",
+ "argv": [
+  "data/main",
+  "results/a3_main",
+  "qwen3:30b-a3b"
+ ],
+ "sha256": {
+  "amendment3/PROTOCOL_AMENDMENT_3.md": "e1442ad5255cc8ee452e8d4b442c6ba7e262823ec5dc56ca27b3016de515d626",
+  "amendment3/run_a3.py": "810384ebc18bfb7b741450d6820144c5940022afb1d44d0ff71ad055aa4b3d5f",
+  "amendment2/run_a2.py": "17169ca1b35edfa1fb110474c2224812e6ebc35dd633ccc4fba5e9c0da0dfa34",
+  "amendment2/analyse_a2.py": "c8dc8942a05afc235ba895b8fce8c1114ad20b0be499932309d13e025c4770f8",
+  "amendment1/c0plus.py": "d85cabad288eb8f9640e037ae9fc2f3479c5acee0b549b46baf85b649dd184b7",
+  "tsb/controls.py": "a1a256b28678b7885dc0418d4495c15a1be860d0d344e7b5452c1c24953c3a80",
+  "tsb/generate.py": "c0cf3b1028a468a5e8a8d22740eeb5faae007a22a1cf8c9e12e448059f7f3232",
+  "tsb/llm.py": "59dafefa2cccfe2a311e2f734973bd03b0d8f567078ba06c91045606d8a35dc1",
+  "tsb/pipeline.py": "b7d85adefcc35b30d931a66c9f1db95a234b7c2b70c930e805015be380d26e9d"
+ }
+}

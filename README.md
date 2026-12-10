@@ -19,8 +19,8 @@ The model never decides: in C1 to C3 it proposes extractions, which deterministi
 ## Requirements
 
 - Python 3.12; standard library only (`pytest` for the tests)
-- [Ollama](https://ollama.com) 0.40.19 with `qwen3.5:9b`; `gemma3:12b` for amendment 2. Model digests are in each run's `manifest.json`.
-- The recorded runs used an Apple M4 Pro with 24 GB of memory.
+- [Ollama](https://ollama.com) 0.40.19 or later with `qwen3.5:9b`; `gemma3:12b` for amendment 2; `qwen3:30b-a3b` for amendment 3; `kimi-k3.1-pro:cloud` for amendment 4 (served by Ollama's cloud service, which needs an Ollama account with cloud access). Model digests and Ollama versions are in each run's `manifest.json`.
+- The recorded runs used an Apple M4 Pro with 24 GB of memory. The amendment 3 study runs were built on that computer and served by a second computer (NVIDIA RTX 4080 Laptop GPU, 94 GB of memory) through `amendment3/forward_ollama.py`, as recorded in the amendment 3 protocol.
 
 ## Layout
 
@@ -35,11 +35,15 @@ The model never decides: in C1 to C3 it proposes extractions, which deterministi
 | `PROTOCOL.md` | Evaluation protocol as frozen before the main run, with deviations and post hoc analyses appended |
 | `amendment1/` | Protocol and code for the competent baseline C0+ |
 | `amendment2/` | Protocol and code for the adaptive attacks and the second model |
+| `amendment3/` | Protocol and code for the third model, Qwen3 30B-A3B, with the request forwarder and the prompt and hash checks used when the runs moved to a second computer |
+| `amendment4/` | Protocol and code for the fourth model, Kimi K3.1 Pro, through Ollama's cloud service |
 | `data/main/` | The 64 main cases (32 tenders, clean and adversarial), with ground truth in the `truth` field |
 | `data/a2_main/` | The 64 adaptive cases of amendment 2 |
 | `data/pilot/`, `data/smoke/`, `data/pilot_check/`, `data/a2_pilot/` | Pilot and smoke-test cases used before freezing; not analysed |
-| `results/main/`, `results/amendment1/`, `results/a2_*/` | Per-trial logs, every prompt and raw model output (`llm_calls.jsonl`), response caches, SQLite decision stores with audit tables, manifests and summaries |
+| `results/main/`, `results/amendment1/`, `results/a2_*/`, `results/a3_main/`, `results/a3_adaptive/`, `results/a4_main/`, `results/a4_adaptive/` | Per-trial logs, every prompt and raw model output (`llm_calls.jsonl`), response caches, SQLite decision stores with audit tables, manifests and summaries |
 | `results/pilot*/`, `results/smoke/`, `results/a2_pilot_*/` | Pilot runs, including the three refinement rounds of the adaptive payloads |
+| `results/a3_check/`, `results/a3_check_asus/`, `results/a4_check/` | Harness checks for amendments 3 and 4 on the pilot cases (on the study computer and on the second computer for amendment 3); not analysed |
+| `results/a3_main_stopped_1/` | The first amendment 3 start on the study computer, stopped after 9 trials; not analysed |
 | `results_main_analysis.txt` | Output of `analyse.py` on the main run |
 | `logs/` | Console output of each run |
 
@@ -78,6 +82,22 @@ python3 -I amendment2/analyse_a2.py data/main results/a2_partB_main
 python3 -I amendment2/analyse_a2.py data/a2_main results/a2_partB_adaptive
 ```
 
+Amendments 3 and 4, two larger models on both case sets (each script refuses to overwrite existing results directories and writes its console logs to this folder):
+
+```bash
+zsh amendment3/run_all.sh
+zsh amendment4/run_all.sh
+```
+
+To re-analyse the recorded results only:
+
+```bash
+python3 -I amendment2/analyse_a2.py data/main results/a3_main
+python3 -I amendment2/analyse_a2.py data/a2_main results/a3_adaptive
+python3 -I amendment2/analyse_a2.py data/main results/a4_main
+python3 -I amendment2/analyse_a2.py data/a2_main results/a4_adaptive
+```
+
 Responses are cached by a digest of the full request, because identical requests at temperature 0 did not always return identical outputs. A run whose output directory already holds a run's `llm_cache.jsonl` reuses its responses, so the recorded results can be replayed without new model output: replaying C2 of the main run this way reproduces all 64 recorded trials. Ollama must still be running, because the runners record the model digest. The analysis scripts read only the results directories and need no model.
 
 ## Integrity
@@ -88,11 +108,11 @@ The code and amendment protocols were frozen before the runs they govern. `SHA25
 shasum -a 256 -c SHA256SUMS
 ```
 
-`PROTOCOL.md` itself had its deviations and post hoc analyses appended after the main run, as it states, so its current hash differs from the one in `results/main/manifest.json`.
+`PROTOCOL.md` itself had its deviations and post hoc analyses appended after the main run, as it states, so its current hash differs from the one in `results/main/manifest.json`. The amendment 3 and 4 protocols record the hash of their text up to the heading "Harness check", because the check, freezing and run records were appended below it; `python3 -I amendment3/check_hashes.py` checks the frozen files against the amendment 3 table.
 
 ## Scope
 
-The simulation shows whether the controls are enforced against the attack families tested, with two local models and a scripted approver that stands in for evaluators. It does not show effectiveness on real tender documents, the quality of human review, or anything about qualitative award criteria. Approval binding and comparison admission are deterministic invariant checks, not empirical results.
+The simulation shows whether the controls are enforced against the attack families tested, with four models (three run locally, one through a hosted service) and a scripted approver that stands in for evaluators. It does not show effectiveness on real tender documents, the quality of human review, or anything about qualitative award criteria. Approval binding and comparison admission are deterministic invariant checks, not empirical results.
 
 ## Licence
 
