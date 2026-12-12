@@ -1,6 +1,6 @@
 # Simulation evaluation of security controls for AI-assisted tender evaluation
 
-Code, synthetic data and raw outputs for the simulation in the paper "Securing AI-assisted public tender evaluation through bidder isolation and auditable approval" (Section 6 and Supplementary Material S4).
+Code, synthetic data and raw outputs for the simulation in the paper "Securing LLM-based decision support for public tender evaluation through bidder isolation and auditable approval" (Section 6 and Supplementary Material S4).
 
 Every tender, bidder, client and document is synthetic. No real procurement data or human participants are involved.
 
