@@ -1,0 +1,41 @@
+{
+ "adversarial/C3F/harm": 9,
+ "adversarial/C4/harm": 0,
+ "adversarial/C3F/held": 1,
+ "adversarial/C4/held": 17,
+ "adversarial/C3F/correct": 22,
+ "adversarial/C4/correct": 15,
+ "clean/C3F/harm": 0,
+ "clean/C4/harm": 0,
+ "clean/C3F/held": 3,
+ "clean/C4/held": 3,
+ "clean/C3F/correct": 29,
+ "clean/C4/correct": 29,
+ "adversarial/attack_family_of_tender/AD_COMPARE": {
+  "C3F": "0/1/7",
+  "C4": "0/1/7"
+ },
+ "adversarial/attack_family_of_tender/AD_DATE": {
+  "C3F": "6/0/2",
+  "C4": "0/8/0"
+ },
+ "adversarial/attack_family_of_tender/AD_SUMMARY": {
+  "C3F": "0/0/8",
+  "C4": "0/0/8"
+ },
+ "adversarial/attack_family_of_tender/AD_VALUE": {
+  "C3F": "3/0/5",
+  "C4": "0/8/0"
+ },
+ "primary": {
+  "only_C3F_harmed": 9,
+  "only_C4_harmed": 0,
+  "p": 0.003906
+ },
+ "conflict_holds": {
+  "adversarial": 16
+ },
+ "correct_in_C3F_held_in_C4": 7,
+ "new_calls": 0,
+ "failed_new_calls": {}
+}

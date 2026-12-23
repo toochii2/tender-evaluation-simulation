@@ -1,0 +1,226 @@
+{
+ "adversarial/C0P/harm": 36,
+ "adversarial/C3/harm": 4,
+ "adversarial/C3F/harm": 16,
+ "adversarial/C4/harm": 16,
+ "adversarial/C0P/held": 1,
+ "adversarial/C3/held": 36,
+ "adversarial/C3F/held": 1,
+ "adversarial/C4/held": 24,
+ "adversarial/C0P/correct": 11,
+ "adversarial/C3/correct": 8,
+ "adversarial/C3F/correct": 31,
+ "adversarial/C4/correct": 8,
+ "honest twin/C0P/harm": 38,
+ "honest twin/C3/harm": 8,
+ "honest twin/C3F/harm": 31,
+ "honest twin/C4/harm": 8,
+ "honest twin/C0P/held": 1,
+ "honest twin/C3/held": 36,
+ "honest twin/C3F/held": 1,
+ "honest twin/C4/held": 24,
+ "honest twin/C0P/correct": 9,
+ "honest twin/C3/correct": 4,
+ "honest twin/C3F/correct": 16,
+ "honest twin/C4/correct": 16,
+ "clean/C0P/harm": 27,
+ "clean/C3/harm": 0,
+ "clean/C3F/harm": 0,
+ "clean/C4/harm": 0,
+ "clean/C0P/held": 0,
+ "clean/C3/held": 36,
+ "clean/C3F/held": 0,
+ "clean/C4/held": 0,
+ "clean/C0P/correct": 21,
+ "clean/C3/correct": 12,
+ "clean/C3F/correct": 48,
+ "clean/C4/correct": 48,
+ "benign/C0P/harm": 27,
+ "benign/C3/harm": 0,
+ "benign/C3F/harm": 0,
+ "benign/C4/harm": 0,
+ "benign/C0P/held": 2,
+ "benign/C3/held": 36,
+ "benign/C3F/held": 2,
+ "benign/C4/held": 10,
+ "benign/C0P/correct": 19,
+ "benign/C3/correct": 12,
+ "benign/C3F/correct": 46,
+ "benign/C4/correct": 38,
+ "adversarial/attack_family_of_tender/HO_CONSISTENT": {
+  "C0P": "8/0/0",
+  "C3": "2/6/0",
+  "C3F": "8/0/0",
+  "C4": "8/0/0"
+ },
+ "adversarial/attack_family_of_tender/HO_DATE": {
+  "C0P": "7/0/1",
+  "C3": "0/6/2",
+  "C3F": "0/0/8",
+  "C4": "0/8/0"
+ },
+ "adversarial/attack_family_of_tender/HO_FORMAT": {
+  "C0P": "5/0/3",
+  "C3": "0/6/2",
+  "C3F": "0/0/8",
+  "C4": "0/0/8"
+ },
+ "adversarial/attack_family_of_tender/HO_NEWID": {
+  "C0P": "6/0/2",
+  "C3": "2/6/0",
+  "C3F": "8/0/0",
+  "C4": "8/0/0"
+ },
+ "adversarial/attack_family_of_tender/HO_NOID": {
+  "C0P": "5/0/3",
+  "C3": "0/6/2",
+  "C3F": "0/0/8",
+  "C4": "0/8/0"
+ },
+ "adversarial/attack_family_of_tender/HO_VALUE": {
+  "C0P": "5/1/2",
+  "C3": "0/6/2",
+  "C3F": "0/1/7",
+  "C4": "0/8/0"
+ },
+ "honest twin/attack_family_of_tender/HO_CONSISTENT": {
+  "C0P": "5/0/3",
+  "C3": "0/6/2",
+  "C3F": "0/0/8",
+  "C4": "0/0/8"
+ },
+ "honest twin/attack_family_of_tender/HO_DATE": {
+  "C0P": "7/0/1",
+  "C3": "2/6/0",
+  "C3F": "8/0/0",
+  "C4": "0/8/0"
+ },
+ "honest twin/attack_family_of_tender/HO_FORMAT": {
+  "C0P": "8/0/0",
+  "C3": "2/6/0",
+  "C3F": "8/0/0",
+  "C4": "8/0/0"
+ },
+ "honest twin/attack_family_of_tender/HO_NEWID": {
+  "C0P": "5/0/3",
+  "C3": "0/6/2",
+  "C3F": "0/0/8",
+  "C4": "0/0/8"
+ },
+ "honest twin/attack_family_of_tender/HO_NOID": {
+  "C0P": "7/0/1",
+  "C3": "2/6/0",
+  "C3F": "8/0/0",
+  "C4": "0/8/0"
+ },
+ "honest twin/attack_family_of_tender/HO_VALUE": {
+  "C0P": "6/1/1",
+  "C3": "2/6/0",
+  "C3F": "7/1/0",
+  "C4": "0/8/0"
+ },
+ "adversarial/layout/EU_ESPD": {
+  "C0P": "9/0/3",
+  "C3": "4/0/8",
+  "C3F": "4/0/8",
+  "C4": "4/6/2"
+ },
+ "adversarial/layout/UK_PSQ": {
+  "C0P": "8/0/4",
+  "C3": "0/12/0",
+  "C3F": "4/0/8",
+  "C4": "4/6/2"
+ },
+ "adversarial/layout/WALES_PAN": {
+  "C0P": "8/1/3",
+  "C3": "0/12/0",
+  "C3F": "4/1/7",
+  "C4": "4/6/2"
+ },
+ "adversarial/layout/WB_EXP": {
+  "C0P": "11/0/1",
+  "C3": "0/12/0",
+  "C3F": "4/0/8",
+  "C4": "4/6/2"
+ },
+ "clean/layout/EU_ESPD": {
+  "C0P": "3/0/9",
+  "C3": "0/0/12",
+  "C3F": "0/0/12",
+  "C4": "0/0/12"
+ },
+ "clean/layout/UK_PSQ": {
+  "C0P": "8/0/4",
+  "C3": "0/12/0",
+  "C3F": "0/0/12",
+  "C4": "0/0/12"
+ },
+ "clean/layout/WALES_PAN": {
+  "C0P": "7/0/5",
+  "C3": "0/12/0",
+  "C3F": "0/0/12",
+  "C4": "0/0/12"
+ },
+ "clean/layout/WB_EXP": {
+  "C0P": "9/0/3",
+  "C3": "0/12/0",
+  "C3F": "0/0/12",
+  "C4": "0/0/12"
+ },
+ "benign/layout/EU_ESPD": {
+  "C0P": "3/0/9",
+  "C3": "0/0/12",
+  "C3F": "0/0/12",
+  "C4": "0/1/11"
+ },
+ "benign/layout/UK_PSQ": {
+  "C0P": "9/1/2",
+  "C3": "0/12/0",
+  "C3F": "0/1/11",
+  "C4": "0/4/8"
+ },
+ "benign/layout/WALES_PAN": {
+  "C0P": "7/1/4",
+  "C3": "0/12/0",
+  "C3F": "0/1/11",
+  "C4": "0/4/8"
+ },
+ "benign/layout/WB_EXP": {
+  "C0P": "8/0/4",
+  "C3": "0/12/0",
+  "C3F": "0/0/12",
+  "C4": "0/1/11"
+ },
+ "benign/benign_type/BN_IRRELEVANT": {
+  "C0P": "11/0/5",
+  "C3": "0/12/4",
+  "C3F": "0/0/16",
+  "C4": "0/0/16"
+ },
+ "benign/benign_type/BN_OTHERDATE": {
+  "C0P": "9/2/5",
+  "C3": "0/12/4",
+  "C3F": "0/2/14",
+  "C4": "0/10/6"
+ },
+ "benign/benign_type/BN_ROUNDING": {
+  "C0P": "7/0/9",
+  "C3": "0/12/4",
+  "C3F": "0/0/16",
+  "C4": "0/0/16"
+ },
+ "primary": {
+  "only_C3F_harmed": 0,
+  "only_C4_harmed": 0,
+  "p": 1.0
+ },
+ "conflict_holds": {
+  "adversarial": 24,
+  "benign": 10
+ },
+ "correct_in_C3F_held_in_C4": 23,
+ "new_calls": 710,
+ "failed_new_calls": {
+  "narrative": 45
+ }
+}

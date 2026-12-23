@@ -1,0 +1,111 @@
+{
+ "started": "2026-12-23T06:58:08",
+ "finished": "2026-12-23T08:11:34",
+ "source": "https://www.contractsfinder.service.gov.uk/Published/",
+ "licence": "Open Government Licence v3.0",
+ "weeks": [
+  {
+   "start": "2021-02-08",
+   "rows": 856,
+   "status": "complete"
+  },
+  {
+   "start": "2021-05-10",
+   "rows": 867,
+   "status": "complete"
+  },
+  {
+   "start": "2021-08-09",
+   "rows": 1106,
+   "status": "complete"
+  },
+  {
+   "start": "2021-11-08",
+   "rows": 1269,
+   "status": "complete"
+  },
+  {
+   "start": "2022-02-14",
+   "rows": 1176,
+   "status": "complete"
+  },
+  {
+   "start": "2022-05-09",
+   "rows": 1056,
+   "status": "complete"
+  },
+  {
+   "start": "2022-08-08",
+   "rows": 1203,
+   "status": "complete"
+  },
+  {
+   "start": "2022-11-14",
+   "rows": 1262,
+   "status": "complete"
+  },
+  {
+   "start": "2023-02-13",
+   "rows": 1272,
+   "status": "complete"
+  },
+  {
+   "start": "2023-05-08",
+   "rows": 1074,
+   "status": "complete"
+  },
+  {
+   "start": "2023-08-14",
+   "rows": 1232,
+   "status": "complete"
+  },
+  {
+   "start": "2023-11-13",
+   "rows": 1230,
+   "status": "complete"
+  },
+  {
+   "start": "2024-02-12",
+   "rows": 1346,
+   "status": "complete"
+  },
+  {
+   "start": "2024-05-13",
+   "rows": 1121,
+   "status": "complete"
+  },
+  {
+   "start": "2024-08-12",
+   "rows": 1341,
+   "status": "complete"
+  },
+  {
+   "start": "2024-11-11",
+   "rows": 1258,
+   "status": "complete"
+  },
+  {
+   "start": "2025-02-10",
+   "rows": 1231,
+   "status": "complete"
+  },
+  {
+   "start": "2025-05-12",
+   "rows": 993,
+   "status": "complete"
+  },
+  {
+   "start": "2025-08-11",
+   "rows": 854,
+   "status": "complete"
+  },
+  {
+   "start": "2025-11-10",
+   "rows": 764,
+   "status": "complete"
+  }
+ ],
+ "rows": 22511,
+ "histories": 500,
+ "history_failed": 40
+}

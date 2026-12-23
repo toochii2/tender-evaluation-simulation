@@ -1,0 +1,29 @@
+{
+ "holm": {
+  "Qwen3.5 9B": 0.0058590000000000005,
+  "Qwen3 30B-A3B": 0.25,
+  "Gemma 3 12B": 1.0
+ },
+ "risk_difference": {
+  "adversarial harm": [
+   -0.097,
+   -0.132,
+   -0.062
+  ],
+  "adversarial held": [
+   0.396,
+   0.361,
+   0.431
+  ],
+  "clean held": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "benign held": [
+   0.167,
+   0.076,
+   0.264
+  ]
+ }
+}

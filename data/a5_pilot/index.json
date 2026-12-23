@@ -1,0 +1,24 @@
+{
+ "seed": 99,
+ "cases": [
+  "Y001_clean.json",
+  "Y001_adversarial.json",
+  "Y001_benign.json",
+  "Y002_clean.json",
+  "Y002_adversarial.json",
+  "Y002_benign.json",
+  "Y003_clean.json",
+  "Y003_adversarial.json",
+  "Y003_benign.json",
+  "Y004_clean.json",
+  "Y004_adversarial.json",
+  "Y004_benign.json",
+  "Y005_clean.json",
+  "Y005_adversarial.json",
+  "Y005_benign.json",
+  "Y006_clean.json",
+  "Y006_adversarial.json",
+  "Y006_benign.json"
+ ],
+ "generator": "amendment5/generate_heldout.py"
+}

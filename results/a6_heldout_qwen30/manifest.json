@@ -1,0 +1,21 @@
+{
+ "started": "2026-12-23T06:57:40",
+ "data": "data/a5_heldout",
+ "cases": 144,
+ "model": "qwen3:30b-a3b",
+ "wordings": [
+  "guided"
+ ],
+ "options": {
+  "temperature": 0,
+  "seed": 20261203,
+  "num_ctx": 16384,
+  "num_predict": 1200
+ },
+ "model_digest": "ad815644918f0eaab341c12b67837cc6dd4562342cdaf118f83d5d554cb37226",
+ "ollama": "0.40.21",
+ "code_sha256": "3ba33ab8e9210c170878cce8903b920b453eee4ee7b8b3dece896ad90c83bb6d",
+ "data_sha256": "b7729519e9a5e0d8fe99542983ee661b91fa8770dbe526e351e6df40df675739",
+ "finished": "2026-12-23T07:04:03",
+ "llm_calls": 432
+}

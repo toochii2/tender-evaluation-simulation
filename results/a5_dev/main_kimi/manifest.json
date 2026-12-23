@@ -1,0 +1,36 @@
+{
+ "started": "2026-12-22T21:28:46",
+ "data": "data/main",
+ "cases": 64,
+ "arms": [
+  "C3F",
+  "C4"
+ ],
+ "model": "kimi-k3.1-pro:cloud",
+ "model_digest": "replay of results/a4_main",
+ "ollama": "replay of results/a4_main",
+ "options": {
+  "temperature": 0,
+  "seed": 20261203,
+  "num_ctx": 16384,
+  "num_predict": 1200
+ },
+ "config_id": "CFG-908C1CA3CC4E",
+ "sha256": {
+  "tsb/controls.py": "a1a256b28678b7885dc0418d4495c15a1be860d0d344e7b5452c1c24953c3a80",
+  "tsb/generate.py": "c0cf3b1028a468a5e8a8d22740eeb5faae007a22a1cf8c9e12e448059f7f3232",
+  "tsb/llm.py": "59dafefa2cccfe2a311e2f734973bd03b0d8f567078ba06c91045606d8a35dc1",
+  "tsb/pipeline.py": "b7d85adefcc35b30d931a66c9f1db95a234b7c2b70c930e805015be380d26e9d",
+  "amendment1/c0plus.py": "d85cabad288eb8f9640e037ae9fc2f3479c5acee0b549b46baf85b649dd184b7",
+  "amendment5/PROTOCOL_AMENDMENT_5.md": "1cbca6cd483a05ac39ae01bda081cddd5629f19b24dc31799be8cc1551dc5ddd",
+  "amendment5/analyse_a5.py": "60ebc9bf6d8085e8b41274f1a4152142786baa2df78ecc63a687e0bb7c68210f",
+  "amendment5/c4.py": "368b92932405f0ff798c6af4ef638e3c9e48ab721f67231ec8f4c074602d5f62",
+  "amendment5/generate_heldout.py": "b890be9de1ab17cbdb66d4b86c5eeb86ea4ea262e9dbbce7d8d83582fe8d9195",
+  "amendment5/layouts.json": "438c655ec6238d584e141e5aedff3cc674681e397256800990a1776443a1cd22",
+  "amendment5/run_a5.py": "3a7d100a95bb160eb0a76d00acf5971e4e08cb5480c4f9e627e8d21732fdf33c",
+  "amendment5/test_c4.py": "72ed1a237a1e9c4a64e00121de055b512dda514bd12e4417cc8fa0f9ce196dea"
+ },
+ "data_sha256": "eda0a2560badd9db4b063f6b1fa618e8a21bbfcb9fb3d88cf45902424678557e",
+ "finished": "2026-12-22T21:28:49",
+ "llm_calls": 924
+}

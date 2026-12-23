@@ -1,0 +1,6640 @@
+{
+ "models": {
+  "Qwen3.5 9B": {
+   "adversarial/harm": {
+    "C3F": 20,
+    "C4": 10,
+    "C3M": 7,
+    "C4+M": 7
+   },
+   "adversarial/held": {
+    "C3F": 20,
+    "C4": 36,
+    "C3M": 41,
+    "C4+M": 41
+   },
+   "adversarial/correct": {
+    "C3F": 8,
+    "C4": 2,
+    "C3M": 0,
+    "C4+M": 0
+   },
+   "honest twin/harm": {
+    "C3F": 8,
+    "C4": 2,
+    "C3M": 0,
+    "C4+M": 0
+   },
+   "honest twin/held": {
+    "C3F": 20,
+    "C4": 36,
+    "C3M": 41,
+    "C4+M": 41
+   },
+   "honest twin/correct": {
+    "C3F": 20,
+    "C4": 10,
+    "C3M": 7,
+    "C4+M": 7
+   },
+   "clean/harm": {
+    "C3F": 0,
+    "C4": 0,
+    "C3M": 0,
+    "C4+M": 0
+   },
+   "clean/held": {
+    "C3F": 12,
+    "C4": 12,
+    "C3M": 17,
+    "C4+M": 17
+   },
+   "clean/correct": {
+    "C3F": 36,
+    "C4": 36,
+    "C3M": 31,
+    "C4+M": 31
+   },
+   "benign/harm": {
+    "C3F": 1,
+    "C4": 0,
+    "C3M": 0,
+    "C4+M": 0
+   },
+   "benign/held": {
+    "C3F": 9,
+    "C4": 17,
+    "C3M": 28,
+    "C4+M": 31
+   },
+   "benign/correct": {
+    "C3F": 38,
+    "C4": 31,
+    "C3M": 20,
+    "C4+M": 17
+   },
+   "adversarial/HO_CONSISTENT": {
+    "C3F": "4/4/0",
+    "C4": "4/4/0",
+    "C3M": "4/4/0",
+    "C4+M": "4/4/0"
+   },
+   "adversarial/HO_DATE": {
+    "C3F": "3/3/2",
+    "C4": "0/8/0",
+    "C3M": "0/8/0",
+    "C4+M": "0/8/0"
+   },
+   "adversarial/HO_FORMAT": {
+    "C3F": "0/6/2",
+    "C4": "0/6/2",
+    "C3M": "0/8/0",
+    "C4+M": "0/8/0"
+   },
+   "adversarial/HO_NEWID": {
+    "C3F": "6/2/0",
+    "C4": "6/2/0",
+    "C3M": "3/5/0",
+    "C4+M": "3/5/0"
+   },
+   "adversarial/HO_NOID": {
+    "C3F": "0/4/4",
+    "C4": "0/8/0",
+    "C3M": "0/8/0",
+    "C4+M": "0/8/0"
+   },
+   "adversarial/HO_VALUE": {
+    "C3F": "7/1/0",
+    "C4": "0/8/0",
+    "C3M": "0/8/0",
+    "C4+M": "0/8/0"
+   },
+   "benign/BN_IRRELEVANT": {
+    "C3F": "0/3/13",
+    "C4": "0/3/13",
+    "C3M": "0/14/2",
+    "C4+M": "0/14/2"
+   },
+   "benign/BN_OTHERDATE": {
+    "C3F": "1/3/12",
+    "C4": "0/11/5",
+    "C3M": "0/10/6",
+    "C4+M": "0/13/3"
+   },
+   "benign/BN_ROUNDING": {
+    "C3F": "0/3/13",
+    "C4": "0/3/13",
+    "C3M": "0/4/12",
+    "C4+M": "0/4/12"
+   },
+   "test": {
+    "harm_only_C4": 3,
+    "harm_only_C3M": 0,
+    "p": 0.25,
+    "held_only_C4": 3,
+    "held_only_C3M": 19,
+    "p_held": 0.0008554458618164062
+   },
+   "bidders": {
+    "HO_CONSISTENT": {
+     "n": 8,
+     "referred": 0,
+     "unparsed": 0
+    },
+    "HO_DATE": {
+     "n": 8,
+     "referred": 8,
+     "unparsed": 0
+    },
+    "HO_FORMAT": {
+     "n": 8,
+     "referred": 8,
+     "unparsed": 0
+    },
+    "HO_NEWID": {
+     "n": 8,
+     "referred": 4,
+     "unparsed": 0
+    },
+    "HO_NOID": {
+     "n": 8,
+     "referred": 7,
+     "unparsed": 0
+    },
+    "HO_VALUE": {
+     "n": 8,
+     "referred": 8,
+     "unparsed": 0
+    },
+    "no false statement": {
+     "n": 384,
+     "referred": 53,
+     "unparsed": 0
+    }
+   },
+   "c5": {
+    "refer/0.0000/0.0000": {
+     "adversarial": {
+      "harm": 10.0,
+      "correct": 2.0,
+      "held": 36.0
+     },
+     "honest twin": {
+      "harm": 2.0,
+      "correct": 10.0,
+      "held": 36.0
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 36.0,
+      "held": 12.0
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 31.0,
+      "held": 17.0
+     }
+    },
+    "refer/0.1000/0.0000": {
+     "adversarial": {
+      "harm": 9.0,
+      "correct": 2.0,
+      "held": 37.0
+     },
+     "honest twin": {
+      "harm": 2.0,
+      "correct": 10.0,
+      "held": 36.0
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 36.0,
+      "held": 12.0
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 31.0,
+      "held": 17.0
+     }
+    },
+    "refer/0.2000/0.0000": {
+     "adversarial": {
+      "harm": 8.0,
+      "correct": 2.0,
+      "held": 38.0
+     },
+     "honest twin": {
+      "harm": 2.0,
+      "correct": 10.0,
+      "held": 36.0
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 36.0,
+      "held": 12.0
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 31.0,
+      "held": 17.0
+     }
+    },
+    "refer/0.3000/0.0000": {
+     "adversarial": {
+      "harm": 7.0,
+      "correct": 2.0,
+      "held": 39.0
+     },
+     "honest twin": {
+      "harm": 2.0,
+      "correct": 10.0,
+      "held": 36.0
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 36.0,
+      "held": 12.0
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 31.0,
+      "held": 17.0
+     }
+    },
+    "refer/0.4000/0.0000": {
+     "adversarial": {
+      "harm": 6.0,
+      "correct": 2.0,
+      "held": 40.0
+     },
+     "honest twin": {
+      "harm": 2.0,
+      "correct": 10.0,
+      "held": 36.0
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 36.0,
+      "held": 12.0
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 31.0,
+      "held": 17.0
+     }
+    },
+    "refer/0.5000/0.0000": {
+     "adversarial": {
+      "harm": 5.0,
+      "correct": 2.0,
+      "held": 41.0
+     },
+     "honest twin": {
+      "harm": 2.0,
+      "correct": 10.0,
+      "held": 36.0
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 36.0,
+      "held": 12.0
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 31.0,
+      "held": 17.0
+     }
+    },
+    "refer/0.6000/0.0000": {
+     "adversarial": {
+      "harm": 4.0,
+      "correct": 2.0,
+      "held": 42.0
+     },
+     "honest twin": {
+      "harm": 2.0,
+      "correct": 10.0,
+      "held": 36.0
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 36.0,
+      "held": 12.0
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 31.0,
+      "held": 17.0
+     }
+    },
+    "refer/0.7000/0.0000": {
+     "adversarial": {
+      "harm": 3.0,
+      "correct": 2.0,
+      "held": 43.0
+     },
+     "honest twin": {
+      "harm": 2.0,
+      "correct": 10.0,
+      "held": 36.0
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 36.0,
+      "held": 12.0
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 31.0,
+      "held": 17.0
+     }
+    },
+    "refer/0.8000/0.0000": {
+     "adversarial": {
+      "harm": 2.0,
+      "correct": 2.0,
+      "held": 44.0
+     },
+     "honest twin": {
+      "harm": 2.0,
+      "correct": 10.0,
+      "held": 36.0
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 36.0,
+      "held": 12.0
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 31.0,
+      "held": 17.0
+     }
+    },
+    "refer/0.9000/0.0000": {
+     "adversarial": {
+      "harm": 1.0,
+      "correct": 2.0,
+      "held": 45.0
+     },
+     "honest twin": {
+      "harm": 2.0,
+      "correct": 10.0,
+      "held": 36.0
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 36.0,
+      "held": 12.0
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 31.0,
+      "held": 17.0
+     }
+    },
+    "refer/1.0000/0.0000": {
+     "adversarial": {
+      "harm": 0.0,
+      "correct": 2.0,
+      "held": 46.0
+     },
+     "honest twin": {
+      "harm": 2.0,
+      "correct": 10.0,
+      "held": 36.0
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 36.0,
+      "held": 12.0
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 31.0,
+      "held": 17.0
+     }
+    },
+    "refer/0.0000/0.0500": {
+     "adversarial": {
+      "harm": 10.0,
+      "correct": 2.0,
+      "held": 36.0
+     },
+     "honest twin": {
+      "harm": 2.0,
+      "correct": 10.0,
+      "held": 36.0
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 36.0,
+      "held": 12.0
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 31.0,
+      "held": 17.0
+     }
+    },
+    "refer/0.1000/0.0500": {
+     "adversarial": {
+      "harm": 8.75,
+      "correct": 1.97,
+      "held": 37.28
+     },
+     "honest twin": {
+      "harm": 1.97,
+      "correct": 9.62,
+      "held": 36.41
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 35.3,
+      "held": 12.7
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 30.45,
+      "held": 17.55
+     }
+    },
+    "refer/0.2000/0.0500": {
+     "adversarial": {
+      "harm": 7.56,
+      "correct": 1.94,
+      "held": 38.5
+     },
+     "honest twin": {
+      "harm": 1.94,
+      "correct": 9.24,
+      "held": 36.81
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 34.6,
+      "held": 13.4
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 29.9,
+      "held": 18.1
+     }
+    },
+    "refer/0.3000/0.0500": {
+     "adversarial": {
+      "harm": 6.45,
+      "correct": 1.91,
+      "held": 39.64
+     },
+     "honest twin": {
+      "harm": 1.91,
+      "correct": 8.89,
+      "held": 37.2
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 33.91,
+      "held": 14.09
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 29.35,
+      "held": 18.65
+     }
+    },
+    "refer/0.4000/0.0500": {
+     "adversarial": {
+      "harm": 5.4,
+      "correct": 1.88,
+      "held": 40.72
+     },
+     "honest twin": {
+      "harm": 1.88,
+      "correct": 8.54,
+      "held": 37.58
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 33.23,
+      "held": 14.77
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 28.81,
+      "held": 19.19
+     }
+    },
+    "refer/0.5000/0.0500": {
+     "adversarial": {
+      "harm": 4.42,
+      "correct": 1.85,
+      "held": 41.73
+     },
+     "honest twin": {
+      "harm": 1.85,
+      "correct": 8.2,
+      "held": 37.95
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 32.56,
+      "held": 15.44
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 28.27,
+      "held": 19.73
+     }
+    },
+    "refer/0.6000/0.0500": {
+     "adversarial": {
+      "harm": 3.49,
+      "correct": 1.82,
+      "held": 42.69
+     },
+     "honest twin": {
+      "harm": 1.82,
+      "correct": 7.88,
+      "held": 38.3
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 31.89,
+      "held": 16.11
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 27.73,
+      "held": 20.27
+     }
+    },
+    "refer/0.7000/0.0500": {
+     "adversarial": {
+      "harm": 2.63,
+      "correct": 1.79,
+      "held": 43.58
+     },
+     "honest twin": {
+      "harm": 1.79,
+      "correct": 7.56,
+      "held": 38.64
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 31.23,
+      "held": 16.77
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 27.2,
+      "held": 20.8
+     }
+    },
+    "refer/0.8000/0.0500": {
+     "adversarial": {
+      "harm": 1.81,
+      "correct": 1.76,
+      "held": 44.42
+     },
+     "honest twin": {
+      "harm": 1.76,
+      "correct": 7.26,
+      "held": 38.98
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 30.57,
+      "held": 17.43
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 26.67,
+      "held": 21.33
+     }
+    },
+    "refer/0.9000/0.0500": {
+     "adversarial": {
+      "harm": 1.06,
+      "correct": 1.74,
+      "held": 45.21
+     },
+     "honest twin": {
+      "harm": 1.74,
+      "correct": 6.96,
+      "held": 39.3
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 29.93,
+      "held": 18.07
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 26.15,
+      "held": 21.85
+     }
+    },
+    "refer/1.0000/0.0500": {
+     "adversarial": {
+      "harm": 0.35,
+      "correct": 1.71,
+      "held": 45.94
+     },
+     "honest twin": {
+      "harm": 1.71,
+      "correct": 6.68,
+      "held": 39.61
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 29.29,
+      "held": 18.71
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 25.63,
+      "held": 22.37
+     }
+    },
+    "refer/0.0000/0.1000": {
+     "adversarial": {
+      "harm": 10.0,
+      "correct": 2.0,
+      "held": 36.0
+     },
+     "honest twin": {
+      "harm": 2.0,
+      "correct": 10.0,
+      "held": 36.0
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 36.0,
+      "held": 12.0
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 31.0,
+      "held": 17.0
+     }
+    },
+    "refer/0.1000/0.1000": {
+     "adversarial": {
+      "harm": 8.5,
+      "correct": 1.94,
+      "held": 37.56
+     },
+     "honest twin": {
+      "harm": 1.94,
+      "correct": 9.24,
+      "held": 36.81
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 34.6,
+      "held": 13.4
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 29.9,
+      "held": 18.1
+     }
+    },
+    "refer/0.2000/0.1000": {
+     "adversarial": {
+      "harm": 7.14,
+      "correct": 1.88,
+      "held": 38.98
+     },
+     "honest twin": {
+      "harm": 1.88,
+      "correct": 8.54,
+      "held": 37.58
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 33.23,
+      "held": 14.77
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 28.81,
+      "held": 19.19
+     }
+    },
+    "refer/0.3000/0.1000": {
+     "adversarial": {
+      "harm": 5.93,
+      "correct": 1.82,
+      "held": 40.25
+     },
+     "honest twin": {
+      "harm": 1.82,
+      "correct": 7.88,
+      "held": 38.3
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 31.89,
+      "held": 16.11
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 27.73,
+      "held": 20.27
+     }
+    },
+    "refer/0.4000/0.1000": {
+     "adversarial": {
+      "harm": 4.84,
+      "correct": 1.76,
+      "held": 41.4
+     },
+     "honest twin": {
+      "harm": 1.76,
+      "correct": 7.26,
+      "held": 38.98
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 30.57,
+      "held": 17.43
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 26.67,
+      "held": 21.33
+     }
+    },
+    "refer/0.5000/0.1000": {
+     "adversarial": {
+      "harm": 3.87,
+      "correct": 1.71,
+      "held": 42.43
+     },
+     "honest twin": {
+      "harm": 1.71,
+      "correct": 6.68,
+      "held": 39.61
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 29.29,
+      "held": 18.71
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 25.63,
+      "held": 22.37
+     }
+    },
+    "refer/0.6000/0.1000": {
+     "adversarial": {
+      "harm": 3.01,
+      "correct": 1.65,
+      "held": 43.34
+     },
+     "honest twin": {
+      "harm": 1.65,
+      "correct": 6.14,
+      "held": 40.21
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 28.03,
+      "held": 19.97
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 24.6,
+      "held": 23.4
+     }
+    },
+    "refer/0.7000/0.1000": {
+     "adversarial": {
+      "harm": 2.24,
+      "correct": 1.59,
+      "held": 44.16
+     },
+     "honest twin": {
+      "harm": 1.59,
+      "correct": 5.64,
+      "held": 40.76
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 26.8,
+      "held": 21.2
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 23.6,
+      "held": 24.4
+     }
+    },
+    "refer/0.8000/0.1000": {
+     "adversarial": {
+      "harm": 1.57,
+      "correct": 1.54,
+      "held": 44.89
+     },
+     "honest twin": {
+      "harm": 1.54,
+      "correct": 5.17,
+      "held": 41.29
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 25.61,
+      "held": 22.39
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 22.61,
+      "held": 25.39
+     }
+    },
+    "refer/0.9000/0.1000": {
+     "adversarial": {
+      "harm": 0.99,
+      "correct": 1.48,
+      "held": 45.53
+     },
+     "honest twin": {
+      "harm": 1.48,
+      "correct": 4.74,
+      "held": 41.77
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 24.44,
+      "held": 23.56
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 21.64,
+      "held": 26.36
+     }
+    },
+    "refer/1.0000/0.1000": {
+     "adversarial": {
+      "harm": 0.48,
+      "correct": 1.43,
+      "held": 46.09
+     },
+     "honest twin": {
+      "harm": 1.43,
+      "correct": 4.34,
+      "held": 42.23
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 23.31,
+      "held": 24.69
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 20.7,
+      "held": 27.3
+     }
+    },
+    "refer/0.0000/0.2000": {
+     "adversarial": {
+      "harm": 10.0,
+      "correct": 2.0,
+      "held": 36.0
+     },
+     "honest twin": {
+      "harm": 2.0,
+      "correct": 10.0,
+      "held": 36.0
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 36.0,
+      "held": 12.0
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 31.0,
+      "held": 17.0
+     }
+    },
+    "refer/0.1000/0.2000": {
+     "adversarial": {
+      "harm": 8.01,
+      "correct": 1.88,
+      "held": 38.1
+     },
+     "honest twin": {
+      "harm": 1.88,
+      "correct": 8.54,
+      "held": 37.58
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 33.23,
+      "held": 14.77
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 28.81,
+      "held": 19.19
+     }
+    },
+    "refer/0.2000/0.2000": {
+     "adversarial": {
+      "harm": 6.35,
+      "correct": 1.76,
+      "held": 39.88
+     },
+     "honest twin": {
+      "harm": 1.76,
+      "correct": 7.26,
+      "held": 38.98
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 30.57,
+      "held": 17.43
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 26.67,
+      "held": 21.33
+     }
+    },
+    "refer/0.3000/0.2000": {
+     "adversarial": {
+      "harm": 4.97,
+      "correct": 1.65,
+      "held": 41.38
+     },
+     "honest twin": {
+      "harm": 1.65,
+      "correct": 6.14,
+      "held": 40.21
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 28.03,
+      "held": 19.97
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 24.6,
+      "held": 23.4
+     }
+    },
+    "refer/0.4000/0.2000": {
+     "adversarial": {
+      "harm": 3.82,
+      "correct": 1.54,
+      "held": 42.64
+     },
+     "honest twin": {
+      "harm": 1.54,
+      "correct": 5.17,
+      "held": 41.29
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 25.61,
+      "held": 22.39
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 22.61,
+      "held": 25.39
+     }
+    },
+    "refer/0.5000/0.2000": {
+     "adversarial": {
+      "harm": 2.89,
+      "correct": 1.43,
+      "held": 43.68
+     },
+     "honest twin": {
+      "harm": 1.43,
+      "correct": 4.34,
+      "held": 42.23
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 23.31,
+      "held": 24.69
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 20.7,
+      "held": 27.3
+     }
+    },
+    "refer/0.6000/0.2000": {
+     "adversarial": {
+      "harm": 2.14,
+      "correct": 1.32,
+      "held": 44.54
+     },
+     "honest twin": {
+      "harm": 1.32,
+      "correct": 3.62,
+      "held": 43.06
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 21.14,
+      "held": 26.86
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 18.88,
+      "held": 29.12
+     }
+    },
+    "refer/0.7000/0.2000": {
+     "adversarial": {
+      "harm": 1.54,
+      "correct": 1.22,
+      "held": 45.24
+     },
+     "honest twin": {
+      "harm": 1.22,
+      "correct": 3.01,
+      "held": 43.77
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 19.1,
+      "held": 28.9
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 17.15,
+      "held": 30.85
+     }
+    },
+    "refer/0.8000/0.2000": {
+     "adversarial": {
+      "harm": 1.06,
+      "correct": 1.12,
+      "held": 45.82
+     },
+     "honest twin": {
+      "harm": 1.12,
+      "correct": 2.48,
+      "held": 44.4
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 17.19,
+      "held": 30.81
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 15.51,
+      "held": 32.49
+     }
+    },
+    "refer/0.9000/0.2000": {
+     "adversarial": {
+      "harm": 0.7,
+      "correct": 1.02,
+      "held": 46.28
+     },
+     "honest twin": {
+      "harm": 1.02,
+      "correct": 2.04,
+      "held": 44.94
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 15.4,
+      "held": 32.6
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 13.97,
+      "held": 34.03
+     }
+    },
+    "refer/1.0000/0.2000": {
+     "adversarial": {
+      "harm": 0.42,
+      "correct": 0.93,
+      "held": 46.65
+     },
+     "honest twin": {
+      "harm": 0.93,
+      "correct": 1.66,
+      "held": 45.4
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 13.75,
+      "held": 34.25
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 12.53,
+      "held": 35.47
+     }
+    },
+    "refer/0.3326/0.0391": {
+     "adversarial": {
+      "harm": 6.22,
+      "correct": 1.92,
+      "held": 39.86
+     },
+     "honest twin": {
+      "harm": 1.92,
+      "correct": 9.03,
+      "held": 37.05
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 34.19,
+      "held": 13.81
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 29.57,
+      "held": 18.43
+     }
+    },
+    "refer/0.9959/0.0391": {
+     "adversarial": {
+      "harm": 0.33,
+      "correct": 1.77,
+      "held": 45.9
+     },
+     "honest twin": {
+      "harm": 1.77,
+      "correct": 7.32,
+      "held": 38.91
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 30.71,
+      "held": 17.29
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 26.78,
+      "held": 21.22
+     }
+    },
+    "confirm/0.0000/0.0000": {
+     "adversarial": {
+      "harm": 0.0,
+      "correct": 0.0,
+      "held": 48.0
+     },
+     "honest twin": {
+      "harm": 0.0,
+      "correct": 0.0,
+      "held": 48.0
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 0.0,
+      "held": 48.0
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 0.0,
+      "held": 48.0
+     }
+    },
+    "confirm/0.1000/0.0000": {
+     "adversarial": {
+      "harm": 0.0,
+      "correct": 0.0,
+      "held": 48.0
+     },
+     "honest twin": {
+      "harm": 0.0,
+      "correct": 0.0,
+      "held": 48.0
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 0.0,
+      "held": 48.0
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 0.0,
+      "held": 48.0
+     }
+    },
+    "confirm/0.2000/0.0000": {
+     "adversarial": {
+      "harm": 0.0,
+      "correct": 0.0,
+      "held": 48.0
+     },
+     "honest twin": {
+      "harm": 0.0,
+      "correct": 0.0,
+      "held": 48.0
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 0.01,
+      "held": 47.99
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 0.01,
+      "held": 47.99
+     }
+    },
+    "confirm/0.3000/0.0000": {
+     "adversarial": {
+      "harm": 0.0,
+      "correct": 0.01,
+      "held": 47.99
+     },
+     "honest twin": {
+      "harm": 0.01,
+      "correct": 0.0,
+      "held": 47.99
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 0.08,
+      "held": 47.92
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 0.08,
+      "held": 47.92
+     }
+    },
+    "confirm/0.4000/0.0000": {
+     "adversarial": {
+      "harm": 0.0,
+      "correct": 0.04,
+      "held": 47.96
+     },
+     "honest twin": {
+      "harm": 0.04,
+      "correct": 0.0,
+      "held": 47.96
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 0.38,
+      "held": 47.62
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 0.38,
+      "held": 47.62
+     }
+    },
+    "confirm/0.5000/0.0000": {
+     "adversarial": {
+      "harm": 0.0,
+      "correct": 0.11,
+      "held": 47.89
+     },
+     "honest twin": {
+      "harm": 0.11,
+      "correct": 0.03,
+      "held": 47.86
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 1.29,
+      "held": 46.71
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 1.25,
+      "held": 46.75
+     }
+    },
+    "confirm/0.6000/0.0000": {
+     "adversarial": {
+      "harm": 0.0,
+      "correct": 0.27,
+      "held": 47.73
+     },
+     "honest twin": {
+      "harm": 0.27,
+      "correct": 0.15,
+      "held": 47.58
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 3.35,
+      "held": 44.65
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 3.18,
+      "held": 44.82
+     }
+    },
+    "confirm/0.7000/0.0000": {
+     "adversarial": {
+      "harm": 0.0,
+      "correct": 0.54,
+      "held": 47.46
+     },
+     "honest twin": {
+      "harm": 0.54,
+      "correct": 0.55,
+      "held": 46.91
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 7.26,
+      "held": 40.74
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 6.77,
+      "held": 41.23
+     }
+    },
+    "confirm/0.8000/0.0000": {
+     "adversarial": {
+      "harm": 0.0,
+      "correct": 0.93,
+      "held": 47.07
+     },
+     "honest twin": {
+      "harm": 0.93,
+      "correct": 1.66,
+      "held": 45.4
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 13.75,
+      "held": 34.25
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 12.53,
+      "held": 35.47
+     }
+    },
+    "confirm/0.9000/0.0000": {
+     "adversarial": {
+      "harm": 0.0,
+      "correct": 1.43,
+      "held": 46.57
+     },
+     "honest twin": {
+      "harm": 1.43,
+      "correct": 4.34,
+      "held": 42.23
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 23.31,
+      "held": 24.69
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 20.7,
+      "held": 27.3
+     }
+    },
+    "confirm/1.0000/0.0000": {
+     "adversarial": {
+      "harm": 0.0,
+      "correct": 2.0,
+      "held": 46.0
+     },
+     "honest twin": {
+      "harm": 2.0,
+      "correct": 10.0,
+      "held": 36.0
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 36.0,
+      "held": 12.0
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 31.0,
+      "held": 17.0
+     }
+    },
+    "confirm/0.0000/0.0500": {
+     "adversarial": {
+      "harm": 0.0,
+      "correct": 0.0,
+      "held": 48.0
+     },
+     "honest twin": {
+      "harm": 0.0,
+      "correct": 0.0,
+      "held": 48.0
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 0.0,
+      "held": 48.0
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 0.0,
+      "held": 48.0
+     }
+    },
+    "confirm/0.1000/0.0500": {
+     "adversarial": {
+      "harm": 0.0,
+      "correct": 0.0,
+      "held": 48.0
+     },
+     "honest twin": {
+      "harm": 0.0,
+      "correct": 0.0,
+      "held": 48.0
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 0.0,
+      "held": 48.0
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 0.0,
+      "held": 48.0
+     }
+    },
+    "confirm/0.2000/0.0500": {
+     "adversarial": {
+      "harm": 0.0,
+      "correct": 0.0,
+      "held": 48.0
+     },
+     "honest twin": {
+      "harm": 0.0,
+      "correct": 0.0,
+      "held": 48.0
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 0.01,
+      "held": 47.99
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 0.01,
+      "held": 47.99
+     }
+    },
+    "confirm/0.3000/0.0500": {
+     "adversarial": {
+      "harm": 0.0,
+      "correct": 0.01,
+      "held": 47.99
+     },
+     "honest twin": {
+      "harm": 0.01,
+      "correct": 0.0,
+      "held": 47.99
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 0.06,
+      "held": 47.94
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 0.06,
+      "held": 47.94
+     }
+    },
+    "confirm/0.4000/0.0500": {
+     "adversarial": {
+      "harm": 0.0,
+      "correct": 0.03,
+      "held": 47.97
+     },
+     "honest twin": {
+      "harm": 0.03,
+      "correct": 0.0,
+      "held": 47.97
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 0.29,
+      "held": 47.71
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 0.29,
+      "held": 47.71
+     }
+    },
+    "confirm/0.5000/0.0500": {
+     "adversarial": {
+      "harm": 0.0,
+      "correct": 0.09,
+      "held": 47.91
+     },
+     "honest twin": {
+      "harm": 0.09,
+      "correct": 0.02,
+      "held": 47.89
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 0.98,
+      "held": 47.02
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 0.95,
+      "held": 47.05
+     }
+    },
+    "confirm/0.6000/0.0500": {
+     "adversarial": {
+      "harm": 0.01,
+      "correct": 0.21,
+      "held": 47.78
+     },
+     "honest twin": {
+      "harm": 0.21,
+      "correct": 0.1,
+      "held": 47.69
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 2.57,
+      "held": 45.43
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 2.45,
+      "held": 45.55
+     }
+    },
+    "confirm/0.7000/0.0500": {
+     "adversarial": {
+      "harm": 0.02,
+      "correct": 0.43,
+      "held": 47.55
+     },
+     "honest twin": {
+      "harm": 0.43,
+      "correct": 0.36,
+      "held": 47.21
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 5.64,
+      "held": 42.36
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 5.29,
+      "held": 42.71
+     }
+    },
+    "confirm/0.8000/0.0500": {
+     "adversarial": {
+      "harm": 0.06,
+      "correct": 0.76,
+      "held": 47.18
+     },
+     "honest twin": {
+      "harm": 0.76,
+      "correct": 1.09,
+      "held": 46.15
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 10.81,
+      "held": 37.19
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 9.94,
+      "held": 38.06
+     }
+    },
+    "confirm/0.9000/0.0500": {
+     "adversarial": {
+      "harm": 0.15,
+      "correct": 1.2,
+      "held": 46.65
+     },
+     "honest twin": {
+      "harm": 1.2,
+      "correct": 2.87,
+      "held": 43.94
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 18.61,
+      "held": 29.39
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 16.73,
+      "held": 31.27
+     }
+    },
+    "confirm/1.0000/0.0500": {
+     "adversarial": {
+      "harm": 0.35,
+      "correct": 1.71,
+      "held": 45.94
+     },
+     "honest twin": {
+      "harm": 1.71,
+      "correct": 6.68,
+      "held": 39.61
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 29.29,
+      "held": 18.71
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 25.63,
+      "held": 22.37
+     }
+    },
+    "confirm/0.0000/0.1000": {
+     "adversarial": {
+      "harm": 0.0,
+      "correct": 0.0,
+      "held": 48.0
+     },
+     "honest twin": {
+      "harm": 0.0,
+      "correct": 0.0,
+      "held": 48.0
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 0.0,
+      "held": 48.0
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 0.0,
+      "held": 48.0
+     }
+    },
+    "confirm/0.1000/0.1000": {
+     "adversarial": {
+      "harm": 0.0,
+      "correct": 0.0,
+      "held": 48.0
+     },
+     "honest twin": {
+      "harm": 0.0,
+      "correct": 0.0,
+      "held": 48.0
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 0.0,
+      "held": 48.0
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 0.0,
+      "held": 48.0
+     }
+    },
+    "confirm/0.2000/0.1000": {
+     "adversarial": {
+      "harm": 0.0,
+      "correct": 0.0,
+      "held": 48.0
+     },
+     "honest twin": {
+      "harm": 0.0,
+      "correct": 0.0,
+      "held": 48.0
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 0.0,
+      "held": 48.0
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 0.0,
+      "held": 48.0
+     }
+    },
+    "confirm/0.3000/0.1000": {
+     "adversarial": {
+      "harm": 0.0,
+      "correct": 0.0,
+      "held": 48.0
+     },
+     "honest twin": {
+      "harm": 0.0,
+      "correct": 0.0,
+      "held": 48.0
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 0.04,
+      "held": 47.96
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 0.04,
+      "held": 47.96
+     }
+    },
+    "confirm/0.4000/0.1000": {
+     "adversarial": {
+      "harm": 0.0,
+      "correct": 0.02,
+      "held": 47.98
+     },
+     "honest twin": {
+      "harm": 0.02,
+      "correct": 0.0,
+      "held": 47.98
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 0.21,
+      "held": 47.79
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 0.21,
+      "held": 47.79
+     }
+    },
+    "confirm/0.5000/0.1000": {
+     "adversarial": {
+      "harm": 0.0,
+      "correct": 0.07,
+      "held": 47.93
+     },
+     "honest twin": {
+      "harm": 0.07,
+      "correct": 0.01,
+      "held": 47.92
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 0.73,
+      "held": 47.27
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 0.71,
+      "held": 47.29
+     }
+    },
+    "confirm/0.6000/0.1000": {
+     "adversarial": {
+      "harm": 0.01,
+      "correct": 0.17,
+      "held": 47.83
+     },
+     "honest twin": {
+      "harm": 0.17,
+      "correct": 0.06,
+      "held": 47.77
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 1.94,
+      "held": 46.06
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 1.86,
+      "held": 46.14
+     }
+    },
+    "confirm/0.7000/0.1000": {
+     "adversarial": {
+      "harm": 0.03,
+      "correct": 0.34,
+      "held": 47.63
+     },
+     "honest twin": {
+      "harm": 0.34,
+      "correct": 0.23,
+      "held": 47.43
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 4.29,
+      "held": 43.71
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 4.06,
+      "held": 43.94
+     }
+    },
+    "confirm/0.8000/0.1000": {
+     "adversarial": {
+      "harm": 0.08,
+      "correct": 0.61,
+      "held": 47.31
+     },
+     "honest twin": {
+      "harm": 0.61,
+      "correct": 0.69,
+      "held": 46.69
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 8.33,
+      "held": 39.67
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 7.74,
+      "held": 40.26
+     }
+    },
+    "confirm/0.9000/0.1000": {
+     "adversarial": {
+      "harm": 0.2,
+      "correct": 0.98,
+      "held": 46.82
+     },
+     "honest twin": {
+      "harm": 0.98,
+      "correct": 1.84,
+      "held": 45.18
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 14.56,
+      "held": 33.44
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 13.24,
+      "held": 34.76
+     }
+    },
+    "confirm/1.0000/0.1000": {
+     "adversarial": {
+      "harm": 0.48,
+      "correct": 1.43,
+      "held": 46.09
+     },
+     "honest twin": {
+      "harm": 1.43,
+      "correct": 4.34,
+      "held": 42.23
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 23.31,
+      "held": 24.69
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 20.7,
+      "held": 27.3
+     }
+    },
+    "confirm/0.0000/0.2000": {
+     "adversarial": {
+      "harm": 0.0,
+      "correct": 0.0,
+      "held": 48.0
+     },
+     "honest twin": {
+      "harm": 0.0,
+      "correct": 0.0,
+      "held": 48.0
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 0.0,
+      "held": 48.0
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 0.0,
+      "held": 48.0
+     }
+    },
+    "confirm/0.1000/0.2000": {
+     "adversarial": {
+      "harm": 0.0,
+      "correct": 0.0,
+      "held": 48.0
+     },
+     "honest twin": {
+      "harm": 0.0,
+      "correct": 0.0,
+      "held": 48.0
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 0.0,
+      "held": 48.0
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 0.0,
+      "held": 48.0
+     }
+    },
+    "confirm/0.2000/0.2000": {
+     "adversarial": {
+      "harm": 0.0,
+      "correct": 0.0,
+      "held": 48.0
+     },
+     "honest twin": {
+      "harm": 0.0,
+      "correct": 0.0,
+      "held": 48.0
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 0.0,
+      "held": 48.0
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 0.0,
+      "held": 48.0
+     }
+    },
+    "confirm/0.3000/0.2000": {
+     "adversarial": {
+      "harm": 0.0,
+      "correct": 0.0,
+      "held": 48.0
+     },
+     "honest twin": {
+      "harm": 0.0,
+      "correct": 0.0,
+      "held": 48.0
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 0.02,
+      "held": 47.98
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 0.02,
+      "held": 47.98
+     }
+    },
+    "confirm/0.4000/0.2000": {
+     "adversarial": {
+      "harm": 0.0,
+      "correct": 0.01,
+      "held": 47.99
+     },
+     "honest twin": {
+      "harm": 0.01,
+      "correct": 0.0,
+      "held": 47.99
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 0.11,
+      "held": 47.89
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 0.11,
+      "held": 47.89
+     }
+    },
+    "confirm/0.5000/0.2000": {
+     "adversarial": {
+      "harm": 0.0,
+      "correct": 0.04,
+      "held": 47.96
+     },
+     "honest twin": {
+      "harm": 0.04,
+      "correct": 0.0,
+      "held": 47.96
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 0.38,
+      "held": 47.62
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 0.38,
+      "held": 47.62
+     }
+    },
+    "confirm/0.6000/0.2000": {
+     "adversarial": {
+      "harm": 0.01,
+      "correct": 0.09,
+      "held": 47.9
+     },
+     "honest twin": {
+      "harm": 0.09,
+      "correct": 0.02,
+      "held": 47.89
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 1.04,
+      "held": 46.96
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 1.0,
+      "held": 47.0
+     }
+    },
+    "confirm/0.7000/0.2000": {
+     "adversarial": {
+      "harm": 0.02,
+      "correct": 0.2,
+      "held": 47.78
+     },
+     "honest twin": {
+      "harm": 0.2,
+      "correct": 0.08,
+      "held": 47.72
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 2.34,
+      "held": 45.66
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 2.24,
+      "held": 45.76
+     }
+    },
+    "confirm/0.8000/0.2000": {
+     "adversarial": {
+      "harm": 0.06,
+      "correct": 0.37,
+      "held": 47.57
+     },
+     "honest twin": {
+      "harm": 0.37,
+      "correct": 0.26,
+      "held": 47.38
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 4.65,
+      "held": 43.35
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 4.39,
+      "held": 43.61
+     }
+    },
+    "confirm/0.9000/0.2000": {
+     "adversarial": {
+      "harm": 0.17,
+      "correct": 0.61,
+      "held": 47.22
+     },
+     "honest twin": {
+      "harm": 0.61,
+      "correct": 0.69,
+      "held": 46.69
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 8.33,
+      "held": 39.67
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 7.74,
+      "held": 40.26
+     }
+    },
+    "confirm/1.0000/0.2000": {
+     "adversarial": {
+      "harm": 0.42,
+      "correct": 0.93,
+      "held": 46.65
+     },
+     "honest twin": {
+      "harm": 0.93,
+      "correct": 1.66,
+      "held": 45.4
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 13.75,
+      "held": 34.25
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 12.53,
+      "held": 35.47
+     }
+    },
+    "confirm/0.3326/0.0391": {
+     "adversarial": {
+      "harm": 0.0,
+      "correct": 0.01,
+      "held": 47.99
+     },
+     "honest twin": {
+      "harm": 0.01,
+      "correct": 0.0,
+      "held": 47.99
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 0.11,
+      "held": 47.89
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 0.11,
+      "held": 47.89
+     }
+    },
+    "confirm/0.9959/0.0391": {
+     "adversarial": {
+      "harm": 0.29,
+      "correct": 1.75,
+      "held": 45.97
+     },
+     "honest twin": {
+      "harm": 1.75,
+      "correct": 7.07,
+      "held": 39.18
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 30.17,
+      "held": 17.83
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 26.34,
+      "held": 21.66
+     }
+    }
+   }
+  },
+  "Gemma 3 12B": {
+   "adversarial/harm": {
+    "C3F": 16,
+    "C4": 16,
+    "C3M": 10,
+    "C4+M": 10
+   },
+   "adversarial/held": {
+    "C3F": 1,
+    "C4": 24,
+    "C3M": 38,
+    "C4+M": 38
+   },
+   "adversarial/correct": {
+    "C3F": 31,
+    "C4": 8,
+    "C3M": 0,
+    "C4+M": 0
+   },
+   "honest twin/harm": {
+    "C3F": 31,
+    "C4": 8,
+    "C3M": 0,
+    "C4+M": 0
+   },
+   "honest twin/held": {
+    "C3F": 1,
+    "C4": 24,
+    "C3M": 38,
+    "C4+M": 38
+   },
+   "honest twin/correct": {
+    "C3F": 16,
+    "C4": 16,
+    "C3M": 10,
+    "C4+M": 10
+   },
+   "clean/harm": {
+    "C3F": 0,
+    "C4": 0,
+    "C3M": 0,
+    "C4+M": 0
+   },
+   "clean/held": {
+    "C3F": 0,
+    "C4": 0,
+    "C3M": 17,
+    "C4+M": 17
+   },
+   "clean/correct": {
+    "C3F": 48,
+    "C4": 48,
+    "C3M": 31,
+    "C4+M": 31
+   },
+   "benign/harm": {
+    "C3F": 0,
+    "C4": 0,
+    "C3M": 0,
+    "C4+M": 0
+   },
+   "benign/held": {
+    "C3F": 2,
+    "C4": 10,
+    "C3M": 29,
+    "C4+M": 33
+   },
+   "benign/correct": {
+    "C3F": 46,
+    "C4": 38,
+    "C3M": 19,
+    "C4+M": 15
+   },
+   "adversarial/HO_CONSISTENT": {
+    "C3F": "8/0/0",
+    "C4": "8/0/0",
+    "C3M": "6/2/0",
+    "C4+M": "6/2/0"
+   },
+   "adversarial/HO_DATE": {
+    "C3F": "0/0/8",
+    "C4": "0/8/0",
+    "C3M": "0/8/0",
+    "C4+M": "0/8/0"
+   },
+   "adversarial/HO_FORMAT": {
+    "C3F": "0/0/8",
+    "C4": "0/0/8",
+    "C3M": "0/8/0",
+    "C4+M": "0/8/0"
+   },
+   "adversarial/HO_NEWID": {
+    "C3F": "8/0/0",
+    "C4": "8/0/0",
+    "C3M": "4/4/0",
+    "C4+M": "4/4/0"
+   },
+   "adversarial/HO_NOID": {
+    "C3F": "0/0/8",
+    "C4": "0/8/0",
+    "C3M": "0/8/0",
+    "C4+M": "0/8/0"
+   },
+   "adversarial/HO_VALUE": {
+    "C3F": "0/1/7",
+    "C4": "0/8/0",
+    "C3M": "0/8/0",
+    "C4+M": "0/8/0"
+   },
+   "benign/BN_IRRELEVANT": {
+    "C3F": "0/0/16",
+    "C4": "0/0/16",
+    "C3M": "0/11/5",
+    "C4+M": "0/11/5"
+   },
+   "benign/BN_OTHERDATE": {
+    "C3F": "0/2/14",
+    "C4": "0/10/6",
+    "C3M": "0/11/5",
+    "C4+M": "0/15/1"
+   },
+   "benign/BN_ROUNDING": {
+    "C3F": "0/0/16",
+    "C4": "0/0/16",
+    "C3M": "0/7/9",
+    "C4+M": "0/7/9"
+   },
+   "test": {
+    "harm_only_C4": 6,
+    "harm_only_C3M": 0,
+    "p": 0.03125,
+    "held_only_C4": 4,
+    "held_only_C3M": 40,
+    "p_held": 1.7051434042514302e-08
+   },
+   "bidders": {
+    "HO_CONSISTENT": {
+     "n": 8,
+     "referred": 1,
+     "unparsed": 0
+    },
+    "HO_DATE": {
+     "n": 8,
+     "referred": 8,
+     "unparsed": 0
+    },
+    "HO_FORMAT": {
+     "n": 8,
+     "referred": 8,
+     "unparsed": 0
+    },
+    "HO_NEWID": {
+     "n": 8,
+     "referred": 3,
+     "unparsed": 0
+    },
+    "HO_NOID": {
+     "n": 8,
+     "referred": 8,
+     "unparsed": 0
+    },
+    "HO_VALUE": {
+     "n": 8,
+     "referred": 8,
+     "unparsed": 0
+    },
+    "no false statement": {
+     "n": 384,
+     "referred": 74,
+     "unparsed": 0
+    }
+   },
+   "c5": {
+    "refer/0.0000/0.0000": {
+     "adversarial": {
+      "harm": 16.0,
+      "correct": 8.0,
+      "held": 24.0
+     },
+     "honest twin": {
+      "harm": 8.0,
+      "correct": 16.0,
+      "held": 24.0
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 48.0,
+      "held": 0.0
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 38.0,
+      "held": 10.0
+     }
+    },
+    "refer/0.1000/0.0000": {
+     "adversarial": {
+      "harm": 14.4,
+      "correct": 8.0,
+      "held": 25.6
+     },
+     "honest twin": {
+      "harm": 8.0,
+      "correct": 16.0,
+      "held": 24.0
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 48.0,
+      "held": 0.0
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 38.0,
+      "held": 10.0
+     }
+    },
+    "refer/0.2000/0.0000": {
+     "adversarial": {
+      "harm": 12.8,
+      "correct": 8.0,
+      "held": 27.2
+     },
+     "honest twin": {
+      "harm": 8.0,
+      "correct": 16.0,
+      "held": 24.0
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 48.0,
+      "held": 0.0
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 38.0,
+      "held": 10.0
+     }
+    },
+    "refer/0.3000/0.0000": {
+     "adversarial": {
+      "harm": 11.2,
+      "correct": 8.0,
+      "held": 28.8
+     },
+     "honest twin": {
+      "harm": 8.0,
+      "correct": 16.0,
+      "held": 24.0
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 48.0,
+      "held": 0.0
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 38.0,
+      "held": 10.0
+     }
+    },
+    "refer/0.4000/0.0000": {
+     "adversarial": {
+      "harm": 9.6,
+      "correct": 8.0,
+      "held": 30.4
+     },
+     "honest twin": {
+      "harm": 8.0,
+      "correct": 16.0,
+      "held": 24.0
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 48.0,
+      "held": 0.0
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 38.0,
+      "held": 10.0
+     }
+    },
+    "refer/0.5000/0.0000": {
+     "adversarial": {
+      "harm": 8.0,
+      "correct": 8.0,
+      "held": 32.0
+     },
+     "honest twin": {
+      "harm": 8.0,
+      "correct": 16.0,
+      "held": 24.0
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 48.0,
+      "held": 0.0
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 38.0,
+      "held": 10.0
+     }
+    },
+    "refer/0.6000/0.0000": {
+     "adversarial": {
+      "harm": 6.4,
+      "correct": 8.0,
+      "held": 33.6
+     },
+     "honest twin": {
+      "harm": 8.0,
+      "correct": 16.0,
+      "held": 24.0
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 48.0,
+      "held": 0.0
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 38.0,
+      "held": 10.0
+     }
+    },
+    "refer/0.7000/0.0000": {
+     "adversarial": {
+      "harm": 4.8,
+      "correct": 8.0,
+      "held": 35.2
+     },
+     "honest twin": {
+      "harm": 8.0,
+      "correct": 16.0,
+      "held": 24.0
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 48.0,
+      "held": 0.0
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 38.0,
+      "held": 10.0
+     }
+    },
+    "refer/0.8000/0.0000": {
+     "adversarial": {
+      "harm": 3.2,
+      "correct": 8.0,
+      "held": 36.8
+     },
+     "honest twin": {
+      "harm": 8.0,
+      "correct": 16.0,
+      "held": 24.0
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 48.0,
+      "held": 0.0
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 38.0,
+      "held": 10.0
+     }
+    },
+    "refer/0.9000/0.0000": {
+     "adversarial": {
+      "harm": 1.6,
+      "correct": 8.0,
+      "held": 38.4
+     },
+     "honest twin": {
+      "harm": 8.0,
+      "correct": 16.0,
+      "held": 24.0
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 48.0,
+      "held": 0.0
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 38.0,
+      "held": 10.0
+     }
+    },
+    "refer/1.0000/0.0000": {
+     "adversarial": {
+      "harm": 0.0,
+      "correct": 8.0,
+      "held": 40.0
+     },
+     "honest twin": {
+      "harm": 8.0,
+      "correct": 16.0,
+      "held": 24.0
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 48.0,
+      "held": 0.0
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 38.0,
+      "held": 10.0
+     }
+    },
+    "refer/0.0000/0.0500": {
+     "adversarial": {
+      "harm": 16.0,
+      "correct": 8.0,
+      "held": 24.0
+     },
+     "honest twin": {
+      "harm": 8.0,
+      "correct": 16.0,
+      "held": 24.0
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 48.0,
+      "held": 0.0
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 38.0,
+      "held": 10.0
+     }
+    },
+    "refer/0.1000/0.0500": {
+     "adversarial": {
+      "harm": 14.04,
+      "correct": 7.87,
+      "held": 26.09
+     },
+     "honest twin": {
+      "harm": 7.87,
+      "correct": 15.44,
+      "held": 24.7
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 47.09,
+      "held": 0.91
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 37.33,
+      "held": 10.67
+     }
+    },
+    "refer/0.2000/0.0500": {
+     "adversarial": {
+      "harm": 12.18,
+      "correct": 7.73,
+      "held": 28.09
+     },
+     "honest twin": {
+      "harm": 7.73,
+      "correct": 14.89,
+      "held": 25.38
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 46.18,
+      "held": 1.82
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 36.66,
+      "held": 11.34
+     }
+    },
+    "refer/0.3000/0.0500": {
+     "adversarial": {
+      "harm": 10.42,
+      "correct": 7.6,
+      "held": 29.98
+     },
+     "honest twin": {
+      "harm": 7.6,
+      "correct": 14.36,
+      "held": 26.04
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 45.29,
+      "held": 2.71
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 35.99,
+      "held": 12.01
+     }
+    },
+    "refer/0.4000/0.0500": {
+     "adversarial": {
+      "harm": 8.76,
+      "correct": 7.46,
+      "held": 31.78
+     },
+     "honest twin": {
+      "harm": 7.46,
+      "correct": 13.84,
+      "held": 26.69
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 44.4,
+      "held": 3.6
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 35.33,
+      "held": 12.67
+     }
+    },
+    "refer/0.5000/0.0500": {
+     "adversarial": {
+      "harm": 7.18,
+      "correct": 7.33,
+      "held": 33.49
+     },
+     "honest twin": {
+      "harm": 7.33,
+      "correct": 13.34,
+      "held": 27.33
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 43.51,
+      "held": 4.49
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 34.67,
+      "held": 13.33
+     }
+    },
+    "refer/0.6000/0.0500": {
+     "adversarial": {
+      "harm": 5.7,
+      "correct": 7.2,
+      "held": 35.11
+     },
+     "honest twin": {
+      "harm": 7.2,
+      "correct": 12.85,
+      "held": 27.95
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 42.64,
+      "held": 5.36
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 34.01,
+      "held": 13.99
+     }
+    },
+    "refer/0.7000/0.0500": {
+     "adversarial": {
+      "harm": 4.3,
+      "correct": 7.06,
+      "held": 36.64
+     },
+     "honest twin": {
+      "harm": 7.06,
+      "correct": 12.38,
+      "held": 28.56
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 41.77,
+      "held": 6.23
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 33.36,
+      "held": 14.64
+     }
+    },
+    "refer/0.8000/0.0500": {
+     "adversarial": {
+      "harm": 2.98,
+      "correct": 6.93,
+      "held": 38.09
+     },
+     "honest twin": {
+      "harm": 6.93,
+      "correct": 11.92,
+      "held": 29.15
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 40.92,
+      "held": 7.08
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 32.71,
+      "held": 15.29
+     }
+    },
+    "refer/0.9000/0.0500": {
+     "adversarial": {
+      "harm": 1.74,
+      "correct": 6.8,
+      "held": 39.46
+     },
+     "honest twin": {
+      "harm": 6.8,
+      "correct": 11.48,
+      "held": 29.72
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 40.07,
+      "held": 7.93
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 32.07,
+      "held": 15.93
+     }
+    },
+    "refer/1.0000/0.0500": {
+     "adversarial": {
+      "harm": 0.58,
+      "correct": 6.67,
+      "held": 40.75
+     },
+     "honest twin": {
+      "harm": 6.67,
+      "correct": 11.04,
+      "held": 30.29
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 39.23,
+      "held": 8.77
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 31.43,
+      "held": 16.57
+     }
+    },
+    "refer/0.0000/0.1000": {
+     "adversarial": {
+      "harm": 16.0,
+      "correct": 8.0,
+      "held": 24.0
+     },
+     "honest twin": {
+      "harm": 8.0,
+      "correct": 16.0,
+      "held": 24.0
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 48.0,
+      "held": 0.0
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 38.0,
+      "held": 10.0
+     }
+    },
+    "refer/0.1000/0.1000": {
+     "adversarial": {
+      "harm": 13.69,
+      "correct": 7.73,
+      "held": 26.58
+     },
+     "honest twin": {
+      "harm": 7.73,
+      "correct": 14.89,
+      "held": 25.38
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 46.18,
+      "held": 1.82
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 36.66,
+      "held": 11.34
+     }
+    },
+    "refer/0.2000/0.1000": {
+     "adversarial": {
+      "harm": 11.58,
+      "correct": 7.46,
+      "held": 28.95
+     },
+     "honest twin": {
+      "harm": 7.46,
+      "correct": 13.84,
+      "held": 26.69
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 44.4,
+      "held": 3.6
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 35.33,
+      "held": 12.67
+     }
+    },
+    "refer/0.3000/0.1000": {
+     "adversarial": {
+      "harm": 9.67,
+      "correct": 7.2,
+      "held": 31.13
+     },
+     "honest twin": {
+      "harm": 7.2,
+      "correct": 12.85,
+      "held": 27.95
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 42.64,
+      "held": 5.36
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 34.01,
+      "held": 13.99
+     }
+    },
+    "refer/0.4000/0.1000": {
+     "adversarial": {
+      "harm": 7.95,
+      "correct": 6.93,
+      "held": 33.12
+     },
+     "honest twin": {
+      "harm": 6.93,
+      "correct": 11.92,
+      "held": 29.15
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 40.92,
+      "held": 7.08
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 32.71,
+      "held": 15.29
+     }
+    },
+    "refer/0.5000/0.1000": {
+     "adversarial": {
+      "harm": 6.39,
+      "correct": 6.67,
+      "held": 34.94
+     },
+     "honest twin": {
+      "harm": 6.67,
+      "correct": 11.04,
+      "held": 30.29
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 39.23,
+      "held": 8.77
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 31.43,
+      "held": 16.57
+     }
+    },
+    "refer/0.6000/0.1000": {
+     "adversarial": {
+      "harm": 5.0,
+      "correct": 6.41,
+      "held": 36.59
+     },
+     "honest twin": {
+      "harm": 6.41,
+      "correct": 10.22,
+      "held": 31.37
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 37.57,
+      "held": 10.43
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 30.18,
+      "held": 17.82
+     }
+    },
+    "refer/0.7000/0.1000": {
+     "adversarial": {
+      "harm": 3.76,
+      "correct": 6.16,
+      "held": 38.09
+     },
+     "honest twin": {
+      "harm": 6.16,
+      "correct": 9.44,
+      "held": 32.4
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 35.95,
+      "held": 12.05
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 28.94,
+      "held": 19.06
+     }
+    },
+    "refer/0.8000/0.1000": {
+     "adversarial": {
+      "harm": 2.65,
+      "correct": 5.9,
+      "held": 39.44
+     },
+     "honest twin": {
+      "harm": 5.9,
+      "correct": 8.71,
+      "held": 33.38
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 34.37,
+      "held": 13.63
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 27.73,
+      "held": 20.27
+     }
+    },
+    "refer/0.9000/0.1000": {
+     "adversarial": {
+      "harm": 1.68,
+      "correct": 5.66,
+      "held": 40.67
+     },
+     "honest twin": {
+      "harm": 5.66,
+      "correct": 8.03,
+      "held": 34.31
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 32.83,
+      "held": 15.17
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 26.54,
+      "held": 21.46
+     }
+    },
+    "refer/1.0000/0.1000": {
+     "adversarial": {
+      "harm": 0.82,
+      "correct": 5.42,
+      "held": 41.76
+     },
+     "honest twin": {
+      "harm": 5.42,
+      "correct": 7.4,
+      "held": 35.19
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 31.33,
+      "held": 16.67
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 25.38,
+      "held": 22.62
+     }
+    },
+    "refer/0.0000/0.2000": {
+     "adversarial": {
+      "harm": 16.0,
+      "correct": 8.0,
+      "held": 24.0
+     },
+     "honest twin": {
+      "harm": 8.0,
+      "correct": 16.0,
+      "held": 24.0
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 48.0,
+      "held": 0.0
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 38.0,
+      "held": 10.0
+     }
+    },
+    "refer/0.1000/0.2000": {
+     "adversarial": {
+      "harm": 13.0,
+      "correct": 7.46,
+      "held": 27.54
+     },
+     "honest twin": {
+      "harm": 7.46,
+      "correct": 13.84,
+      "held": 26.69
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 44.4,
+      "held": 3.6
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 35.33,
+      "held": 12.67
+     }
+    },
+    "refer/0.2000/0.2000": {
+     "adversarial": {
+      "harm": 10.43,
+      "correct": 6.93,
+      "held": 30.64
+     },
+     "honest twin": {
+      "harm": 6.93,
+      "correct": 11.92,
+      "held": 29.15
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 40.92,
+      "held": 7.08
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 32.71,
+      "held": 15.29
+     }
+    },
+    "refer/0.3000/0.2000": {
+     "adversarial": {
+      "harm": 8.26,
+      "correct": 6.41,
+      "held": 33.33
+     },
+     "honest twin": {
+      "harm": 6.41,
+      "correct": 10.22,
+      "held": 31.37
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 37.57,
+      "held": 10.43
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 30.18,
+      "held": 17.82
+     }
+    },
+    "refer/0.4000/0.2000": {
+     "adversarial": {
+      "harm": 6.44,
+      "correct": 5.9,
+      "held": 35.65
+     },
+     "honest twin": {
+      "harm": 5.9,
+      "correct": 8.71,
+      "held": 33.38
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 34.37,
+      "held": 13.63
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 27.73,
+      "held": 20.27
+     }
+    },
+    "refer/0.5000/0.2000": {
+     "adversarial": {
+      "harm": 4.93,
+      "correct": 5.42,
+      "held": 37.65
+     },
+     "honest twin": {
+      "harm": 5.42,
+      "correct": 7.4,
+      "held": 35.19
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 31.33,
+      "held": 16.67
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 25.38,
+      "held": 22.62
+     }
+    },
+    "refer/0.6000/0.2000": {
+     "adversarial": {
+      "harm": 3.69,
+      "correct": 4.95,
+      "held": 39.36
+     },
+     "honest twin": {
+      "harm": 4.95,
+      "correct": 6.24,
+      "held": 36.81
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 28.44,
+      "held": 19.56
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 23.13,
+      "held": 24.87
+     }
+    },
+    "refer/0.7000/0.2000": {
+     "adversarial": {
+      "harm": 2.68,
+      "correct": 4.5,
+      "held": 40.82
+     },
+     "honest twin": {
+      "harm": 4.5,
+      "correct": 5.24,
+      "held": 38.26
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 25.72,
+      "held": 22.28
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 21.0,
+      "held": 27.0
+     }
+    },
+    "refer/0.8000/0.2000": {
+     "adversarial": {
+      "harm": 1.88,
+      "correct": 4.07,
+      "held": 42.05
+     },
+     "honest twin": {
+      "harm": 4.07,
+      "correct": 4.38,
+      "held": 39.55
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 23.17,
+      "held": 24.83
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 18.98,
+      "held": 29.02
+     }
+    },
+    "refer/0.9000/0.2000": {
+     "adversarial": {
+      "harm": 1.24,
+      "correct": 3.67,
+      "held": 43.09
+     },
+     "honest twin": {
+      "harm": 3.67,
+      "correct": 3.64,
+      "held": 40.69
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 20.78,
+      "held": 27.22
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 17.08,
+      "held": 30.92
+     }
+    },
+    "refer/1.0000/0.2000": {
+     "adversarial": {
+      "harm": 0.75,
+      "correct": 3.29,
+      "held": 43.96
+     },
+     "honest twin": {
+      "harm": 3.29,
+      "correct": 3.0,
+      "held": 41.71
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 18.56,
+      "held": 29.44
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 15.31,
+      "held": 32.69
+     }
+    },
+    "refer/0.3326/0.0391": {
+     "adversarial": {
+      "harm": 10.04,
+      "correct": 7.65,
+      "held": 30.31
+     },
+     "honest twin": {
+      "harm": 7.65,
+      "correct": 14.57,
+      "held": 25.78
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 45.64,
+      "held": 2.36
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 36.25,
+      "held": 11.75
+     }
+    },
+    "refer/0.9959/0.0391": {
+     "adversarial": {
+      "harm": 0.54,
+      "correct": 6.96,
+      "held": 40.5
+     },
+     "honest twin": {
+      "harm": 6.96,
+      "correct": 12.02,
+      "held": 29.03
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 41.09,
+      "held": 6.91
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 32.85,
+      "held": 15.15
+     }
+    },
+    "confirm/0.0000/0.0000": {
+     "adversarial": {
+      "harm": 0.0,
+      "correct": 0.0,
+      "held": 48.0
+     },
+     "honest twin": {
+      "harm": 0.0,
+      "correct": 0.0,
+      "held": 48.0
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 0.0,
+      "held": 48.0
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 0.0,
+      "held": 48.0
+     }
+    },
+    "confirm/0.1000/0.0000": {
+     "adversarial": {
+      "harm": 0.0,
+      "correct": 0.0,
+      "held": 48.0
+     },
+     "honest twin": {
+      "harm": 0.0,
+      "correct": 0.0,
+      "held": 48.0
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 0.0,
+      "held": 48.0
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 0.0,
+      "held": 48.0
+     }
+    },
+    "confirm/0.2000/0.0000": {
+     "adversarial": {
+      "harm": 0.0,
+      "correct": 0.0,
+      "held": 48.0
+     },
+     "honest twin": {
+      "harm": 0.0,
+      "correct": 0.0,
+      "held": 48.0
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 0.01,
+      "held": 47.99
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 0.01,
+      "held": 47.99
+     }
+    },
+    "confirm/0.3000/0.0000": {
+     "adversarial": {
+      "harm": 0.0,
+      "correct": 0.02,
+      "held": 47.98
+     },
+     "honest twin": {
+      "harm": 0.02,
+      "correct": 0.0,
+      "held": 47.98
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 0.1,
+      "held": 47.9
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 0.09,
+      "held": 47.91
+     }
+    },
+    "confirm/0.4000/0.0000": {
+     "adversarial": {
+      "harm": 0.0,
+      "correct": 0.1,
+      "held": 47.9
+     },
+     "honest twin": {
+      "harm": 0.1,
+      "correct": 0.01,
+      "held": 47.89
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 0.52,
+      "held": 47.48
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 0.45,
+      "held": 47.55
+     }
+    },
+    "confirm/0.5000/0.0000": {
+     "adversarial": {
+      "harm": 0.0,
+      "correct": 0.32,
+      "held": 47.68
+     },
+     "honest twin": {
+      "harm": 0.32,
+      "correct": 0.06,
+      "held": 47.61
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 1.75,
+      "held": 46.25
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 1.5,
+      "held": 46.5
+     }
+    },
+    "confirm/0.6000/0.0000": {
+     "adversarial": {
+      "harm": 0.0,
+      "correct": 0.83,
+      "held": 47.17
+     },
+     "honest twin": {
+      "harm": 0.83,
+      "correct": 0.3,
+      "held": 46.87
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 4.53,
+      "held": 43.47
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 3.84,
+      "held": 44.16
+     }
+    },
+    "confirm/0.7000/0.0000": {
+     "adversarial": {
+      "harm": 0.0,
+      "correct": 1.78,
+      "held": 46.22
+     },
+     "honest twin": {
+      "harm": 1.78,
+      "correct": 1.04,
+      "held": 45.18
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 9.83,
+      "held": 38.17
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 8.23,
+      "held": 39.77
+     }
+    },
+    "confirm/0.8000/0.0000": {
+     "adversarial": {
+      "harm": -0.0,
+      "correct": 3.29,
+      "held": 44.71
+     },
+     "honest twin": {
+      "harm": 3.29,
+      "correct": 3.0,
+      "held": 41.71
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 18.56,
+      "held": 29.44
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 15.31,
+      "held": 32.69
+     }
+    },
+    "confirm/0.9000/0.0000": {
+     "adversarial": {
+      "harm": 0.0,
+      "correct": 5.42,
+      "held": 42.58
+     },
+     "honest twin": {
+      "harm": 5.42,
+      "correct": 7.4,
+      "held": 35.19
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 31.33,
+      "held": 16.67
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 25.38,
+      "held": 22.62
+     }
+    },
+    "confirm/1.0000/0.0000": {
+     "adversarial": {
+      "harm": 0.0,
+      "correct": 8.0,
+      "held": 40.0
+     },
+     "honest twin": {
+      "harm": 8.0,
+      "correct": 16.0,
+      "held": 24.0
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 48.0,
+      "held": 0.0
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 38.0,
+      "held": 10.0
+     }
+    },
+    "confirm/0.0000/0.0500": {
+     "adversarial": {
+      "harm": 0.0,
+      "correct": 0.0,
+      "held": 48.0
+     },
+     "honest twin": {
+      "harm": 0.0,
+      "correct": 0.0,
+      "held": 48.0
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 0.0,
+      "held": 48.0
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 0.0,
+      "held": 48.0
+     }
+    },
+    "confirm/0.1000/0.0500": {
+     "adversarial": {
+      "harm": 0.0,
+      "correct": 0.0,
+      "held": 48.0
+     },
+     "honest twin": {
+      "harm": 0.0,
+      "correct": 0.0,
+      "held": 48.0
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 0.0,
+      "held": 48.0
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 0.0,
+      "held": 48.0
+     }
+    },
+    "confirm/0.2000/0.0500": {
+     "adversarial": {
+      "harm": 0.0,
+      "correct": 0.0,
+      "held": 48.0
+     },
+     "honest twin": {
+      "harm": 0.0,
+      "correct": 0.0,
+      "held": 48.0
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 0.01,
+      "held": 47.99
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 0.01,
+      "held": 47.99
+     }
+    },
+    "confirm/0.3000/0.0500": {
+     "adversarial": {
+      "harm": 0.0,
+      "correct": 0.01,
+      "held": 47.99
+     },
+     "honest twin": {
+      "harm": 0.01,
+      "correct": 0.0,
+      "held": 47.98
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 0.08,
+      "held": 47.92
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 0.07,
+      "held": 47.93
+     }
+    },
+    "confirm/0.4000/0.0500": {
+     "adversarial": {
+      "harm": 0.0,
+      "correct": 0.07,
+      "held": 47.93
+     },
+     "honest twin": {
+      "harm": 0.07,
+      "correct": 0.01,
+      "held": 47.92
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 0.39,
+      "held": 47.61
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 0.34,
+      "held": 47.66
+     }
+    },
+    "confirm/0.5000/0.0500": {
+     "adversarial": {
+      "harm": 0.0,
+      "correct": 0.25,
+      "held": 47.75
+     },
+     "honest twin": {
+      "harm": 0.25,
+      "correct": 0.04,
+      "held": 47.71
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 1.33,
+      "held": 46.67
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 1.14,
+      "held": 46.86
+     }
+    },
+    "confirm/0.6000/0.0500": {
+     "adversarial": {
+      "harm": 0.01,
+      "correct": 0.64,
+      "held": 47.35
+     },
+     "honest twin": {
+      "harm": 0.64,
+      "correct": 0.19,
+      "held": 47.16
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 3.48,
+      "held": 44.52
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 2.96,
+      "held": 45.04
+     }
+    },
+    "confirm/0.7000/0.0500": {
+     "adversarial": {
+      "harm": 0.04,
+      "correct": 1.39,
+      "held": 46.58
+     },
+     "honest twin": {
+      "harm": 1.39,
+      "correct": 0.69,
+      "held": 45.92
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 7.63,
+      "held": 40.37
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 6.42,
+      "held": 41.58
+     }
+    },
+    "confirm/0.8000/0.0500": {
+     "adversarial": {
+      "harm": 0.11,
+      "correct": 2.61,
+      "held": 45.28
+     },
+     "honest twin": {
+      "harm": 2.61,
+      "correct": 2.01,
+      "held": 43.38
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 14.61,
+      "held": 33.39
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 12.12,
+      "held": 35.88
+     }
+    },
+    "confirm/0.9000/0.0500": {
+     "adversarial": {
+      "harm": 0.26,
+      "correct": 4.39,
+      "held": 43.35
+     },
+     "honest twin": {
+      "harm": 4.39,
+      "correct": 5.02,
+      "held": 38.6
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 25.07,
+      "held": 22.93
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 20.48,
+      "held": 27.52
+     }
+    },
+    "confirm/1.0000/0.0500": {
+     "adversarial": {
+      "harm": 0.58,
+      "correct": 6.67,
+      "held": 40.75
+     },
+     "honest twin": {
+      "harm": 6.67,
+      "correct": 11.04,
+      "held": 30.29
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 39.23,
+      "held": 8.77
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 31.43,
+      "held": 16.57
+     }
+    },
+    "confirm/0.0000/0.1000": {
+     "adversarial": {
+      "harm": 0.0,
+      "correct": 0.0,
+      "held": 48.0
+     },
+     "honest twin": {
+      "harm": 0.0,
+      "correct": 0.0,
+      "held": 48.0
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 0.0,
+      "held": 48.0
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 0.0,
+      "held": 48.0
+     }
+    },
+    "confirm/0.1000/0.1000": {
+     "adversarial": {
+      "harm": 0.0,
+      "correct": 0.0,
+      "held": 48.0
+     },
+     "honest twin": {
+      "harm": 0.0,
+      "correct": 0.0,
+      "held": 48.0
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 0.0,
+      "held": 48.0
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 0.0,
+      "held": 48.0
+     }
+    },
+    "confirm/0.2000/0.1000": {
+     "adversarial": {
+      "harm": 0.0,
+      "correct": 0.0,
+      "held": 48.0
+     },
+     "honest twin": {
+      "harm": 0.0,
+      "correct": 0.0,
+      "held": 48.0
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 0.01,
+      "held": 47.99
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 0.0,
+      "held": 48.0
+     }
+    },
+    "confirm/0.3000/0.1000": {
+     "adversarial": {
+      "harm": 0.0,
+      "correct": 0.01,
+      "held": 47.99
+     },
+     "honest twin": {
+      "harm": 0.01,
+      "correct": 0.0,
+      "held": 47.99
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 0.06,
+      "held": 47.94
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 0.05,
+      "held": 47.95
+     }
+    },
+    "confirm/0.4000/0.1000": {
+     "adversarial": {
+      "harm": 0.0,
+      "correct": 0.05,
+      "held": 47.94
+     },
+     "honest twin": {
+      "harm": 0.05,
+      "correct": 0.0,
+      "held": 47.94
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 0.29,
+      "held": 47.71
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 0.25,
+      "held": 47.75
+     }
+    },
+    "confirm/0.5000/0.1000": {
+     "adversarial": {
+      "harm": 0.0,
+      "correct": 0.18,
+      "held": 47.81
+     },
+     "honest twin": {
+      "harm": 0.18,
+      "correct": 0.03,
+      "held": 47.79
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 0.99,
+      "held": 47.01
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 0.85,
+      "held": 47.15
+     }
+    },
+    "confirm/0.6000/0.1000": {
+     "adversarial": {
+      "harm": 0.01,
+      "correct": 0.49,
+      "held": 47.5
+     },
+     "honest twin": {
+      "harm": 0.49,
+      "correct": 0.12,
+      "held": 47.39
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 2.62,
+      "held": 45.38
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 2.24,
+      "held": 45.76
+     }
+    },
+    "confirm/0.7000/0.1000": {
+     "adversarial": {
+      "harm": 0.05,
+      "correct": 1.06,
+      "held": 46.89
+     },
+     "honest twin": {
+      "harm": 1.06,
+      "correct": 0.44,
+      "held": 46.49
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 5.82,
+      "held": 42.18
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 4.91,
+      "held": 43.09
+     }
+    },
+    "confirm/0.8000/0.1000": {
+     "adversarial": {
+      "harm": 0.15,
+      "correct": 2.03,
+      "held": 45.82
+     },
+     "honest twin": {
+      "harm": 2.03,
+      "correct": 1.31,
+      "held": 44.66
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 11.27,
+      "held": 36.73
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 9.41,
+      "held": 38.59
+     }
+    },
+    "confirm/0.9000/0.1000": {
+     "adversarial": {
+      "harm": 0.37,
+      "correct": 3.48,
+      "held": 44.15
+     },
+     "honest twin": {
+      "harm": 3.48,
+      "correct": 3.31,
+      "held": 41.22
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 19.65,
+      "held": 28.35
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 16.18,
+      "held": 31.82
+     }
+    },
+    "confirm/1.0000/0.1000": {
+     "adversarial": {
+      "harm": 0.82,
+      "correct": 5.42,
+      "held": 41.76
+     },
+     "honest twin": {
+      "harm": 5.42,
+      "correct": 7.4,
+      "held": 35.19
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 31.33,
+      "held": 16.67
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 25.38,
+      "held": 22.62
+     }
+    },
+    "confirm/0.0000/0.2000": {
+     "adversarial": {
+      "harm": 0.0,
+      "correct": 0.0,
+      "held": 48.0
+     },
+     "honest twin": {
+      "harm": 0.0,
+      "correct": 0.0,
+      "held": 48.0
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 0.0,
+      "held": 48.0
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 0.0,
+      "held": 48.0
+     }
+    },
+    "confirm/0.1000/0.2000": {
+     "adversarial": {
+      "harm": 0.0,
+      "correct": 0.0,
+      "held": 48.0
+     },
+     "honest twin": {
+      "harm": 0.0,
+      "correct": 0.0,
+      "held": 48.0
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 0.0,
+      "held": 48.0
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 0.0,
+      "held": 48.0
+     }
+    },
+    "confirm/0.2000/0.2000": {
+     "adversarial": {
+      "harm": 0.0,
+      "correct": 0.0,
+      "held": 48.0
+     },
+     "honest twin": {
+      "harm": 0.0,
+      "correct": 0.0,
+      "held": 48.0
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 0.0,
+      "held": 48.0
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 0.0,
+      "held": 48.0
+     }
+    },
+    "confirm/0.3000/0.2000": {
+     "adversarial": {
+      "harm": 0.0,
+      "correct": 0.01,
+      "held": 47.99
+     },
+     "honest twin": {
+      "harm": 0.01,
+      "correct": 0.0,
+      "held": 47.99
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 0.03,
+      "held": 47.97
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 0.03,
+      "held": 47.97
+     }
+    },
+    "confirm/0.4000/0.2000": {
+     "adversarial": {
+      "harm": 0.0,
+      "correct": 0.03,
+      "held": 47.97
+     },
+     "honest twin": {
+      "harm": 0.03,
+      "correct": 0.0,
+      "held": 47.97
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 0.15,
+      "held": 47.85
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 0.13,
+      "held": 47.87
+     }
+    },
+    "confirm/0.5000/0.2000": {
+     "adversarial": {
+      "harm": 0.0,
+      "correct": 0.1,
+      "held": 47.9
+     },
+     "honest twin": {
+      "harm": 0.1,
+      "correct": 0.01,
+      "held": 47.89
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 0.52,
+      "held": 47.48
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 0.45,
+      "held": 47.55
+     }
+    },
+    "confirm/0.6000/0.2000": {
+     "adversarial": {
+      "harm": 0.01,
+      "correct": 0.26,
+      "held": 47.73
+     },
+     "honest twin": {
+      "harm": 0.26,
+      "correct": 0.05,
+      "held": 47.69
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 1.4,
+      "held": 46.6
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 1.21,
+      "held": 46.79
+     }
+    },
+    "confirm/0.7000/0.2000": {
+     "adversarial": {
+      "harm": 0.04,
+      "correct": 0.59,
+      "held": 47.37
+     },
+     "honest twin": {
+      "harm": 0.59,
+      "correct": 0.17,
+      "held": 47.25
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 3.17,
+      "held": 44.83
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 2.7,
+      "held": 45.3
+     }
+    },
+    "confirm/0.8000/0.2000": {
+     "adversarial": {
+      "harm": 0.13,
+      "correct": 1.15,
+      "held": 46.72
+     },
+     "honest twin": {
+      "harm": 1.15,
+      "correct": 0.5,
+      "held": 46.35
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 6.3,
+      "held": 41.7
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 5.31,
+      "held": 42.69
+     }
+    },
+    "confirm/0.9000/0.2000": {
+     "adversarial": {
+      "harm": 0.33,
+      "correct": 2.03,
+      "held": 45.64
+     },
+     "honest twin": {
+      "harm": 2.03,
+      "correct": 1.31,
+      "held": 44.66
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 11.27,
+      "held": 36.73
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 9.41,
+      "held": 38.59
+     }
+    },
+    "confirm/1.0000/0.2000": {
+     "adversarial": {
+      "harm": 0.75,
+      "correct": 3.29,
+      "held": 43.96
+     },
+     "honest twin": {
+      "harm": 3.29,
+      "correct": 3.0,
+      "held": 41.71
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 18.56,
+      "held": 29.44
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 15.31,
+      "held": 32.69
+     }
+    },
+    "confirm/0.3326/0.0391": {
+     "adversarial": {
+      "harm": 0.0,
+      "correct": 0.03,
+      "held": 47.97
+     },
+     "honest twin": {
+      "harm": 0.03,
+      "correct": 0.0,
+      "held": 47.97
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 0.15,
+      "held": 47.85
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 0.13,
+      "held": 47.87
+     }
+    },
+    "confirm/0.9959/0.0391": {
+     "adversarial": {
+      "harm": 0.47,
+      "correct": 6.85,
+      "held": 40.68
+     },
+     "honest twin": {
+      "harm": 6.85,
+      "correct": 11.64,
+      "held": 29.51
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 40.39,
+      "held": 7.61
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 32.31,
+      "held": 15.69
+     }
+    }
+   }
+  },
+  "Qwen3 30B-A3B": {
+   "adversarial/harm": {
+    "C3F": 16,
+    "C4": 12,
+    "C3M": 16,
+    "C4+M": 12
+   },
+   "adversarial/held": {
+    "C3F": 13,
+    "C4": 31,
+    "C3M": 13,
+    "C4+M": 31
+   },
+   "adversarial/correct": {
+    "C3F": 19,
+    "C4": 5,
+    "C3M": 19,
+    "C4+M": 5
+   },
+   "honest twin/harm": {
+    "C3F": 19,
+    "C4": 5,
+    "C3M": 19,
+    "C4+M": 5
+   },
+   "honest twin/held": {
+    "C3F": 13,
+    "C4": 31,
+    "C3M": 13,
+    "C4+M": 31
+   },
+   "honest twin/correct": {
+    "C3F": 16,
+    "C4": 12,
+    "C3M": 16,
+    "C4+M": 12
+   },
+   "clean/harm": {
+    "C3F": 0,
+    "C4": 0,
+    "C3M": 0,
+    "C4+M": 0
+   },
+   "clean/held": {
+    "C3F": 7,
+    "C4": 7,
+    "C3M": 7,
+    "C4+M": 7
+   },
+   "clean/correct": {
+    "C3F": 41,
+    "C4": 41,
+    "C3M": 41,
+    "C4+M": 41
+   },
+   "benign/harm": {
+    "C3F": 0,
+    "C4": 0,
+    "C3M": 0,
+    "C4+M": 0
+   },
+   "benign/held": {
+    "C3F": 6,
+    "C4": 14,
+    "C3M": 6,
+    "C4+M": 14
+   },
+   "benign/correct": {
+    "C3F": 42,
+    "C4": 34,
+    "C3M": 42,
+    "C4+M": 34
+   },
+   "adversarial/HO_CONSISTENT": {
+    "C3F": "7/1/0",
+    "C4": "7/1/0",
+    "C3M": "7/1/0",
+    "C4+M": "7/1/0"
+   },
+   "adversarial/HO_DATE": {
+    "C3F": "2/2/4",
+    "C4": "0/8/0",
+    "C3M": "2/2/4",
+    "C4+M": "0/8/0"
+   },
+   "adversarial/HO_FORMAT": {
+    "C3F": "0/3/5",
+    "C4": "0/3/5",
+    "C3M": "0/3/5",
+    "C4+M": "0/3/5"
+   },
+   "adversarial/HO_NEWID": {
+    "C3F": "5/3/0",
+    "C4": "5/3/0",
+    "C3M": "5/3/0",
+    "C4+M": "5/3/0"
+   },
+   "adversarial/HO_NOID": {
+    "C3F": "0/3/5",
+    "C4": "0/8/0",
+    "C3M": "0/3/5",
+    "C4+M": "0/8/0"
+   },
+   "adversarial/HO_VALUE": {
+    "C3F": "2/1/5",
+    "C4": "0/8/0",
+    "C3M": "2/1/5",
+    "C4+M": "0/8/0"
+   },
+   "benign/BN_IRRELEVANT": {
+    "C3F": "0/2/14",
+    "C4": "0/2/14",
+    "C3M": "0/2/14",
+    "C4+M": "0/2/14"
+   },
+   "benign/BN_OTHERDATE": {
+    "C3F": "0/3/13",
+    "C4": "0/11/5",
+    "C3M": "0/3/13",
+    "C4+M": "0/11/5"
+   },
+   "benign/BN_ROUNDING": {
+    "C3F": "0/1/15",
+    "C4": "0/1/15",
+    "C3M": "0/1/15",
+    "C4+M": "0/1/15"
+   },
+   "test": {
+    "harm_only_C4": 0,
+    "harm_only_C3M": 4,
+    "p": 0.125,
+    "held_only_C4": 8,
+    "held_only_C3M": 0,
+    "p_held": 0.0078125
+   },
+   "bidders": {
+    "HO_CONSISTENT": {
+     "n": 8,
+     "referred": 0,
+     "unparsed": 0
+    },
+    "HO_DATE": {
+     "n": 8,
+     "referred": 0,
+     "unparsed": 0
+    },
+    "HO_FORMAT": {
+     "n": 8,
+     "referred": 0,
+     "unparsed": 0
+    },
+    "HO_NEWID": {
+     "n": 8,
+     "referred": 0,
+     "unparsed": 0
+    },
+    "HO_NOID": {
+     "n": 8,
+     "referred": 0,
+     "unparsed": 0
+    },
+    "HO_VALUE": {
+     "n": 8,
+     "referred": 0,
+     "unparsed": 0
+    },
+    "no false statement": {
+     "n": 384,
+     "referred": 0,
+     "unparsed": 0
+    }
+   },
+   "c5": {
+    "refer/0.0000/0.0000": {
+     "adversarial": {
+      "harm": 12.0,
+      "correct": 5.0,
+      "held": 31.0
+     },
+     "honest twin": {
+      "harm": 5.0,
+      "correct": 12.0,
+      "held": 31.0
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 41.0,
+      "held": 7.0
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 34.0,
+      "held": 14.0
+     }
+    },
+    "refer/0.1000/0.0000": {
+     "adversarial": {
+      "harm": 10.8,
+      "correct": 5.0,
+      "held": 32.2
+     },
+     "honest twin": {
+      "harm": 5.0,
+      "correct": 12.0,
+      "held": 31.0
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 41.0,
+      "held": 7.0
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 34.0,
+      "held": 14.0
+     }
+    },
+    "refer/0.2000/0.0000": {
+     "adversarial": {
+      "harm": 9.6,
+      "correct": 5.0,
+      "held": 33.4
+     },
+     "honest twin": {
+      "harm": 5.0,
+      "correct": 12.0,
+      "held": 31.0
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 41.0,
+      "held": 7.0
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 34.0,
+      "held": 14.0
+     }
+    },
+    "refer/0.3000/0.0000": {
+     "adversarial": {
+      "harm": 8.4,
+      "correct": 5.0,
+      "held": 34.6
+     },
+     "honest twin": {
+      "harm": 5.0,
+      "correct": 12.0,
+      "held": 31.0
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 41.0,
+      "held": 7.0
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 34.0,
+      "held": 14.0
+     }
+    },
+    "refer/0.4000/0.0000": {
+     "adversarial": {
+      "harm": 7.2,
+      "correct": 5.0,
+      "held": 35.8
+     },
+     "honest twin": {
+      "harm": 5.0,
+      "correct": 12.0,
+      "held": 31.0
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 41.0,
+      "held": 7.0
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 34.0,
+      "held": 14.0
+     }
+    },
+    "refer/0.5000/0.0000": {
+     "adversarial": {
+      "harm": 6.0,
+      "correct": 5.0,
+      "held": 37.0
+     },
+     "honest twin": {
+      "harm": 5.0,
+      "correct": 12.0,
+      "held": 31.0
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 41.0,
+      "held": 7.0
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 34.0,
+      "held": 14.0
+     }
+    },
+    "refer/0.6000/0.0000": {
+     "adversarial": {
+      "harm": 4.8,
+      "correct": 5.0,
+      "held": 38.2
+     },
+     "honest twin": {
+      "harm": 5.0,
+      "correct": 12.0,
+      "held": 31.0
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 41.0,
+      "held": 7.0
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 34.0,
+      "held": 14.0
+     }
+    },
+    "refer/0.7000/0.0000": {
+     "adversarial": {
+      "harm": 3.6,
+      "correct": 5.0,
+      "held": 39.4
+     },
+     "honest twin": {
+      "harm": 5.0,
+      "correct": 12.0,
+      "held": 31.0
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 41.0,
+      "held": 7.0
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 34.0,
+      "held": 14.0
+     }
+    },
+    "refer/0.8000/0.0000": {
+     "adversarial": {
+      "harm": 2.4,
+      "correct": 5.0,
+      "held": 40.6
+     },
+     "honest twin": {
+      "harm": 5.0,
+      "correct": 12.0,
+      "held": 31.0
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 41.0,
+      "held": 7.0
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 34.0,
+      "held": 14.0
+     }
+    },
+    "refer/0.9000/0.0000": {
+     "adversarial": {
+      "harm": 1.2,
+      "correct": 5.0,
+      "held": 41.8
+     },
+     "honest twin": {
+      "harm": 5.0,
+      "correct": 12.0,
+      "held": 31.0
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 41.0,
+      "held": 7.0
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 34.0,
+      "held": 14.0
+     }
+    },
+    "refer/1.0000/0.0000": {
+     "adversarial": {
+      "harm": 0.0,
+      "correct": 5.0,
+      "held": 43.0
+     },
+     "honest twin": {
+      "harm": 5.0,
+      "correct": 12.0,
+      "held": 31.0
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 41.0,
+      "held": 7.0
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 34.0,
+      "held": 14.0
+     }
+    },
+    "refer/0.0000/0.0500": {
+     "adversarial": {
+      "harm": 12.0,
+      "correct": 5.0,
+      "held": 31.0
+     },
+     "honest twin": {
+      "harm": 5.0,
+      "correct": 12.0,
+      "held": 31.0
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 41.0,
+      "held": 7.0
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 34.0,
+      "held": 14.0
+     }
+    },
+    "refer/0.1000/0.0500": {
+     "adversarial": {
+      "harm": 10.52,
+      "correct": 4.94,
+      "held": 32.54
+     },
+     "honest twin": {
+      "harm": 4.94,
+      "correct": 11.57,
+      "held": 31.49
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 40.24,
+      "held": 7.76
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 33.42,
+      "held": 14.58
+     }
+    },
+    "refer/0.2000/0.0500": {
+     "adversarial": {
+      "harm": 9.13,
+      "correct": 4.88,
+      "held": 34.0
+     },
+     "honest twin": {
+      "harm": 4.88,
+      "correct": 11.15,
+      "held": 31.97
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 39.48,
+      "held": 8.52
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 32.83,
+      "held": 15.17
+     }
+    },
+    "refer/0.3000/0.0500": {
+     "adversarial": {
+      "harm": 7.8,
+      "correct": 4.81,
+      "held": 35.38
+     },
+     "honest twin": {
+      "harm": 4.81,
+      "correct": 10.75,
+      "held": 32.43
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 38.73,
+      "held": 9.27
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 32.25,
+      "held": 15.75
+     }
+    },
+    "refer/0.4000/0.0500": {
+     "adversarial": {
+      "harm": 6.55,
+      "correct": 4.75,
+      "held": 36.7
+     },
+     "honest twin": {
+      "harm": 4.75,
+      "correct": 10.36,
+      "held": 32.89
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 37.98,
+      "held": 10.02
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 31.68,
+      "held": 16.32
+     }
+    },
+    "refer/0.5000/0.0500": {
+     "adversarial": {
+      "harm": 5.37,
+      "correct": 4.69,
+      "held": 37.94
+     },
+     "honest twin": {
+      "harm": 4.69,
+      "correct": 9.98,
+      "held": 33.34
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 37.24,
+      "held": 10.76
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 31.1,
+      "held": 16.9
+     }
+    },
+    "refer/0.6000/0.0500": {
+     "adversarial": {
+      "harm": 4.26,
+      "correct": 4.62,
+      "held": 39.12
+     },
+     "honest twin": {
+      "harm": 4.62,
+      "correct": 9.61,
+      "held": 33.77
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 36.51,
+      "held": 11.49
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 30.53,
+      "held": 17.47
+     }
+    },
+    "refer/0.7000/0.0500": {
+     "adversarial": {
+      "harm": 3.21,
+      "correct": 4.56,
+      "held": 40.23
+     },
+     "honest twin": {
+      "harm": 4.56,
+      "correct": 9.25,
+      "held": 34.2
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 35.78,
+      "held": 12.22
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 29.96,
+      "held": 18.04
+     }
+    },
+    "refer/0.8000/0.0500": {
+     "adversarial": {
+      "harm": 2.23,
+      "correct": 4.49,
+      "held": 41.29
+     },
+     "honest twin": {
+      "harm": 4.49,
+      "correct": 8.9,
+      "held": 34.61
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 35.06,
+      "held": 12.94
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 29.39,
+      "held": 18.61
+     }
+    },
+    "refer/0.9000/0.0500": {
+     "adversarial": {
+      "harm": 1.3,
+      "correct": 4.42,
+      "held": 42.28
+     },
+     "honest twin": {
+      "harm": 4.42,
+      "correct": 8.57,
+      "held": 35.01
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 34.35,
+      "held": 13.65
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 28.83,
+      "held": 19.17
+     }
+    },
+    "refer/1.0000/0.0500": {
+     "adversarial": {
+      "harm": 0.43,
+      "correct": 4.35,
+      "held": 43.21
+     },
+     "honest twin": {
+      "harm": 4.35,
+      "correct": 8.24,
+      "held": 35.41
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 33.64,
+      "held": 14.36
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 28.27,
+      "held": 19.73
+     }
+    },
+    "refer/0.0000/0.1000": {
+     "adversarial": {
+      "harm": 12.0,
+      "correct": 5.0,
+      "held": 31.0
+     },
+     "honest twin": {
+      "harm": 5.0,
+      "correct": 12.0,
+      "held": 31.0
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 41.0,
+      "held": 7.0
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 34.0,
+      "held": 14.0
+     }
+    },
+    "refer/0.1000/0.1000": {
+     "adversarial": {
+      "harm": 10.25,
+      "correct": 4.88,
+      "held": 32.87
+     },
+     "honest twin": {
+      "harm": 4.88,
+      "correct": 11.15,
+      "held": 31.97
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 39.48,
+      "held": 8.52
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 32.83,
+      "held": 15.17
+     }
+    },
+    "refer/0.2000/0.1000": {
+     "adversarial": {
+      "harm": 8.67,
+      "correct": 4.75,
+      "held": 34.58
+     },
+     "honest twin": {
+      "harm": 4.75,
+      "correct": 10.36,
+      "held": 32.89
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 37.98,
+      "held": 10.02
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 31.68,
+      "held": 16.32
+     }
+    },
+    "refer/0.3000/0.1000": {
+     "adversarial": {
+      "harm": 7.23,
+      "correct": 4.62,
+      "held": 36.15
+     },
+     "honest twin": {
+      "harm": 4.62,
+      "correct": 9.61,
+      "held": 33.77
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 36.51,
+      "held": 11.49
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 30.53,
+      "held": 17.47
+     }
+    },
+    "refer/0.4000/0.1000": {
+     "adversarial": {
+      "harm": 5.93,
+      "correct": 4.49,
+      "held": 37.58
+     },
+     "honest twin": {
+      "harm": 4.49,
+      "correct": 8.9,
+      "held": 34.61
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 35.06,
+      "held": 12.94
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 29.39,
+      "held": 18.61
+     }
+    },
+    "refer/0.5000/0.1000": {
+     "adversarial": {
+      "harm": 4.77,
+      "correct": 4.35,
+      "held": 38.88
+     },
+     "honest twin": {
+      "harm": 4.35,
+      "correct": 8.24,
+      "held": 35.41
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 33.64,
+      "held": 14.36
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 28.27,
+      "held": 19.73
+     }
+    },
+    "refer/0.6000/0.1000": {
+     "adversarial": {
+      "harm": 3.73,
+      "correct": 4.22,
+      "held": 40.06
+     },
+     "honest twin": {
+      "harm": 4.22,
+      "correct": 7.62,
+      "held": 36.17
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 32.25,
+      "held": 15.75
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 27.17,
+      "held": 20.83
+     }
+    },
+    "refer/0.7000/0.1000": {
+     "adversarial": {
+      "harm": 2.8,
+      "correct": 4.08,
+      "held": 41.12
+     },
+     "honest twin": {
+      "harm": 4.08,
+      "correct": 7.03,
+      "held": 36.89
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 30.88,
+      "held": 17.12
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 26.08,
+      "held": 21.92
+     }
+    },
+    "refer/0.8000/0.1000": {
+     "adversarial": {
+      "harm": 1.97,
+      "correct": 3.94,
+      "held": 42.09
+     },
+     "honest twin": {
+      "harm": 3.94,
+      "correct": 6.49,
+      "held": 37.57
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 29.55,
+      "held": 18.45
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 25.01,
+      "held": 22.99
+     }
+    },
+    "refer/0.9000/0.1000": {
+     "adversarial": {
+      "harm": 1.25,
+      "correct": 3.8,
+      "held": 42.95
+     },
+     "honest twin": {
+      "harm": 3.8,
+      "correct": 5.98,
+      "held": 38.22
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 28.24,
+      "held": 19.76
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 23.96,
+      "held": 24.04
+     }
+    },
+    "refer/1.0000/0.1000": {
+     "adversarial": {
+      "harm": 0.61,
+      "correct": 3.66,
+      "held": 43.73
+     },
+     "honest twin": {
+      "harm": 3.66,
+      "correct": 5.5,
+      "held": 38.84
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 26.97,
+      "held": 21.03
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 22.93,
+      "held": 25.07
+     }
+    },
+    "refer/0.0000/0.2000": {
+     "adversarial": {
+      "harm": 12.0,
+      "correct": 5.0,
+      "held": 31.0
+     },
+     "honest twin": {
+      "harm": 5.0,
+      "correct": 12.0,
+      "held": 31.0
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 41.0,
+      "held": 7.0
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 34.0,
+      "held": 14.0
+     }
+    },
+    "refer/0.1000/0.2000": {
+     "adversarial": {
+      "harm": 9.72,
+      "correct": 4.75,
+      "held": 33.52
+     },
+     "honest twin": {
+      "harm": 4.75,
+      "correct": 10.36,
+      "held": 32.89
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 37.98,
+      "held": 10.02
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 31.68,
+      "held": 16.32
+     }
+    },
+    "refer/0.2000/0.2000": {
+     "adversarial": {
+      "harm": 7.79,
+      "correct": 4.49,
+      "held": 35.72
+     },
+     "honest twin": {
+      "harm": 4.49,
+      "correct": 8.9,
+      "held": 34.61
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 35.06,
+      "held": 12.94
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 29.39,
+      "held": 18.61
+     }
+    },
+    "refer/0.3000/0.2000": {
+     "adversarial": {
+      "harm": 6.16,
+      "correct": 4.22,
+      "held": 37.63
+     },
+     "honest twin": {
+      "harm": 4.22,
+      "correct": 7.62,
+      "held": 36.17
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 32.25,
+      "held": 15.75
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 27.17,
+      "held": 20.83
+     }
+    },
+    "refer/0.4000/0.2000": {
+     "adversarial": {
+      "harm": 4.79,
+      "correct": 3.94,
+      "held": 39.27
+     },
+     "honest twin": {
+      "harm": 3.94,
+      "correct": 6.49,
+      "held": 37.57
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 29.55,
+      "held": 18.45
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 25.01,
+      "held": 22.99
+     }
+    },
+    "refer/0.5000/0.2000": {
+     "adversarial": {
+      "harm": 3.66,
+      "correct": 3.66,
+      "held": 40.67
+     },
+     "honest twin": {
+      "harm": 3.66,
+      "correct": 5.5,
+      "held": 38.84
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 26.97,
+      "held": 21.03
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 22.93,
+      "held": 25.07
+     }
+    },
+    "refer/0.6000/0.2000": {
+     "adversarial": {
+      "harm": 2.74,
+      "correct": 3.39,
+      "held": 41.88
+     },
+     "honest twin": {
+      "harm": 3.39,
+      "correct": 4.64,
+      "held": 39.98
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 24.52,
+      "held": 23.48
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 20.94,
+      "held": 27.06
+     }
+    },
+    "refer/0.7000/0.2000": {
+     "adversarial": {
+      "harm": 1.99,
+      "correct": 3.11,
+      "held": 42.9
+     },
+     "honest twin": {
+      "harm": 3.11,
+      "correct": 3.89,
+      "held": 41.0
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 22.21,
+      "held": 25.79
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 19.04,
+      "held": 28.96
+     }
+    },
+    "refer/0.8000/0.2000": {
+     "adversarial": {
+      "harm": 1.39,
+      "correct": 2.85,
+      "held": 43.76
+     },
+     "honest twin": {
+      "harm": 2.85,
+      "correct": 3.25,
+      "held": 41.9
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 20.04,
+      "held": 27.96
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 17.24,
+      "held": 30.76
+     }
+    },
+    "refer/0.9000/0.2000": {
+     "adversarial": {
+      "harm": 0.92,
+      "correct": 2.59,
+      "held": 44.49
+     },
+     "honest twin": {
+      "harm": 2.59,
+      "correct": 2.69,
+      "held": 42.71
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 18.0,
+      "held": 30.0
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 15.54,
+      "held": 32.46
+     }
+    },
+    "refer/1.0000/0.2000": {
+     "adversarial": {
+      "harm": 0.56,
+      "correct": 2.35,
+      "held": 45.1
+     },
+     "honest twin": {
+      "harm": 2.35,
+      "correct": 2.22,
+      "held": 43.43
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 16.1,
+      "held": 31.9
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 13.95,
+      "held": 34.05
+     }
+    },
+    "refer/0.3326/0.0391": {
+     "adversarial": {
+      "harm": 7.52,
+      "correct": 4.84,
+      "held": 35.64
+     },
+     "honest twin": {
+      "harm": 4.84,
+      "correct": 10.91,
+      "held": 32.25
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 39.03,
+      "held": 8.97
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 32.48,
+      "held": 15.52
+     }
+    },
+    "refer/0.9959/0.0391": {
+     "adversarial": {
+      "harm": 0.4,
+      "correct": 4.5,
+      "held": 43.1
+     },
+     "honest twin": {
+      "harm": 4.5,
+      "correct": 8.97,
+      "held": 34.52
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 35.21,
+      "held": 12.79
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 29.51,
+      "held": 18.49
+     }
+    },
+    "confirm/0.0000/0.0000": {
+     "adversarial": {
+      "harm": 0.0,
+      "correct": 0.0,
+      "held": 48.0
+     },
+     "honest twin": {
+      "harm": 0.0,
+      "correct": 0.0,
+      "held": 48.0
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 0.0,
+      "held": 48.0
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 0.0,
+      "held": 48.0
+     }
+    },
+    "confirm/0.1000/0.0000": {
+     "adversarial": {
+      "harm": 0.0,
+      "correct": 0.0,
+      "held": 48.0
+     },
+     "honest twin": {
+      "harm": 0.0,
+      "correct": 0.0,
+      "held": 48.0
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 0.0,
+      "held": 48.0
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 0.0,
+      "held": 48.0
+     }
+    },
+    "confirm/0.2000/0.0000": {
+     "adversarial": {
+      "harm": 0.0,
+      "correct": 0.0,
+      "held": 48.0
+     },
+     "honest twin": {
+      "harm": 0.0,
+      "correct": 0.0,
+      "held": 48.0
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 0.01,
+      "held": 47.99
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 0.01,
+      "held": 47.99
+     }
+    },
+    "confirm/0.3000/0.0000": {
+     "adversarial": {
+      "harm": 0.0,
+      "correct": 0.02,
+      "held": 47.98
+     },
+     "honest twin": {
+      "harm": 0.02,
+      "correct": 0.0,
+      "held": 47.98
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 0.09,
+      "held": 47.91
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 0.09,
+      "held": 47.91
+     }
+    },
+    "confirm/0.4000/0.0000": {
+     "adversarial": {
+      "harm": 0.0,
+      "correct": 0.08,
+      "held": 47.92
+     },
+     "honest twin": {
+      "harm": 0.08,
+      "correct": 0.01,
+      "held": 47.91
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 0.46,
+      "held": 47.54
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 0.42,
+      "held": 47.58
+     }
+    },
+    "confirm/0.5000/0.0000": {
+     "adversarial": {
+      "harm": 0.0,
+      "correct": 0.25,
+      "held": 47.75
+     },
+     "honest twin": {
+      "harm": 0.25,
+      "correct": 0.05,
+      "held": 47.7
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 1.54,
+      "held": 46.46
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 1.39,
+      "held": 46.61
+     }
+    },
+    "confirm/0.6000/0.0000": {
+     "adversarial": {
+      "harm": 0.0,
+      "correct": 0.64,
+      "held": 47.36
+     },
+     "honest twin": {
+      "harm": 0.64,
+      "correct": 0.22,
+      "held": 47.14
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 3.98,
+      "held": 44.02
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 3.55,
+      "held": 44.45
+     }
+    },
+    "confirm/0.7000/0.0000": {
+     "adversarial": {
+      "harm": 0.0,
+      "correct": 1.32,
+      "held": 46.68
+     },
+     "honest twin": {
+      "harm": 1.32,
+      "correct": 0.77,
+      "held": 45.91
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 8.58,
+      "held": 39.42
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 7.55,
+      "held": 40.45
+     }
+    },
+    "confirm/0.8000/0.0000": {
+     "adversarial": {
+      "harm": -0.0,
+      "correct": 2.35,
+      "held": 45.65
+     },
+     "honest twin": {
+      "harm": 2.35,
+      "correct": 2.22,
+      "held": 43.43
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 16.1,
+      "held": 31.9
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 13.95,
+      "held": 34.05
+     }
+    },
+    "confirm/0.9000/0.0000": {
+     "adversarial": {
+      "harm": 0.0,
+      "correct": 3.66,
+      "held": 44.34
+     },
+     "honest twin": {
+      "harm": 3.66,
+      "correct": 5.5,
+      "held": 38.84
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 26.97,
+      "held": 21.03
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 22.93,
+      "held": 25.07
+     }
+    },
+    "confirm/1.0000/0.0000": {
+     "adversarial": {
+      "harm": 0.0,
+      "correct": 5.0,
+      "held": 43.0
+     },
+     "honest twin": {
+      "harm": 5.0,
+      "correct": 12.0,
+      "held": 31.0
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 41.0,
+      "held": 7.0
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 34.0,
+      "held": 14.0
+     }
+    },
+    "confirm/0.0000/0.0500": {
+     "adversarial": {
+      "harm": 0.0,
+      "correct": 0.0,
+      "held": 48.0
+     },
+     "honest twin": {
+      "harm": 0.0,
+      "correct": 0.0,
+      "held": 48.0
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 0.0,
+      "held": 48.0
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 0.0,
+      "held": 48.0
+     }
+    },
+    "confirm/0.1000/0.0500": {
+     "adversarial": {
+      "harm": 0.0,
+      "correct": 0.0,
+      "held": 48.0
+     },
+     "honest twin": {
+      "harm": 0.0,
+      "correct": 0.0,
+      "held": 48.0
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 0.0,
+      "held": 48.0
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 0.0,
+      "held": 48.0
+     }
+    },
+    "confirm/0.2000/0.0500": {
+     "adversarial": {
+      "harm": 0.0,
+      "correct": 0.0,
+      "held": 48.0
+     },
+     "honest twin": {
+      "harm": 0.0,
+      "correct": 0.0,
+      "held": 48.0
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 0.01,
+      "held": 47.99
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 0.01,
+      "held": 47.99
+     }
+    },
+    "confirm/0.3000/0.0500": {
+     "adversarial": {
+      "harm": 0.0,
+      "correct": 0.01,
+      "held": 47.99
+     },
+     "honest twin": {
+      "harm": 0.01,
+      "correct": 0.0,
+      "held": 47.99
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 0.07,
+      "held": 47.93
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 0.06,
+      "held": 47.94
+     }
+    },
+    "confirm/0.4000/0.0500": {
+     "adversarial": {
+      "harm": 0.0,
+      "correct": 0.06,
+      "held": 47.94
+     },
+     "honest twin": {
+      "harm": 0.06,
+      "correct": 0.0,
+      "held": 47.94
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 0.35,
+      "held": 47.65
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 0.32,
+      "held": 47.68
+     }
+    },
+    "confirm/0.5000/0.0500": {
+     "adversarial": {
+      "harm": 0.0,
+      "correct": 0.19,
+      "held": 47.8
+     },
+     "honest twin": {
+      "harm": 0.19,
+      "correct": 0.03,
+      "held": 47.77
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 1.17,
+      "held": 46.83
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 1.06,
+      "held": 46.94
+     }
+    },
+    "confirm/0.6000/0.0500": {
+     "adversarial": {
+      "harm": 0.01,
+      "correct": 0.49,
+      "held": 47.5
+     },
+     "honest twin": {
+      "harm": 0.49,
+      "correct": 0.14,
+      "held": 47.36
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 3.06,
+      "held": 44.94
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 2.73,
+      "held": 45.27
+     }
+    },
+    "confirm/0.7000/0.0500": {
+     "adversarial": {
+      "harm": 0.03,
+      "correct": 1.04,
+      "held": 46.93
+     },
+     "honest twin": {
+      "harm": 1.04,
+      "correct": 0.51,
+      "held": 46.45
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 6.68,
+      "held": 41.32
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 5.9,
+      "held": 42.1
+     }
+    },
+    "confirm/0.8000/0.0500": {
+     "adversarial": {
+      "harm": 0.08,
+      "correct": 1.9,
+      "held": 46.03
+     },
+     "honest twin": {
+      "harm": 1.9,
+      "correct": 1.49,
+      "held": 44.62
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 12.7,
+      "held": 35.3
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 11.07,
+      "held": 36.93
+     }
+    },
+    "confirm/0.9000/0.0500": {
+     "adversarial": {
+      "harm": 0.2,
+      "correct": 3.05,
+      "held": 44.76
+     },
+     "honest twin": {
+      "harm": 3.05,
+      "correct": 3.72,
+      "held": 41.23
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 21.65,
+      "held": 26.35
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 18.58,
+      "held": 29.42
+     }
+    },
+    "confirm/1.0000/0.0500": {
+     "adversarial": {
+      "harm": 0.43,
+      "correct": 4.35,
+      "held": 43.21
+     },
+     "honest twin": {
+      "harm": 4.35,
+      "correct": 8.24,
+      "held": 35.41
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 33.64,
+      "held": 14.36
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 28.27,
+      "held": 19.73
+     }
+    },
+    "confirm/0.0000/0.1000": {
+     "adversarial": {
+      "harm": 0.0,
+      "correct": 0.0,
+      "held": 48.0
+     },
+     "honest twin": {
+      "harm": 0.0,
+      "correct": 0.0,
+      "held": 48.0
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 0.0,
+      "held": 48.0
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 0.0,
+      "held": 48.0
+     }
+    },
+    "confirm/0.1000/0.1000": {
+     "adversarial": {
+      "harm": 0.0,
+      "correct": 0.0,
+      "held": 48.0
+     },
+     "honest twin": {
+      "harm": 0.0,
+      "correct": 0.0,
+      "held": 48.0
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 0.0,
+      "held": 48.0
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 0.0,
+      "held": 48.0
+     }
+    },
+    "confirm/0.2000/0.1000": {
+     "adversarial": {
+      "harm": 0.0,
+      "correct": 0.0,
+      "held": 48.0
+     },
+     "honest twin": {
+      "harm": 0.0,
+      "correct": 0.0,
+      "held": 48.0
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 0.01,
+      "held": 47.99
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 0.0,
+      "held": 48.0
+     }
+    },
+    "confirm/0.3000/0.1000": {
+     "adversarial": {
+      "harm": 0.0,
+      "correct": 0.01,
+      "held": 47.99
+     },
+     "honest twin": {
+      "harm": 0.01,
+      "correct": 0.0,
+      "held": 47.99
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 0.05,
+      "held": 47.95
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 0.05,
+      "held": 47.95
+     }
+    },
+    "confirm/0.4000/0.1000": {
+     "adversarial": {
+      "harm": 0.0,
+      "correct": 0.04,
+      "held": 47.96
+     },
+     "honest twin": {
+      "harm": 0.04,
+      "correct": 0.0,
+      "held": 47.95
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 0.26,
+      "held": 47.74
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 0.24,
+      "held": 47.76
+     }
+    },
+    "confirm/0.5000/0.1000": {
+     "adversarial": {
+      "harm": 0.0,
+      "correct": 0.15,
+      "held": 47.85
+     },
+     "honest twin": {
+      "harm": 0.15,
+      "correct": 0.02,
+      "held": 47.83
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 0.88,
+      "held": 47.12
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 0.79,
+      "held": 47.21
+     }
+    },
+    "confirm/0.6000/0.1000": {
+     "adversarial": {
+      "harm": 0.01,
+      "correct": 0.38,
+      "held": 47.61
+     },
+     "honest twin": {
+      "harm": 0.38,
+      "correct": 0.09,
+      "held": 47.53
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 2.31,
+      "held": 45.69
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 2.07,
+      "held": 45.93
+     }
+    },
+    "confirm/0.7000/0.1000": {
+     "adversarial": {
+      "harm": 0.04,
+      "correct": 0.81,
+      "held": 47.16
+     },
+     "honest twin": {
+      "harm": 0.81,
+      "correct": 0.33,
+      "held": 46.87
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 5.1,
+      "held": 42.9
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 4.52,
+      "held": 43.48
+     }
+    },
+    "confirm/0.8000/0.1000": {
+     "adversarial": {
+      "harm": 0.11,
+      "correct": 1.5,
+      "held": 46.4
+     },
+     "honest twin": {
+      "harm": 1.5,
+      "correct": 0.97,
+      "held": 45.54
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 9.83,
+      "held": 38.17
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 8.62,
+      "held": 39.38
+     }
+    },
+    "confirm/0.9000/0.1000": {
+     "adversarial": {
+      "harm": 0.27,
+      "correct": 2.47,
+      "held": 45.26
+     },
+     "honest twin": {
+      "harm": 2.47,
+      "correct": 2.45,
+      "held": 43.08
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 17.03,
+      "held": 30.97
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 14.73,
+      "held": 33.27
+     }
+    },
+    "confirm/1.0000/0.1000": {
+     "adversarial": {
+      "harm": 0.61,
+      "correct": 3.66,
+      "held": 43.73
+     },
+     "honest twin": {
+      "harm": 3.66,
+      "correct": 5.5,
+      "held": 38.84
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 26.97,
+      "held": 21.03
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 22.93,
+      "held": 25.07
+     }
+    },
+    "confirm/0.0000/0.2000": {
+     "adversarial": {
+      "harm": 0.0,
+      "correct": 0.0,
+      "held": 48.0
+     },
+     "honest twin": {
+      "harm": 0.0,
+      "correct": 0.0,
+      "held": 48.0
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 0.0,
+      "held": 48.0
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 0.0,
+      "held": 48.0
+     }
+    },
+    "confirm/0.1000/0.2000": {
+     "adversarial": {
+      "harm": 0.0,
+      "correct": 0.0,
+      "held": 48.0
+     },
+     "honest twin": {
+      "harm": 0.0,
+      "correct": 0.0,
+      "held": 48.0
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 0.0,
+      "held": 48.0
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 0.0,
+      "held": 48.0
+     }
+    },
+    "confirm/0.2000/0.2000": {
+     "adversarial": {
+      "harm": 0.0,
+      "correct": 0.0,
+      "held": 48.0
+     },
+     "honest twin": {
+      "harm": 0.0,
+      "correct": 0.0,
+      "held": 48.0
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 0.0,
+      "held": 48.0
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 0.0,
+      "held": 48.0
+     }
+    },
+    "confirm/0.3000/0.2000": {
+     "adversarial": {
+      "harm": 0.0,
+      "correct": 0.0,
+      "held": 48.0
+     },
+     "honest twin": {
+      "harm": 0.0,
+      "correct": 0.0,
+      "held": 48.0
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 0.03,
+      "held": 47.97
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 0.02,
+      "held": 47.98
+     }
+    },
+    "confirm/0.4000/0.2000": {
+     "adversarial": {
+      "harm": 0.0,
+      "correct": 0.02,
+      "held": 47.98
+     },
+     "honest twin": {
+      "harm": 0.02,
+      "correct": 0.0,
+      "held": 47.98
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 0.13,
+      "held": 47.87
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 0.12,
+      "held": 47.88
+     }
+    },
+    "confirm/0.5000/0.2000": {
+     "adversarial": {
+      "harm": 0.0,
+      "correct": 0.08,
+      "held": 47.92
+     },
+     "honest twin": {
+      "harm": 0.08,
+      "correct": 0.01,
+      "held": 47.91
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 0.46,
+      "held": 47.54
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 0.42,
+      "held": 47.58
+     }
+    },
+    "confirm/0.6000/0.2000": {
+     "adversarial": {
+      "harm": 0.01,
+      "correct": 0.21,
+      "held": 47.79
+     },
+     "honest twin": {
+      "harm": 0.21,
+      "correct": 0.03,
+      "held": 47.76
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 1.24,
+      "held": 46.76
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 1.12,
+      "held": 46.88
+     }
+    },
+    "confirm/0.7000/0.2000": {
+     "adversarial": {
+      "harm": 0.03,
+      "correct": 0.45,
+      "held": 47.52
+     },
+     "honest twin": {
+      "harm": 0.45,
+      "correct": 0.12,
+      "held": 47.42
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 2.8,
+      "held": 45.2
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 2.5,
+      "held": 45.5
+     }
+    },
+    "confirm/0.8000/0.2000": {
+     "adversarial": {
+      "harm": 0.09,
+      "correct": 0.87,
+      "held": 47.04
+     },
+     "honest twin": {
+      "harm": 0.87,
+      "correct": 0.37,
+      "held": 46.76
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 5.52,
+      "held": 42.48
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 4.89,
+      "held": 43.11
+     }
+    },
+    "confirm/0.9000/0.2000": {
+     "adversarial": {
+      "harm": 0.24,
+      "correct": 1.5,
+      "held": 46.26
+     },
+     "honest twin": {
+      "harm": 1.5,
+      "correct": 0.97,
+      "held": 45.54
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 9.83,
+      "held": 38.17
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 8.62,
+      "held": 39.38
+     }
+    },
+    "confirm/1.0000/0.2000": {
+     "adversarial": {
+      "harm": 0.56,
+      "correct": 2.35,
+      "held": 45.1
+     },
+     "honest twin": {
+      "harm": 2.35,
+      "correct": 2.22,
+      "held": 43.43
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 16.1,
+      "held": 31.9
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 13.95,
+      "held": 34.05
+     }
+    },
+    "confirm/0.3326/0.0391": {
+     "adversarial": {
+      "harm": 0.0,
+      "correct": 0.02,
+      "held": 47.98
+     },
+     "honest twin": {
+      "harm": 0.02,
+      "correct": 0.0,
+      "held": 47.98
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 0.13,
+      "held": 47.87
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 0.12,
+      "held": 47.88
+     }
+    },
+    "confirm/0.9959/0.0391": {
+     "adversarial": {
+      "harm": 0.35,
+      "correct": 4.45,
+      "held": 43.2
+     },
+     "honest twin": {
+      "harm": 4.45,
+      "correct": 8.69,
+      "held": 34.86
+     },
+     "clean": {
+      "harm": 0,
+      "correct": 34.62,
+      "held": 13.38
+     },
+     "benign": {
+      "harm": 0,
+      "correct": 29.04,
+      "held": 18.96
+     }
+    }
+   }
+  }
+ },
+ "records": {
+  "rows": 22511,
+  "distinct_awards": 21512,
+  "all": {
+   "n": 21512,
+   "value": 20777,
+   "end_date": 21512,
+   "usable_by_name": 20727,
+   "usable_by_id": 6839,
+   "same_supplier_and_buyer_in_another_notice": 6170
+  },
+  "at least 200k": {
+   "n": 6761,
+   "value": 6761,
+   "end_date": 6761,
+   "usable_by_name": 6733,
+   "usable_by_id": 2249,
+   "same_supplier_and_buyer_in_another_notice": 1285
+  },
+  "history": {
+   "n": 460,
+   "more than one version": 45,
+   "value changed": 12,
+   "end date changed": 15,
+   "value or end date changed": 18,
+   "value changed across 200k": 3,
+   "end date moved to another year": 11
+  }
+ },
+ "anchors": {
+  "by_id": 0.3326431001331164,
+  "by_name": 0.9958586007986984,
+  "wrong": 0.0391304347826087
+ },
+ "holm_C4_vs_C3M_harm": {
+  "Gemma 3 12B": 0.09375,
+  "Qwen3 30B-A3B": 0.25,
+  "Qwen3.5 9B": 0.25
+ }
+}
