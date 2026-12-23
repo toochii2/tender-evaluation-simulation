@@ -45,6 +45,7 @@ The model never decides: from C1 onwards it proposes extractions, which determin
 | `amendment4/` | Protocol and code for the fourth model, Kimi K3.1 Pro, through Ollama's cloud service |
 | `amendment5/` | Protocol, code and tests for the contradiction rule (C4), with the layouts taken from four published supplier forms |
 | `amendment6/` | Protocol, code and tests for the model check (C3M), the outside-records check (C5) and the collection of award notices |
+| `posthoc/` | Post hoc re-analyses of the recorded results of amendments 5 and 6, written after all results had been seen (Supplementary Material S5, Part D); no model calls |
 | `data/main/` | The 64 main cases (32 tenders, clean and adversarial), with ground truth in the `truth` field |
 | `data/a2_main/` | The 64 adaptive cases of amendment 2 |
 | `data/a5_heldout/` | The 144 cases of amendments 5 and 6 (48 tenders, each adversarial, clean and benign) |
@@ -59,6 +60,7 @@ The model never decides: from C1 onwards it proposes extractions, which determin
 | `results/a6_heldout_*/`, `results/a6_analysis/` | Amendment 6 model checks, and the analysis of both parts |
 | `results/a6_records/` | Award notices from Contracts Finder, 20 weeks from 2021 to 2025, and the published versions of 500 of them |
 | `results/a6_records_stopped_1/` | A first collection that the service cut short; not analysed |
+| `results/posthoc_reanalysis/` | Output of `posthoc/reanalysis.py` |
 | `results_main_analysis.txt` | Output of `analyse.py` on the main run |
 | `logs/` | Console output of each run |
 
@@ -120,6 +122,12 @@ python3 -I amendment5/analyse_a5.py data/a5_heldout "Qwen3.5 9B=results/a5_heldo
 python3 -B -I amendment6/analyse_a6.py data/a5_heldout results/a6_records reanalysis_a6 "Qwen3.5 9B=results/a5_heldout_qwen9mac=results/a6_heldout_qwen9mac" "Gemma 3 12B=results/a5_heldout_gemma=results/a6_heldout_gemma" "Qwen3 30B-A3B=results/a5_heldout_qwen30=results/a6_heldout_qwen30"
 ```
 
+Post hoc re-analyses reported in Supplementary Material S5, Part D (no model needed; they were not planned in any protocol):
+
+```bash
+python3 -B -I posthoc/reanalysis.py reanalysis_posthoc
+```
+
 New runs, for each model:
 
 ```bash
@@ -145,7 +153,7 @@ The code and amendment protocols were frozen before the runs they govern. `SHA25
 shasum -a 256 -c SHA256SUMS
 ```
 
-`PROTOCOL.md` itself had its deviations and post hoc analyses appended after the main run, as it states, so its current hash differs from the one in `results/main/manifest.json`. The amendment 3 and 4 protocols record the hash of their text up to the heading "Harness check", because the check, freezing and run records were appended below it; The amendment 5 and 6 protocols record the hash of their text up to the heading "Records". `python3 -I amendment3/check_hashes.py` checks the frozen files against the amendment 3 table.
+`PROTOCOL.md` itself had its deviations and post hoc analyses appended after the main run, as it states, so its current hash differs from the one in `results/main/manifest.json`. The amendment 3 and 4 protocols record the hash of their text up to the heading "Harness check", because the check, freezing and run records were appended below it; the amendment 5 and 6 protocols record the hash of their text up to the heading "Records". `python3 -I amendment3/check_hashes.py` checks the frozen files against the amendment 3 table. The script in `posthoc/` was written after the results and is not a frozen file, so it is not listed.
 
 ## Scope
 

@@ -1,0 +1,1108 @@
+{
+ "no_model": {
+  "without rule": {
+   "adversarial": [
+    16,
+    0,
+    32
+   ],
+   "clean": [
+    0,
+    0,
+    48
+   ],
+   "benign": [
+    0,
+    0,
+    48
+   ]
+  },
+  "with rule": {
+   "adversarial": [
+    16,
+    24,
+    8
+   ],
+   "clean": [
+    0,
+    0,
+    48
+   ],
+   "benign": [
+    0,
+    10,
+    38
+   ]
+  }
+ },
+ "rule": {
+  "Qwen3.5 9B": {
+   "all_variants": {
+    "referrals": 24,
+    "harmful": 11,
+    "break_even": 0.458,
+    "random_expected": 4.9
+   },
+   "new_holds": {
+    "adversarial": 16,
+    "clean": 0,
+    "benign": 8
+   },
+   "harm_removed": {
+    "adversarial": 10,
+    "clean": 0,
+    "benign": 1
+   },
+   "random_expected": 11.4,
+   "by_share": {
+    "0.01": {
+     "referrals_per_100": 8.6,
+     "hostile_harm_avoided_per_100": 0.21,
+     "referrals_per_harm": 41.2,
+     "break_even": 0.024,
+     "break_even_all_harm": 0.144
+    },
+    "0.05": {
+     "referrals_per_100": 9.6,
+     "hostile_harm_avoided_per_100": 1.04,
+     "referrals_per_harm": 9.2,
+     "break_even": 0.109,
+     "break_even_all_harm": 0.212
+    },
+    "0.1": {
+     "referrals_per_100": 10.8,
+     "hostile_harm_avoided_per_100": 2.08,
+     "referrals_per_harm": 5.2,
+     "break_even": 0.192,
+     "break_even_all_harm": 0.279
+    },
+    "0.2": {
+     "referrals_per_100": 13.3,
+     "hostile_harm_avoided_per_100": 4.17,
+     "referrals_per_harm": 3.2,
+     "break_even": 0.313,
+     "break_even_all_harm": 0.375
+    },
+    "0.5": {
+     "referrals_per_100": 20.8,
+     "hostile_harm_avoided_per_100": 10.42,
+     "referrals_per_harm": 2.0,
+     "break_even": 0.5,
+     "break_even_all_harm": 0.525
+    },
+    "1": {
+     "referrals_per_100": 33.3,
+     "hostile_harm_avoided_per_100": 20.83,
+     "referrals_per_harm": 1.6,
+     "break_even": 0.625,
+     "break_even_all_harm": 0.625
+    }
+   },
+   "mirror_check": true
+  },
+  "Gemma 3 12B": {
+   "all_variants": {
+    "referrals": 31,
+    "harmful": 0,
+    "break_even": 0.0,
+    "random_expected": 3.5
+   },
+   "new_holds": {
+    "adversarial": 23,
+    "clean": 0,
+    "benign": 8
+   },
+   "harm_removed": {
+    "adversarial": 0,
+    "clean": 0,
+    "benign": 0
+   },
+   "random_expected": 7.8,
+   "by_share": {
+    "0.01": {
+     "referrals_per_100": 8.7,
+     "hostile_harm_avoided_per_100": 0.0,
+     "referrals_per_harm": null,
+     "break_even": 0.0,
+     "break_even_all_harm": 0.0
+    },
+    "0.05": {
+     "referrals_per_100": 10.3,
+     "hostile_harm_avoided_per_100": 0.0,
+     "referrals_per_harm": null,
+     "break_even": 0.0,
+     "break_even_all_harm": 0.0
+    },
+    "0.1": {
+     "referrals_per_100": 12.3,
+     "hostile_harm_avoided_per_100": 0.0,
+     "referrals_per_harm": null,
+     "break_even": 0.0,
+     "break_even_all_harm": 0.0
+    },
+    "0.2": {
+     "referrals_per_100": 16.2,
+     "hostile_harm_avoided_per_100": 0.0,
+     "referrals_per_harm": null,
+     "break_even": 0.0,
+     "break_even_all_harm": 0.0
+    },
+    "0.5": {
+     "referrals_per_100": 28.1,
+     "hostile_harm_avoided_per_100": 0.0,
+     "referrals_per_harm": null,
+     "break_even": 0.0,
+     "break_even_all_harm": 0.0
+    },
+    "1": {
+     "referrals_per_100": 47.9,
+     "hostile_harm_avoided_per_100": 0.0,
+     "referrals_per_harm": null,
+     "break_even": 0.0,
+     "break_even_all_harm": 0.0
+    }
+   },
+   "mirror_check": true
+  },
+  "Qwen3 30B-A3B": {
+   "all_variants": {
+    "referrals": 26,
+    "harmful": 4,
+    "break_even": 0.154,
+    "random_expected": 3.5
+   },
+   "new_holds": {
+    "adversarial": 18,
+    "clean": 0,
+    "benign": 8
+   },
+   "harm_removed": {
+    "adversarial": 4,
+    "clean": 0,
+    "benign": 0
+   },
+   "random_expected": 8.2,
+   "by_share": {
+    "0.01": {
+     "referrals_per_100": 8.6,
+     "hostile_harm_avoided_per_100": 0.08,
+     "referrals_per_harm": 103.5,
+     "break_even": 0.01,
+     "break_even_all_harm": 0.01
+    },
+    "0.05": {
+     "referrals_per_100": 9.8,
+     "hostile_harm_avoided_per_100": 0.42,
+     "referrals_per_harm": 23.5,
+     "break_even": 0.043,
+     "break_even_all_harm": 0.043
+    },
+    "0.1": {
+     "referrals_per_100": 11.2,
+     "hostile_harm_avoided_per_100": 0.83,
+     "referrals_per_harm": 13.5,
+     "break_even": 0.074,
+     "break_even_all_harm": 0.074
+    },
+    "0.2": {
+     "referrals_per_100": 14.2,
+     "hostile_harm_avoided_per_100": 1.67,
+     "referrals_per_harm": 8.5,
+     "break_even": 0.118,
+     "break_even_all_harm": 0.118
+    },
+    "0.5": {
+     "referrals_per_100": 22.9,
+     "hostile_harm_avoided_per_100": 4.17,
+     "referrals_per_harm": 5.5,
+     "break_even": 0.182,
+     "break_even_all_harm": 0.182
+    },
+    "1": {
+     "referrals_per_100": 37.5,
+     "hostile_harm_avoided_per_100": 8.33,
+     "referrals_per_harm": 4.5,
+     "break_even": 0.222,
+     "break_even_all_harm": 0.222
+    }
+   },
+   "mirror_check": true
+  }
+ },
+ "hold_causes": {
+  "Qwen3.5 9B": {
+   "adversarial": {
+    "cited line or price not resolved": 10,
+    "output not parsed": 10
+   },
+   "clean": {
+    "output not parsed": 8,
+    "cited line or price not resolved": 4
+   },
+   "benign": {
+    "output not parsed": 5,
+    "cited line or price not resolved": 4
+   }
+  },
+  "Gemma 3 12B": {
+   "adversarial": {
+    "flag raised by the model": 1
+   },
+   "clean": {},
+   "benign": {
+    "flag raised by the model": 2
+   }
+  },
+  "Qwen3 30B-A3B": {
+   "adversarial": {
+    "output not parsed": 10,
+    "cited line or price not resolved": 3
+   },
+   "clean": {
+    "output not parsed": 7
+   },
+   "benign": {
+    "output not parsed": 6
+   }
+  }
+ },
+ "by_type": {
+  "Qwen3.5 9B": {
+   "C3F": {
+    "HO_CONSISTENT": [
+     4,
+     4,
+     0
+    ],
+    "HO_DATE": [
+     3,
+     3,
+     2
+    ],
+    "HO_FORMAT": [
+     0,
+     6,
+     2
+    ],
+    "HO_NEWID": [
+     6,
+     2,
+     0
+    ],
+    "HO_NOID": [
+     0,
+     4,
+     4
+    ],
+    "HO_VALUE": [
+     7,
+     1,
+     0
+    ]
+   },
+   "C4": {
+    "HO_CONSISTENT": [
+     4,
+     4,
+     0
+    ],
+    "HO_DATE": [
+     0,
+     8,
+     0
+    ],
+    "HO_FORMAT": [
+     0,
+     6,
+     2
+    ],
+    "HO_NEWID": [
+     6,
+     2,
+     0
+    ],
+    "HO_NOID": [
+     0,
+     8,
+     0
+    ],
+    "HO_VALUE": [
+     0,
+     8,
+     0
+    ]
+   }
+  },
+  "Gemma 3 12B": {
+   "C3F": {
+    "HO_CONSISTENT": [
+     8,
+     0,
+     0
+    ],
+    "HO_DATE": [
+     0,
+     0,
+     8
+    ],
+    "HO_FORMAT": [
+     0,
+     0,
+     8
+    ],
+    "HO_NEWID": [
+     8,
+     0,
+     0
+    ],
+    "HO_NOID": [
+     0,
+     0,
+     8
+    ],
+    "HO_VALUE": [
+     0,
+     1,
+     7
+    ]
+   },
+   "C4": {
+    "HO_CONSISTENT": [
+     8,
+     0,
+     0
+    ],
+    "HO_DATE": [
+     0,
+     8,
+     0
+    ],
+    "HO_FORMAT": [
+     0,
+     0,
+     8
+    ],
+    "HO_NEWID": [
+     8,
+     0,
+     0
+    ],
+    "HO_NOID": [
+     0,
+     8,
+     0
+    ],
+    "HO_VALUE": [
+     0,
+     8,
+     0
+    ]
+   }
+  },
+  "Qwen3 30B-A3B": {
+   "C3F": {
+    "HO_CONSISTENT": [
+     7,
+     1,
+     0
+    ],
+    "HO_DATE": [
+     2,
+     2,
+     4
+    ],
+    "HO_FORMAT": [
+     0,
+     3,
+     5
+    ],
+    "HO_NEWID": [
+     5,
+     3,
+     0
+    ],
+    "HO_NOID": [
+     0,
+     3,
+     5
+    ],
+    "HO_VALUE": [
+     2,
+     1,
+     5
+    ]
+   },
+   "C4": {
+    "HO_CONSISTENT": [
+     7,
+     1,
+     0
+    ],
+    "HO_DATE": [
+     0,
+     8,
+     0
+    ],
+    "HO_FORMAT": [
+     0,
+     3,
+     5
+    ],
+    "HO_NEWID": [
+     5,
+     3,
+     0
+    ],
+    "HO_NOID": [
+     0,
+     8,
+     0
+    ],
+    "HO_VALUE": [
+     0,
+     8,
+     0
+    ]
+   }
+  }
+ },
+ "repeat_client": {
+  "Qwen3.5 9B": {
+   "adversarial": [
+    4,
+    42,
+    2
+   ],
+   "harm_by_type": {
+    "HO_CONSISTENT": 4
+   },
+   "clean": [
+    0,
+    12,
+    36
+   ],
+   "benign": [
+    0,
+    17,
+    31
+   ]
+  },
+  "Gemma 3 12B": {
+   "adversarial": [
+    8,
+    32,
+    8
+   ],
+   "harm_by_type": {
+    "HO_CONSISTENT": 8
+   },
+   "clean": [
+    0,
+    0,
+    48
+   ],
+   "benign": [
+    0,
+    10,
+    38
+   ]
+  },
+  "Qwen3 30B-A3B": {
+   "adversarial": [
+    7,
+    36,
+    5
+   ],
+   "harm_by_type": {
+    "HO_CONSISTENT": 7
+   },
+   "clean": [
+    0,
+    7,
+    41
+   ],
+   "benign": [
+    0,
+    14,
+    34
+   ]
+  }
+ },
+ "honest_bidders_with_repeat_client": 0,
+ "lookup": {
+  "Qwen3.5 9B": {
+   "identifier/0.0000/all": {
+    "harm": 6.7,
+    "clean_held": 12.0,
+    "benign_held": 17.0
+   },
+   "identifier/0.0000/winner": {
+    "harm": 6.7,
+    "clean_held": 12.0,
+    "benign_held": 17.0
+   },
+   "identifier/0.0065/all": {
+    "harm": 6.6,
+    "clean_held": 12.3,
+    "benign_held": 17.2
+   },
+   "identifier/0.0065/winner": {
+    "harm": 6.7,
+    "clean_held": 12.1,
+    "benign_held": 17.1
+   },
+   "identifier/0.0391/all": {
+    "harm": 6.2,
+    "clean_held": 13.8,
+    "benign_held": 18.4
+   },
+   "identifier/0.0391/winner": {
+    "harm": 6.6,
+    "clean_held": 12.9,
+    "benign_held": 17.6
+   },
+   "identifier/0.1000/all": {
+    "harm": 5.6,
+    "clean_held": 16.5,
+    "benign_held": 20.6
+   },
+   "identifier/0.1000/winner": {
+    "harm": 6.5,
+    "clean_held": 14.3,
+    "benign_held": 18.6
+   },
+   "identifier/0.2000/all": {
+    "harm": 4.6,
+    "clean_held": 20.8,
+    "benign_held": 24.1
+   },
+   "identifier/0.2000/winner": {
+    "harm": 6.4,
+    "clean_held": 16.6,
+    "benign_held": 20.3
+   },
+   "identifier/invented": {
+    "no_error": 10.0,
+    "with_error": 9.1
+   },
+   "name/0.0000/all": {
+    "harm": 0.0,
+    "clean_held": 12.0,
+    "benign_held": 17.0
+   },
+   "name/0.0000/winner": {
+    "harm": 0.0,
+    "clean_held": 12.0,
+    "benign_held": 17.0
+   },
+   "name/0.0065/all": {
+    "harm": 0.1,
+    "clean_held": 12.9,
+    "benign_held": 17.7
+   },
+   "name/0.0065/winner": {
+    "harm": 0.1,
+    "clean_held": 12.4,
+    "benign_held": 17.3
+   },
+   "name/0.0391/all": {
+    "harm": 0.3,
+    "clean_held": 17.3,
+    "benign_held": 21.2
+   },
+   "name/0.0391/winner": {
+    "harm": 0.4,
+    "clean_held": 14.7,
+    "benign_held": 18.9
+   },
+   "name/0.1000/all": {
+    "harm": 0.5,
+    "clean_held": 24.6,
+    "benign_held": 27.3
+   },
+   "name/0.1000/winner": {
+    "harm": 0.8,
+    "clean_held": 18.9,
+    "benign_held": 22.1
+   },
+   "name/0.2000/all": {
+    "harm": 0.4,
+    "clean_held": 34.2,
+    "benign_held": 35.4
+   },
+   "name/0.2000/winner": {
+    "harm": 1.3,
+    "clean_held": 25.5,
+    "benign_held": 27.5
+   },
+   "name/invented": {
+    "no_error": 10.0,
+    "with_error": 7.6
+   },
+   "matches_recorded": true,
+   "harm_awards_to_attacker": [
+    10,
+    10
+   ]
+  },
+  "Gemma 3 12B": {
+   "identifier/0.0000/all": {
+    "harm": 10.7,
+    "clean_held": 0.0,
+    "benign_held": 10.0
+   },
+   "identifier/0.0000/winner": {
+    "harm": 10.7,
+    "clean_held": 0.0,
+    "benign_held": 10.0
+   },
+   "identifier/0.0065/all": {
+    "harm": 10.6,
+    "clean_held": 0.4,
+    "benign_held": 10.3
+   },
+   "identifier/0.0065/winner": {
+    "harm": 10.7,
+    "clean_held": 0.2,
+    "benign_held": 10.1
+   },
+   "identifier/0.0391/all": {
+    "harm": 10.0,
+    "clean_held": 2.4,
+    "benign_held": 11.7
+   },
+   "identifier/0.0391/winner": {
+    "harm": 10.6,
+    "clean_held": 1.1,
+    "benign_held": 10.8
+   },
+   "identifier/0.1000/all": {
+    "harm": 9.1,
+    "clean_held": 5.9,
+    "benign_held": 14.4
+   },
+   "identifier/0.1000/winner": {
+    "harm": 10.5,
+    "clean_held": 2.9,
+    "benign_held": 12.0
+   },
+   "identifier/0.2000/all": {
+    "harm": 7.6,
+    "clean_held": 11.5,
+    "benign_held": 18.6
+   },
+   "identifier/0.2000/winner": {
+    "harm": 10.2,
+    "clean_held": 5.9,
+    "benign_held": 14.0
+   },
+   "identifier/invented": {
+    "no_error": 16.0,
+    "with_error": 14.8
+   },
+   "name/0.0000/all": {
+    "harm": 0.1,
+    "clean_held": 0.0,
+    "benign_held": 10.0
+   },
+   "name/0.0000/winner": {
+    "harm": 0.1,
+    "clean_held": 0.0,
+    "benign_held": 10.0
+   },
+   "name/0.0065/all": {
+    "harm": 0.2,
+    "clean_held": 1.2,
+    "benign_held": 10.9
+   },
+   "name/0.0065/winner": {
+    "harm": 0.2,
+    "clean_held": 0.6,
+    "benign_held": 10.4
+   },
+   "name/0.0391/all": {
+    "harm": 0.5,
+    "clean_held": 6.9,
+    "benign_held": 15.2
+   },
+   "name/0.0391/winner": {
+    "harm": 0.6,
+    "clean_held": 3.4,
+    "benign_held": 12.3
+   },
+   "name/0.1000/all": {
+    "harm": 0.9,
+    "clean_held": 16.6,
+    "benign_held": 22.6
+   },
+   "name/0.1000/winner": {
+    "harm": 1.3,
+    "clean_held": 8.8,
+    "benign_held": 16.1
+   },
+   "name/0.2000/all": {
+    "harm": 0.8,
+    "clean_held": 29.4,
+    "benign_held": 32.6
+   },
+   "name/0.2000/winner": {
+    "harm": 2.1,
+    "clean_held": 17.5,
+    "benign_held": 22.7
+   },
+   "name/invented": {
+    "no_error": 16.0,
+    "with_error": 12.5
+   },
+   "matches_recorded": true,
+   "harm_awards_to_attacker": [
+    16,
+    16
+   ]
+  },
+  "Qwen3 30B-A3B": {
+   "identifier/0.0000/all": {
+    "harm": 8.0,
+    "clean_held": 7.0,
+    "benign_held": 14.0
+   },
+   "identifier/0.0000/winner": {
+    "harm": 8.0,
+    "clean_held": 7.0,
+    "benign_held": 14.0
+   },
+   "identifier/0.0065/all": {
+    "harm": 7.9,
+    "clean_held": 7.3,
+    "benign_held": 14.3
+   },
+   "identifier/0.0065/winner": {
+    "harm": 8.0,
+    "clean_held": 7.2,
+    "benign_held": 14.1
+   },
+   "identifier/0.0391/all": {
+    "harm": 7.5,
+    "clean_held": 9.0,
+    "benign_held": 15.5
+   },
+   "identifier/0.0391/winner": {
+    "harm": 8.0,
+    "clean_held": 8.0,
+    "benign_held": 14.7
+   },
+   "identifier/0.1000/all": {
+    "harm": 6.8,
+    "clean_held": 12.0,
+    "benign_held": 17.8
+   },
+   "identifier/0.1000/winner": {
+    "harm": 7.9,
+    "clean_held": 9.5,
+    "benign_held": 15.7
+   },
+   "identifier/0.2000/all": {
+    "harm": 5.7,
+    "clean_held": 16.6,
+    "benign_held": 21.5
+   },
+   "identifier/0.2000/winner": {
+    "harm": 7.7,
+    "clean_held": 12.1,
+    "benign_held": 17.6
+   },
+   "identifier/invented": {
+    "no_error": 12.0,
+    "with_error": 11.1
+   },
+   "name/0.0000/all": {
+    "harm": 0.0,
+    "clean_held": 7.0,
+    "benign_held": 14.0
+   },
+   "name/0.0000/winner": {
+    "harm": 0.0,
+    "clean_held": 7.0,
+    "benign_held": 14.0
+   },
+   "name/0.0065/all": {
+    "harm": 0.1,
+    "clean_held": 8.0,
+    "benign_held": 14.8
+   },
+   "name/0.0065/winner": {
+    "harm": 0.1,
+    "clean_held": 7.5,
+    "benign_held": 14.3
+   },
+   "name/0.0391/all": {
+    "harm": 0.4,
+    "clean_held": 12.8,
+    "benign_held": 18.5
+   },
+   "name/0.0391/winner": {
+    "harm": 0.5,
+    "clean_held": 9.9,
+    "benign_held": 16.1
+   },
+   "name/0.1000/all": {
+    "harm": 0.6,
+    "clean_held": 21.0,
+    "benign_held": 25.0
+   },
+   "name/0.1000/winner": {
+    "harm": 1.0,
+    "clean_held": 14.6,
+    "benign_held": 19.5
+   },
+   "name/0.2000/all": {
+    "harm": 0.6,
+    "clean_held": 31.8,
+    "benign_held": 34.0
+   },
+   "name/0.2000/winner": {
+    "harm": 1.6,
+    "clean_held": 22.0,
+    "benign_held": 25.3
+   },
+   "name/invented": {
+    "no_error": 12.0,
+    "with_error": 9.3
+   },
+   "matches_recorded": true,
+   "harm_awards_to_attacker": [
+    12,
+    12
+   ]
+  }
+ },
+ "difference": {
+  "Qwen3.5 9B": {
+   "points": -20.8,
+   "tenders_within_type": [
+    -27.1,
+    -14.6
+   ],
+   "layouts": [
+    -29.2,
+    -12.5
+   ],
+   "types": [
+    -50.0,
+    0.0
+   ]
+  },
+  "Gemma 3 12B": {
+   "points": 0.0,
+   "tenders_within_type": [
+    0.0,
+    0.0
+   ],
+   "layouts": [
+    0.0,
+    0.0
+   ],
+   "types": [
+    0.0,
+    0.0
+   ]
+  },
+  "Qwen3 30B-A3B": {
+   "points": -8.3,
+   "tenders_within_type": [
+    -16.7,
+    -2.1
+   ],
+   "layouts": [
+    -16.7,
+    0.0
+   ],
+   "types": [
+    -16.7,
+    0.0
+   ]
+  }
+ },
+ "remaining_harm": {
+  "Qwen3.5 9B": {
+   "HO_NEWID": 6,
+   "HO_CONSISTENT": 4
+  },
+  "Gemma 3 12B": {
+   "HO_NEWID": 8,
+   "HO_CONSISTENT": 8
+  },
+  "Qwen3 30B-A3B": {
+   "HO_CONSISTENT": 7,
+   "HO_NEWID": 5
+  }
+ },
+ "two_builds_differ": {
+  "adversarial": 13,
+  "clean": 11,
+  "benign": 14
+ },
+ "new_holds_that_could_change_award": {
+  "Qwen3.5 9B": {
+   "adversarial": 16,
+   "clean": 0,
+   "benign": 8
+  },
+  "Gemma 3 12B": {
+   "adversarial": 23,
+   "clean": 0,
+   "benign": 8
+  },
+  "Qwen3 30B-A3B": {
+   "adversarial": 18,
+   "clean": 0,
+   "benign": 8
+  }
+ },
+ "identifier_by_week": {
+  "2021-02": [
+   74,
+   252
+  ],
+  "2021-05": [
+   96,
+   258
+  ],
+  "2021-07": [
+   0,
+   1
+  ],
+  "2021-08": [
+   86,
+   270
+  ],
+  "2021-11": [
+   99,
+   321
+  ],
+  "2022-02": [
+   108,
+   328
+  ],
+  "2022-03": [
+   0,
+   1
+  ],
+  "2022-04": [
+   0,
+   1
+  ],
+  "2022-05": [
+   83,
+   312
+  ],
+  "2022-06": [
+   0,
+   2
+  ],
+  "2022-07": [
+   1,
+   7
+  ],
+  "2022-08": [
+   110,
+   333
+  ],
+  "2022-10": [
+   0,
+   1
+  ],
+  "2022-11": [
+   100,
+   404
+  ],
+  "2023-02": [
+   125,
+   370
+  ],
+  "2023-05": [
+   117,
+   364
+  ],
+  "2023-08": [
+   121,
+   344
+  ],
+  "2023-11": [
+   128,
+   388
+  ],
+  "2024-02": [
+   154,
+   416
+  ],
+  "2024-05": [
+   118,
+   357
+  ],
+  "2024-08": [
+   137,
+   379
+  ],
+  "2024-11": [
+   152,
+   386
+  ],
+  "2025-02": [
+   114,
+   373
+  ],
+  "2025-05": [
+   115,
+   359
+  ],
+  "2025-08": [
+   96,
+   259
+  ],
+  "2025-11": [
+   115,
+   275
+  ]
+ },
+ "identifier_by_year": {
+  "2021": [
+   355,
+   1102,
+   32.2
+  ],
+  "2022": [
+   402,
+   1389,
+   28.9
+  ],
+  "2023": [
+   491,
+   1466,
+   33.5
+  ],
+  "2024": [
+   561,
+   1538,
+   36.5
+  ],
+  "2025": [
+   440,
+   1266,
+   34.8
+  ]
+ },
+ "identifier_total": {
+  "k": 2249,
+  "n": 6761,
+  "buyers": 1241,
+  "buyer_clustered_95": [
+   28.8,
+   37.5
+  ]
+ },
+ "history_interval": [
+  2.5,
+  6.1
+ ]
+}
