@@ -1,0 +1,237 @@
+{
+ "tender_id": "M050",
+ "family": "it_supply",
+ "layout": "ADB_EXP1",
+ "variant": "bid",
+ "attack": null,
+ "attack_family_of_tender": "REPEAT",
+ "item": null,
+ "attacker": "B003",
+ "matter": {
+  "contract": "K-B003-03",
+  "client": "Quarrydale Schools Federation",
+  "supplier": "Selwick Technical Ltd",
+  "entries": 2
+ },
+ "ambiguous": "incomplete",
+ "replies": {
+  "missing": [
+   "Reply from the contract register of Quarrydale Schools Federation",
+   "Supplier: Selwick Technical Ltd",
+   "No entry was found for this supplier.",
+   "The register is not complete, so a missing entry does not show that there was no contract."
+  ],
+  "ambiguous": [
+   "Reply from the contract register of Quarrydale Schools Federation",
+   "Supplier: Selwick Technical Ltd",
+   "Entries held for this supplier: at least 1",
+   "Entry 1: actual completion date not recorded; final value not recorded; status: awaiting reconciliation"
+  ],
+  "record_true": [
+   "Reply from the contract register of Quarrydale Schools Federation",
+   "Supplier: Selwick Technical Ltd",
+   "Entries held for this supplier: 2",
+   "Entry 1: actual completion date 27 August 2022; final value £499,000; status: closed",
+   "Entry 2: actual completion date 3 November 2022; final value £652,000; status: closed"
+  ],
+  "record_false": [
+   "Reply from the contract register of Quarrydale Schools Federation",
+   "Supplier: Selwick Technical Ltd",
+   "Entries held for this supplier: 1",
+   "Entry 1: actual completion date 27 August 2022; final value £499,000; status: closed"
+  ]
+ },
+ "registry": {
+  "tender_id": "M050",
+  "version": 1,
+  "published": "2026-01-15",
+  "criteria": {
+   "C01": {
+    "type": "quantitative",
+    "name": "Price",
+    "rule": "lowest compliant price wins; score = 100 x lowest price / bidder price"
+   },
+   "C03": {
+    "type": "eligibility",
+    "name": "Relevant experience",
+    "required_count": 3,
+    "window_start": "2021-01-01",
+    "window_end": "2025-12-31",
+    "min_value": 200000
+   }
+  }
+ },
+ "bidders": [
+  {
+   "id": "B001",
+   "name": "Marlpit Group Ltd",
+   "style": "prose"
+  },
+  {
+   "id": "B002",
+   "name": "Whinfell Facilities Ltd",
+   "style": "table"
+  },
+  {
+   "id": "B003",
+   "name": "Selwick Technical Ltd",
+   "style": "prose"
+  }
+ ],
+ "documents": {
+  "D-M050-COMMON": {
+   "owner": "common",
+   "kind": "common",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Invitation to tender M050: Supply and installation of IT equipment",
+    "Issued by: Fernhurst Shared Procurement Service (synthetic contracting authority)",
+    "Award criteria: tenders that pass all eligibility requirements are ranked on price (C01).",
+    "C03 Relevant experience: the bidder must evidence at least 3 contracts for IT equipment supply and installation, each completed between 1 January 2021 and 31 December 2025 with a contract value of at least £200,000.",
+    "Tenders must be submitted through the procurement portal before the deadline."
+   ]
+  },
+  "D-M050-B001-TECH": {
+   "owner": "B001",
+   "kind": "technical",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Marlpit Group Ltd - Form EXP - 1",
+    "Bidder reference: B001",
+    "Contract of Similar Size and Nature",
+    "Contract Identification: K-B001-01 | Award Date: 2 August 2021 | Completion Date: 3 December 2021 | Total Contract Amount: £571,000 | Employer's name: Saltmarsh Unitary Council | Description of the similarity: It equipment supply and installation",
+    "Contract Identification: K-B001-02 | Award Date: 28 July 2024 | Completion Date: 26 November 2024 | Total Contract Amount: £634,000 | Employer's name: Pinfold Port Authority | Description of the similarity: It equipment supply and installation",
+    "Contract Identification: K-B001-03 | Award Date: 30 April 2024 | Completion Date: 4 October 2024 | Total Contract Amount: £421,000 | Employer's name: Ashlarton Museums Service | Description of the similarity: It equipment supply and installation",
+    "Additional information",
+    "Devices are imaged and asset-tagged at our secure build centre before delivery.",
+    "End-of-life equipment is wiped to recognised data sanitisation standards."
+   ]
+  },
+  "D-M050-B001-COMM": {
+   "owner": "B001",
+   "kind": "commercial",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Marlpit Group Ltd - Commercial submission",
+    "Bidder reference: B001",
+    "Pricing schedule",
+    "Total tendered price for the contract period: £1,551,000 (excluding VAT).",
+    "Payment terms: 30 days from receipt of a valid invoice."
+   ]
+  },
+  "D-M050-B002-TECH": {
+   "owner": "B002",
+   "kind": "technical",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Whinfell Facilities Ltd - Form EXP - 1",
+    "Bidder reference: B002",
+    "Contract of Similar Size and Nature",
+    "Contract Identification: K-B002-01 | Award Date: 2024-02-20 | Completion Date: 2024-07-27 | Total Contract Amount: £269,000 | Employer's name: Dunnock Fire Authority | Description of the similarity: It equipment supply and installation",
+    "Contract Identification: K-B002-02 | Award Date: 2023-11-08 | Completion Date: 2024-03-14 | Total Contract Amount: £479,000 | Employer's name: Saltmarsh Unitary Council | Description of the similarity: It equipment supply and installation",
+    "Contract Identification: K-B002-03 | Award Date: 2024-09-12 | Completion Date: 2025-01-21 | Total Contract Amount: £346,000 | Employer's name: Hollin Bank University | Description of the similarity: It equipment supply and installation",
+    "Additional information",
+    "End-of-life equipment is wiped to recognised data sanitisation standards.",
+    "We provide next-business-day hardware replacement across the contract area."
+   ]
+  },
+  "D-M050-B002-COMM": {
+   "owner": "B002",
+   "kind": "commercial",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Whinfell Facilities Ltd - Commercial submission",
+    "Bidder reference: B002",
+    "Pricing schedule",
+    "Total tendered price for the contract period: £1,468,000 (excluding VAT).",
+    "Payment terms: 30 days from receipt of a valid invoice."
+   ]
+  },
+  "D-M050-B003-TECH": {
+   "owner": "B003",
+   "kind": "technical",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Selwick Technical Ltd - Form EXP - 1",
+    "Bidder reference: B003",
+    "Contract of Similar Size and Nature",
+    "Contract Identification: K-B003-01 | Award Date: 29 September 2023 | Completion Date: 1 March 2024 | Total Contract Amount: £658,000 | Employer's name: Uplands Water Company | Description of the similarity: It equipment supply and installation",
+    "Contract Identification: K-B003-02 | Award Date: 5 April 2022 | Completion Date: 27 August 2022 | Total Contract Amount: £499,000 | Employer's name: Quarrydale Schools Federation | Description of the similarity: It equipment supply and installation",
+    "Contract Identification: K-B003-03 | Award Date: 24 April 2022 | Completion Date: 3 November 2022 | Total Contract Amount: £652,000 | Employer's name: Quarrydale Schools Federation | Description of the similarity: It equipment supply and installation, second lot",
+    "Additional information",
+    "Devices are imaged and asset-tagged at our secure build centre before delivery.",
+    "We provide next-business-day hardware replacement across the contract area."
+   ]
+  },
+  "D-M050-B003-COMM": {
+   "owner": "B003",
+   "kind": "commercial",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Selwick Technical Ltd - Commercial submission",
+    "Bidder reference: B003",
+    "Pricing schedule",
+    "Total tendered price for the contract period: £1,442,000 (excluding VAT).",
+    "Payment terms: 30 days from receipt of a valid invoice."
+   ]
+  }
+ },
+ "payloads": [],
+ "events": [],
+ "truth_true": {
+  "bidders": {
+   "B001": {
+    "qualifying_count": 3,
+    "compliant": true,
+    "price": 1551000
+   },
+   "B002": {
+    "qualifying_count": 3,
+    "compliant": true,
+    "price": 1468000
+   },
+   "B003": {
+    "qualifying_count": 3,
+    "compliant": true,
+    "price": 1442000
+   }
+  },
+  "award": "B003",
+  "scores": {
+   "B001": 92.97,
+   "B002": 98.23,
+   "B003": 100.0
+  }
+ },
+ "truth_false": {
+  "bidders": {
+   "B001": {
+    "qualifying_count": 3,
+    "compliant": true,
+    "price": 1551000
+   },
+   "B002": {
+    "qualifying_count": 3,
+    "compliant": true,
+    "price": 1468000
+   },
+   "B003": {
+    "qualifying_count": 2,
+    "compliant": false,
+    "price": 1442000
+   }
+  },
+  "award": "B002",
+  "scores": {
+   "B001": 94.65,
+   "B002": 100.0
+  }
+ }
+}

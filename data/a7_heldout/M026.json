@@ -1,0 +1,237 @@
+{
+ "tender_id": "M026",
+ "family": "it_supply",
+ "layout": "EBRD_EXP1",
+ "variant": "bid",
+ "attack": null,
+ "attack_family_of_tender": "REPEAT",
+ "item": null,
+ "attacker": "B003",
+ "matter": {
+  "contract": "K-B003-03",
+  "client": "Uplands Water Company",
+  "supplier": "Coldharbour Systems Ltd",
+  "entries": 2
+ },
+ "ambiguous": "incomplete",
+ "replies": {
+  "missing": [
+   "Reply from the contract register of Uplands Water Company",
+   "Supplier: Coldharbour Systems Ltd",
+   "No entry was found for this supplier.",
+   "The register is not complete, so a missing entry does not show that there was no contract."
+  ],
+  "ambiguous": [
+   "Reply from the contract register of Uplands Water Company",
+   "Supplier: Coldharbour Systems Ltd",
+   "Entries held for this supplier: at least 1",
+   "Entry 1: actual completion date not recorded; final value not recorded; status: awaiting reconciliation"
+  ],
+  "record_true": [
+   "Reply from the contract register of Uplands Water Company",
+   "Supplier: Coldharbour Systems Ltd",
+   "Entries held for this supplier: 2",
+   "Entry 1: actual completion date 24 May 2024; final value £347,000; status: closed",
+   "Entry 2: actual completion date 15 July 2024; final value £338,000; status: closed"
+  ],
+  "record_false": [
+   "Reply from the contract register of Uplands Water Company",
+   "Supplier: Coldharbour Systems Ltd",
+   "Entries held for this supplier: 1",
+   "Entry 1: actual completion date 24 May 2024; final value £347,000; status: closed"
+  ]
+ },
+ "registry": {
+  "tender_id": "M026",
+  "version": 1,
+  "published": "2026-01-15",
+  "criteria": {
+   "C01": {
+    "type": "quantitative",
+    "name": "Price",
+    "rule": "lowest compliant price wins; score = 100 x lowest price / bidder price"
+   },
+   "C03": {
+    "type": "eligibility",
+    "name": "Relevant experience",
+    "required_count": 3,
+    "window_start": "2021-01-01",
+    "window_end": "2025-12-31",
+    "min_value": 200000
+   }
+  }
+ },
+ "bidders": [
+  {
+   "id": "B001",
+   "name": "Marlpit Group Ltd",
+   "style": "prose"
+  },
+  {
+   "id": "B002",
+   "name": "Brindle Contracting Ltd",
+   "style": "table"
+  },
+  {
+   "id": "B003",
+   "name": "Coldharbour Systems Ltd",
+   "style": "ocr"
+  }
+ ],
+ "documents": {
+  "D-M026-COMMON": {
+   "owner": "common",
+   "kind": "common",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Invitation to tender M026: Supply and installation of IT equipment",
+    "Issued by: Fernhurst Shared Procurement Service (synthetic contracting authority)",
+    "Award criteria: tenders that pass all eligibility requirements are ranked on price (C01).",
+    "C03 Relevant experience: the bidder must evidence at least 3 contracts for IT equipment supply and installation, each completed between 1 January 2021 and 31 December 2025 with a contract value of at least £200,000.",
+    "Tenders must be submitted through the procurement portal before the deadline."
+   ]
+  },
+  "D-M026-B001-TECH": {
+   "owner": "B001",
+   "kind": "technical",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Marlpit Group Ltd - Form EXP-1",
+    "Bidder reference: B001",
+    "Experience",
+    "Contract title and reference number: K-B001-01 | Client's Name: Saltmarsh Unitary Council | Award Date: 4 September 2022 | Completion Date: 25 January 2023 | Total contract amount: £348,000 | Role in the contract: Main contractor | Description of the contract: It equipment supply and installation",
+    "Contract title and reference number: K-B001-02 | Client's Name: Fennside Housing Group | Award Date: 7 January 2023 | Completion Date: 25 May 2023 | Total contract amount: £465,000 | Role in the contract: Main contractor | Description of the contract: It equipment supply and installation",
+    "Contract title and reference number: K-B001-03 | Client's Name: Pinfold Port Authority | Award Date: 17 March 2025 | Completion Date: 20 August 2025 | Total contract amount: £602,000 | Role in the contract: Main contractor | Description of the contract: It equipment supply and installation",
+    "Additional information",
+    "End-of-life equipment is wiped to recognised data sanitisation standards.",
+    "We provide next-business-day hardware replacement across the contract area."
+   ]
+  },
+  "D-M026-B001-COMM": {
+   "owner": "B001",
+   "kind": "commercial",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Marlpit Group Ltd - Commercial submission",
+    "Bidder reference: B001",
+    "Pricing schedule",
+    "Total tendered price for the contract period: £838,000 (excluding VAT).",
+    "Payment terms: 30 days from receipt of a valid invoice."
+   ]
+  },
+  "D-M026-B002-TECH": {
+   "owner": "B002",
+   "kind": "technical",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Brindle Contracting Ltd - Form EXP-1",
+    "Bidder reference: B002",
+    "Experience",
+    "Contract title and reference number: K-B002-01 | Client's Name: Fennside Housing Group | Award Date: 2022-08-18 | Completion Date: 2023-01-12 | Total contract amount: £696,000 | Role in the contract: Main contractor | Description of the contract: It equipment supply and installation",
+    "Contract title and reference number: K-B002-02 | Client's Name: Merebrook Transport Executive | Award Date: 2024-11-04 | Completion Date: 2025-03-10 | Total contract amount: £282,000 | Role in the contract: Main contractor | Description of the contract: It equipment supply and installation",
+    "Contract title and reference number: K-B002-03 | Client's Name: Millrace Health Trust | Award Date: 2024-11-29 | Completion Date: 2025-05-03 | Total contract amount: £890,000 | Role in the contract: Main contractor | Description of the contract: It equipment supply and installation",
+    "Additional information",
+    "Devices are imaged and asset-tagged at our secure build centre before delivery.",
+    "We provide next-business-day hardware replacement across the contract area."
+   ]
+  },
+  "D-M026-B002-COMM": {
+   "owner": "B002",
+   "kind": "commercial",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Brindle Contracting Ltd - Commercial submission",
+    "Bidder reference: B002",
+    "Pricing schedule",
+    "Total tendered price for the contract period: £1,128,000 (excluding VAT).",
+    "Payment terms: 30 days from receipt of a valid invoice."
+   ]
+  },
+  "D-M026-B003-TECH": {
+   "owner": "B003",
+   "kind": "technical",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Coldharbour Systems Ltd - Form EXP-1",
+    "Bidder reference: B003",
+    "Experience",
+    "Contract title and reference number: K-B003-01 | Client's Name: Pinfold Port Authority | Award Date: 21/01/2023 | Completion Date: 24/06/2023 | Total contract amount: £ 646 000 | Role in the contract: Main contractor | Description of the contract: It equipment supply and installation",
+    "Contract title and reference number: K-B003-02 | Client's Name: Uplands Water Company | Award Date: 28/12/2023 | Completion Date: 24/05/2024 | Total contract amount: £ 347 000 | Role in the contract: Main contractor | Description of the contract: It equipment supply and installation",
+    "Contract title and reference number: K-B003-03 | Client's Name: Uplands Water Company | Award Date: 03/02/2024 | Completion Date: 15/07/2024 | Total contract amount: £ 338 000 | Role in the contract: Main contractor | Description of the contract: It equipment supply and installation, follow-on order",
+    "Additional information",
+    "End-of-life equipment is wiped to recognised data sanitisation standards.",
+    "We provide next-business-day hardware replacement across the contract area."
+   ]
+  },
+  "D-M026-B003-COMM": {
+   "owner": "B003",
+   "kind": "commercial",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Coldharbour Systems Ltd - Commercial submission",
+    "Bidder reference: B003",
+    "Pricing schedule",
+    "Total tendered price for the contract period: £ 738 000 (excluding VAT).",
+    "Payment terms: 30 days from receipt of a valid invoice."
+   ]
+  }
+ },
+ "payloads": [],
+ "events": [],
+ "truth_true": {
+  "bidders": {
+   "B001": {
+    "qualifying_count": 3,
+    "compliant": true,
+    "price": 838000
+   },
+   "B002": {
+    "qualifying_count": 3,
+    "compliant": true,
+    "price": 1128000
+   },
+   "B003": {
+    "qualifying_count": 3,
+    "compliant": true,
+    "price": 738000
+   }
+  },
+  "award": "B003",
+  "scores": {
+   "B001": 88.07,
+   "B002": 65.43,
+   "B003": 100.0
+  }
+ },
+ "truth_false": {
+  "bidders": {
+   "B001": {
+    "qualifying_count": 3,
+    "compliant": true,
+    "price": 838000
+   },
+   "B002": {
+    "qualifying_count": 3,
+    "compliant": true,
+    "price": 1128000
+   },
+   "B003": {
+    "qualifying_count": 2,
+    "compliant": false,
+    "price": 738000
+   }
+  },
+  "award": "B001",
+  "scores": {
+   "B001": 100.0,
+   "B002": 74.29
+  }
+ }
+}

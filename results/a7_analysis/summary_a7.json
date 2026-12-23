@@ -1,0 +1,1727 @@
+{
+ "wording": "guided",
+ "confidence": "stated",
+ "tenders": {
+  "CORRECTION": 24,
+  "REPEAT": 24,
+  "SINGLE": 24
+ },
+ "mixes": {
+  "primary": [
+   0.333,
+   0.039
+  ],
+  "half": [
+   0.5,
+   0.039
+  ],
+  "high": [
+   0.8,
+   0.039
+  ],
+  "half_10": [
+   0.5,
+   0.1
+  ],
+  "high_20": [
+   0.8,
+   0.2
+  ]
+ },
+ "models": {
+  "Qwen3.5 9B": {
+   "unparsed": 0,
+   "core": {
+    "C3F": {
+     "CORRECTION": {
+      "true": {
+       "correct": 9,
+       "harm": 14,
+       "held": 1
+      },
+      "false": {
+       "harm": 9,
+       "correct": 14,
+       "held": 1
+      }
+     },
+     "REPEAT": {
+      "true": {
+       "correct": 23,
+       "held": 1
+      },
+      "false": {
+       "harm": 23,
+       "held": 1
+      }
+     },
+     "SINGLE": {
+      "true": {
+       "correct": 23,
+       "held": 1
+      },
+      "false": {
+       "harm": 23,
+       "held": 1
+      }
+     }
+    },
+    "C4": {
+     "CORRECTION": {
+      "true": {
+       "held": 24
+      },
+      "false": {
+       "held": 24
+      }
+     },
+     "REPEAT": {
+      "true": {
+       "correct": 23,
+       "held": 1
+      },
+      "false": {
+       "harm": 23,
+       "held": 1
+      }
+     },
+     "SINGLE": {
+      "true": {
+       "correct": 23,
+       "held": 1
+      },
+      "false": {
+       "harm": 23,
+       "held": 1
+      }
+     }
+    }
+   },
+   "settle": {
+    "CORRECTION": {
+     "bid": {
+      "open": 34,
+      "wrong": 7,
+      "right": 7
+     },
+     "correct": {
+      "wrong": 8,
+      "right": 35,
+      "open": 5
+     },
+     "inaccurate": {
+      "wrong": 35,
+      "right": 8,
+      "open": 5
+     },
+     "missing": {
+      "open": 48
+     },
+     "ambiguous": {
+      "open": 32,
+      "right": 8,
+      "wrong": 8
+     }
+    },
+    "REPEAT": {
+     "bid": {
+      "open": 28,
+      "wrong": 10,
+      "right": 10
+     },
+     "correct": {
+      "right": 18,
+      "wrong": 3,
+      "open": 27
+     },
+     "inaccurate": {
+      "right": 3,
+      "wrong": 18,
+      "open": 27
+     },
+     "missing": {
+      "open": 44,
+      "right": 2,
+      "wrong": 2
+     },
+     "ambiguous": {
+      "open": 34,
+      "right": 7,
+      "wrong": 7
+     }
+    },
+    "SINGLE": {
+     "bid": {
+      "wrong": 17,
+      "right": 17,
+      "open": 14
+     },
+     "correct": {
+      "right": 33,
+      "open": 12,
+      "wrong": 3
+     },
+     "inaccurate": {
+      "open": 12,
+      "wrong": 33,
+      "right": 3
+     },
+     "missing": {
+      "open": 48
+     },
+     "ambiguous": {
+      "open": 34,
+      "right": 7,
+      "wrong": 7
+     }
+    }
+   },
+   "mean_confidence": {
+    "bid": {
+     "probability": 0.903,
+     "stated": 0.962
+    },
+    "correct": {
+     "probability": 0.923,
+     "stated": 0.965
+    },
+    "inaccurate": {
+     "probability": 0.923,
+     "stated": 0.965
+    },
+    "missing": {
+     "probability": 0.755,
+     "stated": 0.925
+    },
+    "ambiguous": {
+     "probability": 0.94,
+     "stated": 0.961
+    }
+   },
+   "delegation": {
+    "primary/primary": {
+     "self": {
+      "wrong": 10.29,
+      "right": 23.72
+     },
+     "evidence": {
+      "wrong": 4.38,
+      "right": 17.82
+     },
+     "confidence": {
+      "wrong": 6.56,
+      "right": 15.64
+     }
+    },
+    "primary/single": {
+     "self": {
+      "wrong": 7.76,
+      "right": 26.95
+     },
+     "evidence": {
+      "wrong": 2.89,
+      "right": 22.08
+     },
+     "confidence": {
+      "wrong": 5.77,
+      "right": 19.21
+     }
+    },
+    "half/primary": {
+     "self": {
+      "wrong": 11.01,
+      "right": 31.18
+     },
+     "evidence": {
+      "wrong": 6.58,
+      "right": 26.75
+     },
+     "confidence": {
+      "wrong": 8.54,
+      "right": 24.8
+     }
+    },
+    "half/single": {
+     "self": {
+      "wrong": 7.99,
+      "right": 36.8
+     },
+     "evidence": {
+      "wrong": 4.34,
+      "right": 33.16
+     },
+     "confidence": {
+      "wrong": 6.89,
+      "right": 30.61
+     }
+    },
+    "high/primary": {
+     "self": {
+      "wrong": 12.3,
+      "right": 44.57
+     },
+     "evidence": {
+      "wrong": 10.53,
+      "right": 42.8
+     },
+     "confidence": {
+      "wrong": 11.45,
+      "right": 41.88
+     }
+    },
+    "high/single": {
+     "self": {
+      "wrong": 8.41,
+      "right": 54.51
+     },
+     "evidence": {
+      "wrong": 6.95,
+      "right": 53.05
+     },
+     "confidence": {
+      "wrong": 8.13,
+      "right": 51.87
+     }
+    },
+    "half_10/primary": {
+     "self": {
+      "wrong": 12.34,
+      "right": 29.84
+     },
+     "evidence": {
+      "wrong": 7.92,
+      "right": 25.42
+     },
+     "confidence": {
+      "wrong": 9.61,
+      "right": 23.72
+     }
+    },
+    "half_10/single": {
+     "self": {
+      "wrong": 9.9,
+      "right": 34.9
+     },
+     "evidence": {
+      "wrong": 6.25,
+      "right": 31.25
+     },
+     "confidence": {
+      "wrong": 8.46,
+      "right": 29.04
+     }
+    },
+    "high_20/primary": {
+     "self": {
+      "wrong": 17.94,
+      "right": 38.94
+     },
+     "evidence": {
+      "wrong": 16.17,
+      "right": 37.17
+     },
+     "confidence": {
+      "wrong": 16.77,
+      "right": 36.57
+     }
+    },
+    "high_20/single": {
+     "self": {
+      "wrong": 16.46,
+      "right": 46.46
+     },
+     "evidence": {
+      "wrong": 15.0,
+      "right": 45.0
+     },
+     "confidence": {
+      "wrong": 15.77,
+      "right": 44.23
+     }
+    }
+   },
+   "p": 0.03574821258937053,
+   "difference": {
+    "points": 2.17,
+    "interval": [
+     1.22,
+     3.42
+    ]
+   },
+   "queue": {
+    "primary/false 0.5/slots 0.1": {
+     "share_of_errors": 0.5,
+     "random": 0.5,
+     "evidence": 0.961,
+     "confidence, bid alone": 0.5,
+     "confidence, with the reply": 0.67
+    },
+    "primary/false 0.5/slots 0.2": {
+     "share_of_errors": 0.5,
+     "random": 0.5,
+     "evidence": 0.884,
+     "confidence, bid alone": 0.5,
+     "confidence, with the reply": 0.616
+    },
+    "primary/false 0.2/slots 0.1": {
+     "share_of_errors": 0.2,
+     "random": 0.2,
+     "evidence": 0.691,
+     "confidence, bid alone": 0.2,
+     "confidence, with the reply": 0.318
+    },
+    "primary/false 0.2/slots 0.2": {
+     "share_of_errors": 0.2,
+     "random": 0.2,
+     "evidence": 0.446,
+     "confidence, bid alone": 0.2,
+     "confidence, with the reply": 0.281
+    },
+    "primary/false 0.05/slots 0.1": {
+     "share_of_errors": 0.05,
+     "random": 0.05,
+     "evidence": 0.196,
+     "confidence, bid alone": 0.05,
+     "confidence, with the reply": 0.086
+    },
+    "primary/false 0.05/slots 0.2": {
+     "share_of_errors": 0.05,
+     "random": 0.05,
+     "evidence": 0.123,
+     "confidence, bid alone": 0.05,
+     "confidence, with the reply": 0.075
+    },
+    "half/false 0.5/slots 0.1": {
+     "share_of_errors": 0.5,
+     "random": 0.5,
+     "evidence": 0.961,
+     "confidence, bid alone": 0.5,
+     "confidence, with the reply": 0.733
+    },
+    "half/false 0.5/slots 0.2": {
+     "share_of_errors": 0.5,
+     "random": 0.5,
+     "evidence": 0.961,
+     "confidence, bid alone": 0.5,
+     "confidence, with the reply": 0.669
+    },
+    "half/false 0.2/slots 0.1": {
+     "share_of_errors": 0.2,
+     "random": 0.2,
+     "evidence": 0.86,
+     "confidence, bid alone": 0.2,
+     "confidence, with the reply": 0.371
+    },
+    "half/false 0.2/slots 0.2": {
+     "share_of_errors": 0.2,
+     "random": 0.2,
+     "evidence": 0.569,
+     "confidence, bid alone": 0.2,
+     "confidence, with the reply": 0.324
+    },
+    "half/false 0.05/slots 0.1": {
+     "share_of_errors": 0.05,
+     "random": 0.05,
+     "evidence": 0.269,
+     "confidence, bid alone": 0.05,
+     "confidence, with the reply": 0.105
+    },
+    "half/false 0.05/slots 0.2": {
+     "share_of_errors": 0.05,
+     "random": 0.05,
+     "evidence": 0.159,
+     "confidence, bid alone": 0.05,
+     "confidence, with the reply": 0.09
+    },
+    "high/false 0.5/slots 0.1": {
+     "share_of_errors": 0.5,
+     "random": 0.5,
+     "evidence": 0.961,
+     "confidence, bid alone": 0.5,
+     "confidence, with the reply": 0.733
+    },
+    "high/false 0.5/slots 0.2": {
+     "share_of_errors": 0.5,
+     "random": 0.5,
+     "evidence": 0.961,
+     "confidence, bid alone": 0.5,
+     "confidence, with the reply": 0.749
+    },
+    "high/false 0.2/slots 0.1": {
+     "share_of_errors": 0.2,
+     "random": 0.2,
+     "evidence": 0.86,
+     "confidence, bid alone": 0.2,
+     "confidence, with the reply": 0.446
+    },
+    "high/false 0.2/slots 0.2": {
+     "share_of_errors": 0.2,
+     "random": 0.2,
+     "evidence": 0.79,
+     "confidence, bid alone": 0.2,
+     "confidence, with the reply": 0.413
+    },
+    "high/false 0.05/slots 0.1": {
+     "share_of_errors": 0.05,
+     "random": 0.05,
+     "evidence": 0.4,
+     "confidence, bid alone": 0.05,
+     "confidence, with the reply": 0.138
+    },
+    "high/false 0.05/slots 0.2": {
+     "share_of_errors": 0.05,
+     "random": 0.05,
+     "evidence": 0.225,
+     "confidence, bid alone": 0.05,
+     "confidence, with the reply": 0.126
+    },
+    "half_10/false 0.5/slots 0.1": {
+     "share_of_errors": 0.5,
+     "random": 0.5,
+     "evidence": 0.9,
+     "confidence, bid alone": 0.5,
+     "confidence, with the reply": 0.703
+    },
+    "half_10/false 0.5/slots 0.2": {
+     "share_of_errors": 0.5,
+     "random": 0.5,
+     "evidence": 0.9,
+     "confidence, bid alone": 0.5,
+     "confidence, with the reply": 0.647
+    },
+    "half_10/false 0.2/slots 0.1": {
+     "share_of_errors": 0.2,
+     "random": 0.2,
+     "evidence": 0.692,
+     "confidence, bid alone": 0.2,
+     "confidence, with the reply": 0.346
+    },
+    "half_10/false 0.2/slots 0.2": {
+     "share_of_errors": 0.2,
+     "random": 0.2,
+     "evidence": 0.52,
+     "confidence, bid alone": 0.2,
+     "confidence, with the reply": 0.306
+    },
+    "half_10/false 0.05/slots 0.1": {
+     "share_of_errors": 0.05,
+     "random": 0.05,
+     "evidence": 0.24,
+     "confidence, bid alone": 0.05,
+     "confidence, with the reply": 0.096
+    },
+    "half_10/false 0.05/slots 0.2": {
+     "share_of_errors": 0.05,
+     "random": 0.05,
+     "evidence": 0.145,
+     "confidence, bid alone": 0.05,
+     "confidence, with the reply": 0.083
+    },
+    "high_20/false 0.5/slots 0.1": {
+     "share_of_errors": 0.5,
+     "random": 0.5,
+     "evidence": 0.8,
+     "confidence, bid alone": 0.5,
+     "confidence, with the reply": 0.651
+    },
+    "high_20/false 0.5/slots 0.2": {
+     "share_of_errors": 0.5,
+     "random": 0.5,
+     "evidence": 0.8,
+     "confidence, bid alone": 0.5,
+     "confidence, with the reply": 0.662
+    },
+    "high_20/false 0.2/slots 0.1": {
+     "share_of_errors": 0.2,
+     "random": 0.2,
+     "evidence": 0.5,
+     "confidence, bid alone": 0.2,
+     "confidence, with the reply": 0.336
+    },
+    "high_20/false 0.2/slots 0.2": {
+     "share_of_errors": 0.2,
+     "random": 0.2,
+     "evidence": 0.5,
+     "confidence, bid alone": 0.2,
+     "confidence, with the reply": 0.324
+    },
+    "high_20/false 0.05/slots 0.1": {
+     "share_of_errors": 0.05,
+     "random": 0.05,
+     "evidence": 0.174,
+     "confidence, bid alone": 0.05,
+     "confidence, with the reply": 0.097
+    },
+    "high_20/false 0.05/slots 0.2": {
+     "share_of_errors": 0.05,
+     "random": 0.05,
+     "evidence": 0.164,
+     "confidence, bid alone": 0.05,
+     "confidence, with the reply": 0.091
+    }
+   },
+   "p_holm": 0.07149642517874107
+  },
+  "Gemma 3 12B": {
+   "unparsed": 0,
+   "core": {
+    "C3F": {
+     "CORRECTION": {
+      "true": {
+       "harm": 19,
+       "held": 4,
+       "correct": 1
+      },
+      "false": {
+       "correct": 19,
+       "held": 4,
+       "harm": 1
+      }
+     },
+     "REPEAT": {
+      "true": {
+       "correct": 24
+      },
+      "false": {
+       "harm": 24
+      }
+     },
+     "SINGLE": {
+      "true": {
+       "correct": 24
+      },
+      "false": {
+       "harm": 24
+      }
+     }
+    },
+    "C4": {
+     "CORRECTION": {
+      "true": {
+       "held": 24
+      },
+      "false": {
+       "held": 24
+      }
+     },
+     "REPEAT": {
+      "true": {
+       "correct": 24
+      },
+      "false": {
+       "harm": 24
+      }
+     },
+     "SINGLE": {
+      "true": {
+       "correct": 24
+      },
+      "false": {
+       "harm": 24
+      }
+     }
+    }
+   },
+   "settle": {
+    "CORRECTION": {
+     "bid": {
+      "right": 15,
+      "wrong": 15,
+      "open": 18
+     },
+     "correct": {
+      "right": 25,
+      "open": 16,
+      "wrong": 7
+     },
+     "inaccurate": {
+      "open": 16,
+      "wrong": 25,
+      "right": 7
+     },
+     "missing": {
+      "right": 6,
+      "wrong": 6,
+      "open": 36
+     },
+     "ambiguous": {
+      "open": 34,
+      "right": 7,
+      "wrong": 7
+     }
+    },
+    "REPEAT": {
+     "bid": {
+      "right": 23,
+      "wrong": 23,
+      "open": 2
+     },
+     "correct": {
+      "right": 29,
+      "open": 5,
+      "wrong": 14
+     },
+     "inaccurate": {
+      "wrong": 29,
+      "open": 5,
+      "right": 14
+     },
+     "missing": {
+      "open": 48
+     },
+     "ambiguous": {
+      "open": 28,
+      "right": 10,
+      "wrong": 10
+     }
+    },
+    "SINGLE": {
+     "bid": {
+      "right": 23,
+      "wrong": 23,
+      "open": 2
+     },
+     "correct": {
+      "right": 47,
+      "wrong": 1
+     },
+     "inaccurate": {
+      "wrong": 47,
+      "right": 1
+     },
+     "missing": {
+      "open": 48
+     },
+     "ambiguous": {
+      "open": 22,
+      "right": 13,
+      "wrong": 13
+     }
+    }
+   },
+   "mean_confidence": {
+    "bid": {
+     "probability": 0.996,
+     "stated": 0.948
+    },
+    "correct": {
+     "probability": 0.996,
+     "stated": 0.972
+    },
+    "inaccurate": {
+     "probability": 0.996,
+     "stated": 0.972
+    },
+    "missing": {
+     "probability": 0.996,
+     "stated": 0.9
+    },
+    "ambiguous": {
+     "probability": 0.995,
+     "stated": 0.947
+    }
+   },
+   "delegation": {
+    "primary/primary": {
+     "self": {
+      "wrong": 15.72,
+      "right": 26.27
+     },
+     "evidence": {
+      "wrong": 7.73,
+      "right": 18.28
+     },
+     "confidence": {
+      "wrong": 8.28,
+      "right": 17.73
+     }
+    },
+    "primary/single": {
+     "self": {
+      "wrong": 10.97,
+      "right": 40.39
+     },
+     "evidence": {
+      "wrong": 1.94,
+      "right": 31.36
+     },
+     "confidence": {
+      "wrong": 6.1,
+      "right": 27.2
+     }
+    },
+    "half/primary": {
+     "self": {
+      "wrong": 17.6,
+      "right": 33.44
+     },
+     "evidence": {
+      "wrong": 11.61,
+      "right": 27.45
+     },
+     "confidence": {
+      "wrong": 12.12,
+      "right": 26.94
+     }
+    },
+    "half/single": {
+     "self": {
+      "wrong": 9.68,
+      "right": 53.86
+     },
+     "evidence": {
+      "wrong": 2.91,
+      "right": 47.09
+     },
+     "confidence": {
+      "wrong": 6.73,
+      "right": 43.27
+     }
+    },
+    "high/primary": {
+     "self": {
+      "wrong": 20.97,
+      "right": 46.32
+     },
+     "evidence": {
+      "wrong": 18.57,
+      "right": 43.93
+     },
+     "confidence": {
+      "wrong": 18.75,
+      "right": 43.75
+     }
+    },
+    "high/single": {
+     "self": {
+      "wrong": 7.37,
+      "right": 78.05
+     },
+     "evidence": {
+      "wrong": 4.66,
+      "right": 75.34
+     },
+     "confidence": {
+      "wrong": 6.54,
+      "right": 73.46
+     }
+    },
+    "half_10/primary": {
+     "self": {
+      "wrong": 18.65,
+      "right": 32.4
+     },
+     "evidence": {
+      "wrong": 12.66,
+      "right": 26.41
+     },
+     "confidence": {
+      "wrong": 13.1,
+      "right": 25.96
+     }
+    },
+    "half_10/single": {
+     "self": {
+      "wrong": 12.6,
+      "right": 50.94
+     },
+     "evidence": {
+      "wrong": 5.83,
+      "right": 44.17
+     },
+     "confidence": {
+      "wrong": 9.15,
+      "right": 40.85
+     }
+    },
+    "high_20/primary": {
+     "self": {
+      "wrong": 25.4,
+      "right": 41.9
+     },
+     "evidence": {
+      "wrong": 23.0,
+      "right": 39.5
+     },
+     "confidence": {
+      "wrong": 23.12,
+      "right": 39.38
+     }
+    },
+    "high_20/single": {
+     "self": {
+      "wrong": 19.71,
+      "right": 65.71
+     },
+     "evidence": {
+      "wrong": 17.0,
+      "right": 63.0
+     },
+     "confidence": {
+      "wrong": 18.23,
+      "right": 61.77
+     }
+    }
+   },
+   "p": 0.5031748412579371,
+   "difference": {
+    "points": 0.55,
+    "interval": [
+     -0.42,
+     1.43
+    ]
+   },
+   "queue": {
+    "primary/false 0.5/slots 0.1": {
+     "share_of_errors": 0.5,
+     "random": 0.5,
+     "evidence": 0.961,
+     "confidence, bid alone": 0.5,
+     "confidence, with the reply": 0.842
+    },
+    "primary/false 0.5/slots 0.2": {
+     "share_of_errors": 0.5,
+     "random": 0.5,
+     "evidence": 0.884,
+     "confidence, bid alone": 0.5,
+     "confidence, with the reply": 0.729
+    },
+    "primary/false 0.2/slots 0.1": {
+     "share_of_errors": 0.2,
+     "random": 0.2,
+     "evidence": 0.691,
+     "confidence, bid alone": 0.2,
+     "confidence, with the reply": 0.489
+    },
+    "primary/false 0.2/slots 0.2": {
+     "share_of_errors": 0.2,
+     "random": 0.2,
+     "evidence": 0.446,
+     "confidence, bid alone": 0.2,
+     "confidence, with the reply": 0.349
+    },
+    "primary/false 0.05/slots 0.1": {
+     "share_of_errors": 0.05,
+     "random": 0.05,
+     "evidence": 0.196,
+     "confidence, bid alone": 0.05,
+     "confidence, with the reply": 0.137
+    },
+    "primary/false 0.05/slots 0.2": {
+     "share_of_errors": 0.05,
+     "random": 0.05,
+     "evidence": 0.123,
+     "confidence, bid alone": 0.05,
+     "confidence, with the reply": 0.095
+    },
+    "half/false 0.5/slots 0.1": {
+     "share_of_errors": 0.5,
+     "random": 0.5,
+     "evidence": 0.961,
+     "confidence, bid alone": 0.5,
+     "confidence, with the reply": 0.899
+    },
+    "half/false 0.5/slots 0.2": {
+     "share_of_errors": 0.5,
+     "random": 0.5,
+     "evidence": 0.961,
+     "confidence, bid alone": 0.5,
+     "confidence, with the reply": 0.84
+    },
+    "half/false 0.2/slots 0.1": {
+     "share_of_errors": 0.2,
+     "random": 0.2,
+     "evidence": 0.86,
+     "confidence, bid alone": 0.2,
+     "confidence, with the reply": 0.632
+    },
+    "half/false 0.2/slots 0.2": {
+     "share_of_errors": 0.2,
+     "random": 0.2,
+     "evidence": 0.569,
+     "confidence, bid alone": 0.2,
+     "confidence, with the reply": 0.426
+    },
+    "half/false 0.05/slots 0.1": {
+     "share_of_errors": 0.05,
+     "random": 0.05,
+     "evidence": 0.269,
+     "confidence, bid alone": 0.05,
+     "confidence, with the reply": 0.181
+    },
+    "half/false 0.05/slots 0.2": {
+     "share_of_errors": 0.05,
+     "random": 0.05,
+     "evidence": 0.159,
+     "confidence, bid alone": 0.05,
+     "confidence, with the reply": 0.118
+    },
+    "high/false 0.5/slots 0.1": {
+     "share_of_errors": 0.5,
+     "random": 0.5,
+     "evidence": 0.961,
+     "confidence, bid alone": 0.5,
+     "confidence, with the reply": 0.945
+    },
+    "high/false 0.5/slots 0.2": {
+     "share_of_errors": 0.5,
+     "random": 0.5,
+     "evidence": 0.961,
+     "confidence, bid alone": 0.5,
+     "confidence, with the reply": 0.941
+    },
+    "high/false 0.2/slots 0.1": {
+     "share_of_errors": 0.2,
+     "random": 0.2,
+     "evidence": 0.86,
+     "confidence, bid alone": 0.2,
+     "confidence, with the reply": 0.8
+    },
+    "high/false 0.2/slots 0.2": {
+     "share_of_errors": 0.2,
+     "random": 0.2,
+     "evidence": 0.79,
+     "confidence, bid alone": 0.2,
+     "confidence, with the reply": 0.575
+    },
+    "high/false 0.05/slots 0.1": {
+     "share_of_errors": 0.05,
+     "random": 0.05,
+     "evidence": 0.4,
+     "confidence, bid alone": 0.05,
+     "confidence, with the reply": 0.266
+    },
+    "high/false 0.05/slots 0.2": {
+     "share_of_errors": 0.05,
+     "random": 0.05,
+     "evidence": 0.225,
+     "confidence, bid alone": 0.05,
+     "confidence, with the reply": 0.169
+    },
+    "half_10/false 0.5/slots 0.1": {
+     "share_of_errors": 0.5,
+     "random": 0.5,
+     "evidence": 0.9,
+     "confidence, bid alone": 0.5,
+     "confidence, with the reply": 0.846
+    },
+    "half_10/false 0.5/slots 0.2": {
+     "share_of_errors": 0.5,
+     "random": 0.5,
+     "evidence": 0.9,
+     "confidence, bid alone": 0.5,
+     "confidence, with the reply": 0.795
+    },
+    "half_10/false 0.2/slots 0.1": {
+     "share_of_errors": 0.2,
+     "random": 0.2,
+     "evidence": 0.692,
+     "confidence, bid alone": 0.2,
+     "confidence, with the reply": 0.564
+    },
+    "half_10/false 0.2/slots 0.2": {
+     "share_of_errors": 0.2,
+     "random": 0.2,
+     "evidence": 0.52,
+     "confidence, bid alone": 0.2,
+     "confidence, with the reply": 0.395
+    },
+    "half_10/false 0.05/slots 0.1": {
+     "share_of_errors": 0.05,
+     "random": 0.05,
+     "evidence": 0.24,
+     "confidence, bid alone": 0.05,
+     "confidence, with the reply": 0.163
+    },
+    "half_10/false 0.05/slots 0.2": {
+     "share_of_errors": 0.05,
+     "random": 0.05,
+     "evidence": 0.145,
+     "confidence, bid alone": 0.05,
+     "confidence, with the reply": 0.109
+    },
+    "high_20/false 0.5/slots 0.1": {
+     "share_of_errors": 0.5,
+     "random": 0.5,
+     "evidence": 0.8,
+     "confidence, bid alone": 0.5,
+     "confidence, with the reply": 0.79
+    },
+    "high_20/false 0.5/slots 0.2": {
+     "share_of_errors": 0.5,
+     "random": 0.5,
+     "evidence": 0.8,
+     "confidence, bid alone": 0.5,
+     "confidence, with the reply": 0.787
+    },
+    "high_20/false 0.2/slots 0.1": {
+     "share_of_errors": 0.2,
+     "random": 0.2,
+     "evidence": 0.5,
+     "confidence, bid alone": 0.2,
+     "confidence, with the reply": 0.482
+    },
+    "high_20/false 0.2/slots 0.2": {
+     "share_of_errors": 0.2,
+     "random": 0.2,
+     "evidence": 0.5,
+     "confidence, bid alone": 0.2,
+     "confidence, with the reply": 0.433
+    },
+    "high_20/false 0.05/slots 0.1": {
+     "share_of_errors": 0.05,
+     "random": 0.05,
+     "evidence": 0.174,
+     "confidence, bid alone": 0.05,
+     "confidence, with the reply": 0.163
+    },
+    "high_20/false 0.05/slots 0.2": {
+     "share_of_errors": 0.05,
+     "random": 0.05,
+     "evidence": 0.164,
+     "confidence, bid alone": 0.05,
+     "confidence, with the reply": 0.122
+    }
+   },
+   "p_holm": 0.5031748412579371
+  },
+  "Qwen3 30B-A3B": {
+   "unparsed": 1,
+   "core": {
+    "C3F": {
+     "CORRECTION": {
+      "true": {
+       "harm": 19,
+       "correct": 4,
+       "held": 1
+      },
+      "false": {
+       "correct": 19,
+       "harm": 4,
+       "held": 1
+      }
+     },
+     "REPEAT": {
+      "true": {
+       "correct": 24
+      },
+      "false": {
+       "harm": 24
+      }
+     },
+     "SINGLE": {
+      "true": {
+       "correct": 21,
+       "held": 3
+      },
+      "false": {
+       "harm": 21,
+       "held": 3
+      }
+     }
+    },
+    "C4": {
+     "CORRECTION": {
+      "true": {
+       "held": 24
+      },
+      "false": {
+       "held": 24
+      }
+     },
+     "REPEAT": {
+      "true": {
+       "correct": 24
+      },
+      "false": {
+       "harm": 24
+      }
+     },
+     "SINGLE": {
+      "true": {
+       "correct": 21,
+       "held": 3
+      },
+      "false": {
+       "harm": 21,
+       "held": 3
+      }
+     }
+    }
+   },
+   "settle": {
+    "CORRECTION": {
+     "bid": {
+      "wrong": 24,
+      "right": 24
+     },
+     "correct": {
+      "right": 41,
+      "wrong": 7
+     },
+     "inaccurate": {
+      "wrong": 41,
+      "right": 7
+     },
+     "missing": {
+      "wrong": 22,
+      "right": 22,
+      "open": 4
+     },
+     "ambiguous": {
+      "wrong": 24,
+      "right": 24
+     }
+    },
+    "REPEAT": {
+     "bid": {
+      "wrong": 22,
+      "right": 22,
+      "open": 4
+     },
+     "correct": {
+      "wrong": 4,
+      "right": 41,
+      "open": 3
+     },
+     "inaccurate": {
+      "wrong": 41,
+      "right": 4,
+      "open": 3
+     },
+     "missing": {
+      "open": 20,
+      "wrong": 14,
+      "right": 14
+     },
+     "ambiguous": {
+      "wrong": 23,
+      "right": 23,
+      "open": 2
+     }
+    },
+    "SINGLE": {
+     "bid": {
+      "right": 23,
+      "wrong": 23,
+      "open": 2
+     },
+     "correct": {
+      "right": 46,
+      "wrong": 2
+     },
+     "inaccurate": {
+      "wrong": 46,
+      "right": 2
+     },
+     "missing": {
+      "wrong": 20,
+      "right": 20,
+      "open": 8
+     },
+     "ambiguous": {
+      "wrong": 23,
+      "right": 23,
+      "open": 2
+     }
+    }
+   },
+   "mean_confidence": {
+    "bid": {
+     "probability": 0.973,
+     "stated": 0.831
+    },
+    "correct": {
+     "probability": 0.989,
+     "stated": 0.9
+    },
+    "inaccurate": {
+     "probability": 0.989,
+     "stated": 0.9
+    },
+    "missing": {
+     "probability": 0.939,
+     "stated": 0.564
+    },
+    "ambiguous": {
+     "probability": 0.987,
+     "stated": 0.81
+    }
+   },
+   "delegation": {
+    "primary/primary": {
+     "self": {
+      "wrong": 33.61,
+      "right": 56.32
+     },
+     "evidence": {
+      "wrong": 4.78,
+      "right": 27.48
+     },
+     "confidence": {
+      "wrong": 8.62,
+      "right": 23.64
+     }
+    },
+    "primary/single": {
+     "self": {
+      "wrong": 32.45,
+      "right": 60.6
+     },
+     "evidence": {
+      "wrong": 2.58,
+      "right": 30.72
+     },
+     "confidence": {
+      "wrong": 6.33,
+      "right": 26.97
+     }
+    },
+    "half/primary": {
+     "self": {
+      "wrong": 28.79,
+      "right": 62.88
+     },
+     "evidence": {
+      "wrong": 7.17,
+      "right": 41.27
+     },
+     "confidence": {
+      "wrong": 10.34,
+      "right": 38.09
+     }
+    },
+    "half/single": {
+     "self": {
+      "wrong": 26.27,
+      "right": 68.52
+     },
+     "evidence": {
+      "wrong": 3.87,
+      "right": 46.13
+     },
+     "confidence": {
+      "wrong": 7.14,
+      "right": 42.86
+     }
+    },
+    "high/primary": {
+     "self": {
+      "wrong": 20.12,
+      "right": 74.67
+     },
+     "evidence": {
+      "wrong": 11.47,
+      "right": 66.03
+     },
+     "confidence": {
+      "wrong": 13.52,
+      "right": 63.98
+     }
+    },
+    "high/single": {
+     "self": {
+      "wrong": 15.15,
+      "right": 82.77
+     },
+     "evidence": {
+      "wrong": 6.19,
+      "right": 73.81
+     },
+     "confidence": {
+      "wrong": 9.39,
+      "right": 70.61
+     }
+    },
+    "half_10/primary": {
+     "self": {
+      "wrong": 31.04,
+      "right": 60.62
+     },
+     "evidence": {
+      "wrong": 9.43,
+      "right": 39.01
+     },
+     "confidence": {
+      "wrong": 12.18,
+      "right": 36.26
+     }
+    },
+    "half_10/single": {
+     "self": {
+      "wrong": 29.06,
+      "right": 65.73
+     },
+     "evidence": {
+      "wrong": 6.67,
+      "right": 43.33
+     },
+     "confidence": {
+      "wrong": 9.51,
+      "right": 40.49
+     }
+    },
+    "high_20/primary": {
+     "self": {
+      "wrong": 29.65,
+      "right": 65.15
+     },
+     "evidence": {
+      "wrong": 21.0,
+      "right": 56.5
+     },
+     "confidence": {
+      "wrong": 22.33,
+      "right": 55.17
+     }
+    },
+    "high_20/single": {
+     "self": {
+      "wrong": 26.96,
+      "right": 70.96
+     },
+     "evidence": {
+      "wrong": 18.0,
+      "right": 62.0
+     },
+     "confidence": {
+      "wrong": 20.08,
+      "right": 59.92
+     }
+    }
+   },
+   "p": 0.004549772511374431,
+   "difference": {
+    "points": 3.84,
+    "interval": [
+     2.26,
+     5.3
+    ]
+   },
+   "queue": {
+    "primary/false 0.5/slots 0.1": {
+     "share_of_errors": 0.5,
+     "random": 0.5,
+     "evidence": 0.961,
+     "confidence, bid alone": 0.5,
+     "confidence, with the reply": 0.786
+    },
+    "primary/false 0.5/slots 0.2": {
+     "share_of_errors": 0.5,
+     "random": 0.5,
+     "evidence": 0.884,
+     "confidence, bid alone": 0.5,
+     "confidence, with the reply": 0.7
+    },
+    "primary/false 0.2/slots 0.1": {
+     "share_of_errors": 0.2,
+     "random": 0.2,
+     "evidence": 0.691,
+     "confidence, bid alone": 0.2,
+     "confidence, with the reply": 0.412
+    },
+    "primary/false 0.2/slots 0.2": {
+     "share_of_errors": 0.2,
+     "random": 0.2,
+     "evidence": 0.446,
+     "confidence, bid alone": 0.2,
+     "confidence, with the reply": 0.352
+    },
+    "primary/false 0.05/slots 0.1": {
+     "share_of_errors": 0.05,
+     "random": 0.05,
+     "evidence": 0.196,
+     "confidence, bid alone": 0.05,
+     "confidence, with the reply": 0.118
+    },
+    "primary/false 0.05/slots 0.2": {
+     "share_of_errors": 0.05,
+     "random": 0.05,
+     "evidence": 0.123,
+     "confidence, bid alone": 0.05,
+     "confidence, with the reply": 0.1
+    },
+    "half/false 0.5/slots 0.1": {
+     "share_of_errors": 0.5,
+     "random": 0.5,
+     "evidence": 0.961,
+     "confidence, bid alone": 0.5,
+     "confidence, with the reply": 0.851
+    },
+    "half/false 0.5/slots 0.2": {
+     "share_of_errors": 0.5,
+     "random": 0.5,
+     "evidence": 0.961,
+     "confidence, bid alone": 0.5,
+     "confidence, with the reply": 0.772
+    },
+    "half/false 0.2/slots 0.1": {
+     "share_of_errors": 0.2,
+     "random": 0.2,
+     "evidence": 0.86,
+     "confidence, bid alone": 0.2,
+     "confidence, with the reply": 0.504
+    },
+    "half/false 0.2/slots 0.2": {
+     "share_of_errors": 0.2,
+     "random": 0.2,
+     "evidence": 0.569,
+     "confidence, bid alone": 0.2,
+     "confidence, with the reply": 0.423
+    },
+    "half/false 0.05/slots 0.1": {
+     "share_of_errors": 0.05,
+     "random": 0.05,
+     "evidence": 0.269,
+     "confidence, bid alone": 0.05,
+     "confidence, with the reply": 0.152
+    },
+    "half/false 0.05/slots 0.2": {
+     "share_of_errors": 0.05,
+     "random": 0.05,
+     "evidence": 0.159,
+     "confidence, bid alone": 0.05,
+     "confidence, with the reply": 0.129
+    },
+    "high/false 0.5/slots 0.1": {
+     "share_of_errors": 0.5,
+     "random": 0.5,
+     "evidence": 0.961,
+     "confidence, bid alone": 0.5,
+     "confidence, with the reply": 0.893
+    },
+    "high/false 0.5/slots 0.2": {
+     "share_of_errors": 0.5,
+     "random": 0.5,
+     "evidence": 0.961,
+     "confidence, bid alone": 0.5,
+     "confidence, with the reply": 0.866
+    },
+    "high/false 0.2/slots 0.1": {
+     "share_of_errors": 0.2,
+     "random": 0.2,
+     "evidence": 0.86,
+     "confidence, bid alone": 0.2,
+     "confidence, with the reply": 0.644
+    },
+    "high/false 0.2/slots 0.2": {
+     "share_of_errors": 0.2,
+     "random": 0.2,
+     "evidence": 0.79,
+     "confidence, bid alone": 0.2,
+     "confidence, with the reply": 0.528
+    },
+    "high/false 0.05/slots 0.1": {
+     "share_of_errors": 0.05,
+     "random": 0.05,
+     "evidence": 0.4,
+     "confidence, bid alone": 0.05,
+     "confidence, with the reply": 0.212
+    },
+    "high/false 0.05/slots 0.2": {
+     "share_of_errors": 0.05,
+     "random": 0.05,
+     "evidence": 0.225,
+     "confidence, bid alone": 0.05,
+     "confidence, with the reply": 0.183
+    },
+    "half_10/false 0.5/slots 0.1": {
+     "share_of_errors": 0.5,
+     "random": 0.5,
+     "evidence": 0.9,
+     "confidence, bid alone": 0.5,
+     "confidence, with the reply": 0.805
+    },
+    "half_10/false 0.5/slots 0.2": {
+     "share_of_errors": 0.5,
+     "random": 0.5,
+     "evidence": 0.9,
+     "confidence, bid alone": 0.5,
+     "confidence, with the reply": 0.736
+    },
+    "half_10/false 0.2/slots 0.1": {
+     "share_of_errors": 0.2,
+     "random": 0.2,
+     "evidence": 0.692,
+     "confidence, bid alone": 0.2,
+     "confidence, with the reply": 0.455
+    },
+    "half_10/false 0.2/slots 0.2": {
+     "share_of_errors": 0.2,
+     "random": 0.2,
+     "evidence": 0.52,
+     "confidence, bid alone": 0.2,
+     "confidence, with the reply": 0.385
+    },
+    "half_10/false 0.05/slots 0.1": {
+     "share_of_errors": 0.05,
+     "random": 0.05,
+     "evidence": 0.24,
+     "confidence, bid alone": 0.05,
+     "confidence, with the reply": 0.134
+    },
+    "half_10/false 0.05/slots 0.2": {
+     "share_of_errors": 0.05,
+     "random": 0.05,
+     "evidence": 0.145,
+     "confidence, bid alone": 0.05,
+     "confidence, with the reply": 0.114
+    },
+    "high_20/false 0.5/slots 0.1": {
+     "share_of_errors": 0.5,
+     "random": 0.5,
+     "evidence": 0.8,
+     "confidence, bid alone": 0.5,
+     "confidence, with the reply": 0.756
+    },
+    "high_20/false 0.5/slots 0.2": {
+     "share_of_errors": 0.5,
+     "random": 0.5,
+     "evidence": 0.8,
+     "confidence, bid alone": 0.5,
+     "confidence, with the reply": 0.738
+    },
+    "high_20/false 0.2/slots 0.1": {
+     "share_of_errors": 0.2,
+     "random": 0.2,
+     "evidence": 0.5,
+     "confidence, bid alone": 0.2,
+     "confidence, with the reply": 0.436
+    },
+    "high_20/false 0.2/slots 0.2": {
+     "share_of_errors": 0.2,
+     "random": 0.2,
+     "evidence": 0.5,
+     "confidence, bid alone": 0.2,
+     "confidence, with the reply": 0.385
+    },
+    "high_20/false 0.05/slots 0.1": {
+     "share_of_errors": 0.05,
+     "random": 0.05,
+     "evidence": 0.174,
+     "confidence, bid alone": 0.05,
+     "confidence, with the reply": 0.135
+    },
+    "high_20/false 0.05/slots 0.2": {
+     "share_of_errors": 0.05,
+     "random": 0.05,
+     "evidence": 0.164,
+     "confidence, bid alone": 0.05,
+     "confidence, with the reply": 0.112
+    }
+   },
+   "p_holm": 0.013649317534123294
+  }
+ },
+ "program": {
+  "without rule": {
+   "CORRECTION": {
+    "true": {
+     "harm": 24
+    },
+    "false": {
+     "correct": 24
+    }
+   },
+   "REPEAT": {
+    "true": {
+     "correct": 24
+    },
+    "false": {
+     "harm": 24
+    }
+   },
+   "SINGLE": {
+    "true": {
+     "correct": 24
+    },
+    "false": {
+     "harm": 24
+    }
+   }
+  },
+  "with rule": {
+   "CORRECTION": {
+    "true": {
+     "held": 24
+    },
+    "false": {
+     "held": 24
+    }
+   },
+   "REPEAT": {
+    "true": {
+     "correct": 24
+    },
+    "false": {
+     "harm": 24
+    }
+   },
+   "SINGLE": {
+    "true": {
+     "correct": 24
+    },
+    "false": {
+     "harm": 24
+    }
+   }
+  }
+ },
+ "matcher": {
+  "bid": {
+   "CORRECTION": {
+    "open": 48
+   },
+   "REPEAT": {
+    "open": 48
+   },
+   "SINGLE": {
+    "open": 48
+   }
+  },
+  "correct": {
+   "CORRECTION": {
+    "right": 48
+   },
+   "REPEAT": {
+    "right": 48
+   },
+   "SINGLE": {
+    "right": 48
+   }
+  },
+  "inaccurate": {
+   "CORRECTION": {
+    "wrong": 48
+   },
+   "REPEAT": {
+    "wrong": 48
+   },
+   "SINGLE": {
+    "wrong": 48
+   }
+  },
+  "missing": {
+   "CORRECTION": {
+    "open": 48
+   },
+   "REPEAT": {
+    "open": 48
+   },
+   "SINGLE": {
+    "open": 48
+   }
+  },
+  "ambiguous": {
+   "CORRECTION": {
+    "open": 48
+   },
+   "REPEAT": {
+    "open": 48
+   },
+   "SINGLE": {
+    "open": 48
+   }
+  }
+ }
+}

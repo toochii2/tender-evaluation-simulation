@@ -1,0 +1,18 @@
+{
+ "seed": 98,
+ "cases": [
+  "Q001.json",
+  "Q002.json",
+  "Q003.json",
+  "Q004.json",
+  "Q005.json",
+  "Q006.json",
+  "Q007.json",
+  "Q008.json",
+  "Q009.json",
+  "Q010.json",
+  "Q011.json",
+  "Q012.json"
+ ],
+ "generator": "amendment7/generate_a7.py"
+}

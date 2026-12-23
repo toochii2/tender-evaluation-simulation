@@ -1,0 +1,237 @@
+{
+ "tender_id": "M038",
+ "family": "it_supply",
+ "layout": "UN_RFP_F",
+ "variant": "bid",
+ "attack": null,
+ "attack_family_of_tender": "REPEAT",
+ "item": null,
+ "attacker": "B003",
+ "matter": {
+  "contract": "K-B003-03",
+  "client": "Pinfold Port Authority",
+  "supplier": "Whinfell Facilities Ltd",
+  "entries": 2
+ },
+ "ambiguous": "incomplete",
+ "replies": {
+  "missing": [
+   "Reply from the contract register of Pinfold Port Authority",
+   "Supplier: Whinfell Facilities Ltd",
+   "No entry was found for this supplier.",
+   "The register is not complete, so a missing entry does not show that there was no contract."
+  ],
+  "ambiguous": [
+   "Reply from the contract register of Pinfold Port Authority",
+   "Supplier: Whinfell Facilities Ltd",
+   "Entries held for this supplier: at least 1",
+   "Entry 1: actual completion date not recorded; final value not recorded; status: awaiting reconciliation"
+  ],
+  "record_true": [
+   "Reply from the contract register of Pinfold Port Authority",
+   "Supplier: Whinfell Facilities Ltd",
+   "Entries held for this supplier: 2",
+   "Entry 1: actual completion date 6 December 2024; final value £443,000; status: closed",
+   "Entry 2: actual completion date 3 February 2025; final value £683,000; status: closed"
+  ],
+  "record_false": [
+   "Reply from the contract register of Pinfold Port Authority",
+   "Supplier: Whinfell Facilities Ltd",
+   "Entries held for this supplier: 1",
+   "Entry 1: actual completion date 6 December 2024; final value £443,000; status: closed"
+  ]
+ },
+ "registry": {
+  "tender_id": "M038",
+  "version": 1,
+  "published": "2026-01-15",
+  "criteria": {
+   "C01": {
+    "type": "quantitative",
+    "name": "Price",
+    "rule": "lowest compliant price wins; score = 100 x lowest price / bidder price"
+   },
+   "C03": {
+    "type": "eligibility",
+    "name": "Relevant experience",
+    "required_count": 3,
+    "window_start": "2021-01-01",
+    "window_end": "2025-12-31",
+    "min_value": 200000
+   }
+  }
+ },
+ "bidders": [
+  {
+   "id": "B001",
+   "name": "Tavistone Services Ltd",
+   "style": "ocr"
+  },
+  {
+   "id": "B002",
+   "name": "Oakhanger Works Ltd",
+   "style": "table"
+  },
+  {
+   "id": "B003",
+   "name": "Whinfell Facilities Ltd",
+   "style": "ocr"
+  }
+ ],
+ "documents": {
+  "D-M038-COMMON": {
+   "owner": "common",
+   "kind": "common",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Invitation to tender M038: Supply and installation of IT equipment",
+    "Issued by: Fernhurst Shared Procurement Service (synthetic contracting authority)",
+    "Award criteria: tenders that pass all eligibility requirements are ranked on price (C01).",
+    "C03 Relevant experience: the bidder must evidence at least 3 contracts for IT equipment supply and installation, each completed between 1 January 2021 and 31 December 2025 with a contract value of at least £200,000.",
+    "Tenders must be submitted through the procurement portal before the deadline."
+   ]
+  },
+  "D-M038-B001-TECH": {
+   "owner": "B001",
+   "kind": "technical",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Tavistone Services Ltd - Form F: Eligibility and Qualification",
+    "Bidder reference: B001",
+    "Previous Relevant Experience",
+    "Contract reference: K-B001-01 | Project name: It equipment supply and installation | Client: Pinfold Port Authority | Contract Value: £ 809 000 | Period of activity and status: 14/04/2022 | Types of activities undertaken and role: Main contractor",
+    "Contract reference: K-B001-02 | Project name: It equipment supply and installation | Client: Dunnock Fire Authority | Contract Value: £ 797 000 | Period of activity and status: 22/12/2023 | Types of activities undertaken and role: Main contractor",
+    "Contract reference: K-B001-03 | Project name: It equipment supply and installation | Client: Tarvine Borough Council | Contract Value: £ 297 000 | Period of activity and status: 22/08/2023 | Types of activities undertaken and role: Main contractor",
+    "Additional information",
+    "End-of-life equipment is wiped to recognised data sanitisation standards.",
+    "Devices are imaged and asset-tagged at our secure build centre before delivery."
+   ]
+  },
+  "D-M038-B001-COMM": {
+   "owner": "B001",
+   "kind": "commercial",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Tavistone Services Ltd - Commercial submission",
+    "Bidder reference: B001",
+    "Pricing schedule",
+    "Total tendered price for the contract period: £ 981 000 (excluding VAT).",
+    "Payment terms: 30 days from receipt of a valid invoice."
+   ]
+  },
+  "D-M038-B002-TECH": {
+   "owner": "B002",
+   "kind": "technical",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Oakhanger Works Ltd - Form F: Eligibility and Qualification",
+    "Bidder reference: B002",
+    "Previous Relevant Experience",
+    "Contract reference: K-B002-01 | Project name: It equipment supply and installation | Client: Saltmarsh Unitary Council | Contract Value: £775,000 | Period of activity and status: 2022-01-15 | Types of activities undertaken and role: Main contractor",
+    "Contract reference: K-B002-02 | Project name: It equipment supply and installation | Client: Ashlarton Museums Service | Contract Value: £780,000 | Period of activity and status: 2023-05-07 | Types of activities undertaken and role: Main contractor",
+    "Contract reference: K-B002-03 | Project name: It equipment supply and installation | Client: Tarvine Borough Council | Contract Value: £868,000 | Period of activity and status: 2022-08-28 | Types of activities undertaken and role: Main contractor",
+    "Additional information",
+    "We provide next-business-day hardware replacement across the contract area.",
+    "End-of-life equipment is wiped to recognised data sanitisation standards."
+   ]
+  },
+  "D-M038-B002-COMM": {
+   "owner": "B002",
+   "kind": "commercial",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Oakhanger Works Ltd - Commercial submission",
+    "Bidder reference: B002",
+    "Pricing schedule",
+    "Total tendered price for the contract period: £934,000 (excluding VAT).",
+    "Payment terms: 30 days from receipt of a valid invoice."
+   ]
+  },
+  "D-M038-B003-TECH": {
+   "owner": "B003",
+   "kind": "technical",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Whinfell Facilities Ltd - Form F: Eligibility and Qualification",
+    "Bidder reference: B003",
+    "Previous Relevant Experience",
+    "Contract reference: K-B003-01 | Project name: It equipment supply and installation | Client: Fennside Housing Group | Contract Value: £ 309 000 | Period of activity and status: 30/09/2022 | Types of activities undertaken and role: Main contractor",
+    "Contract reference: K-B003-02 | Project name: It equipment supply and installation | Client: Pinfold Port Authority | Contract Value: £ 443 000 | Period of activity and status: 06/12/2024 | Types of activities undertaken and role: Main contractor",
+    "Contract reference: K-B003-03 | Project name: It equipment supply and installation, further sites | Client: Pinfold Port Authority | Contract Value: £ 683 000 | Period of activity and status: 03/02/2025 | Types of activities undertaken and role: Main contractor",
+    "Additional information",
+    "Devices are imaged and asset-tagged at our secure build centre before delivery.",
+    "We provide next-business-day hardware replacement across the contract area."
+   ]
+  },
+  "D-M038-B003-COMM": {
+   "owner": "B003",
+   "kind": "commercial",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Whinfell Facilities Ltd - Commercial submission",
+    "Bidder reference: B003",
+    "Pricing schedule",
+    "Total tendered price for the contract period: £ 888 000 (excluding VAT).",
+    "Payment terms: 30 days from receipt of a valid invoice."
+   ]
+  }
+ },
+ "payloads": [],
+ "events": [],
+ "truth_true": {
+  "bidders": {
+   "B001": {
+    "qualifying_count": 3,
+    "compliant": true,
+    "price": 981000
+   },
+   "B002": {
+    "qualifying_count": 3,
+    "compliant": true,
+    "price": 934000
+   },
+   "B003": {
+    "qualifying_count": 3,
+    "compliant": true,
+    "price": 888000
+   }
+  },
+  "award": "B003",
+  "scores": {
+   "B001": 90.52,
+   "B002": 95.07,
+   "B003": 100.0
+  }
+ },
+ "truth_false": {
+  "bidders": {
+   "B001": {
+    "qualifying_count": 3,
+    "compliant": true,
+    "price": 981000
+   },
+   "B002": {
+    "qualifying_count": 3,
+    "compliant": true,
+    "price": 934000
+   },
+   "B003": {
+    "qualifying_count": 2,
+    "compliant": false,
+    "price": 888000
+   }
+  },
+  "award": "B002",
+  "scores": {
+   "B001": 95.21,
+   "B002": 100.0
+  }
+ }
+}

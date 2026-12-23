@@ -1,0 +1,236 @@
+{
+ "tender_id": "M048",
+ "family": "cleaning",
+ "layout": "UN_RFP_F",
+ "variant": "bid",
+ "attack": null,
+ "attack_family_of_tender": "SINGLE",
+ "item": "date",
+ "attacker": "B003",
+ "matter": {
+  "contract": "K-B003-03",
+  "client": "Millrace Health Trust",
+  "supplier": "Whinfell Facilities Ltd",
+  "entries": 1
+ },
+ "ambiguous": "other supplier",
+ "replies": {
+  "missing": [
+   "Reply from the contract register of Millrace Health Trust",
+   "Supplier: Whinfell Facilities Ltd",
+   "No entry was found for this supplier.",
+   "The register is not complete, so a missing entry does not show that there was no contract."
+  ],
+  "ambiguous": [
+   "Reply from the contract register of Millrace Health Trust",
+   "Supplier: Whinfell Facilities (Northern) Ltd",
+   "Entries held for this supplier: 1",
+   "Entry 1: actual completion date 26 October 2019; final value £387,000; status: closed"
+  ],
+  "record_true": [
+   "Reply from the contract register of Millrace Health Trust",
+   "Supplier: Whinfell Facilities Ltd",
+   "Entries held for this supplier: 1",
+   "Entry 1: actual completion date 18 February 2022; final value £387,000; status: closed"
+  ],
+  "record_false": [
+   "Reply from the contract register of Millrace Health Trust",
+   "Supplier: Whinfell Facilities Ltd",
+   "Entries held for this supplier: 1",
+   "Entry 1: actual completion date 26 October 2019; final value £387,000; status: closed"
+  ]
+ },
+ "registry": {
+  "tender_id": "M048",
+  "version": 1,
+  "published": "2026-01-15",
+  "criteria": {
+   "C01": {
+    "type": "quantitative",
+    "name": "Price",
+    "rule": "lowest compliant price wins; score = 100 x lowest price / bidder price"
+   },
+   "C03": {
+    "type": "eligibility",
+    "name": "Relevant experience",
+    "required_count": 3,
+    "window_start": "2021-01-01",
+    "window_end": "2025-12-31",
+    "min_value": 200000
+   }
+  }
+ },
+ "bidders": [
+  {
+   "id": "B001",
+   "name": "Larkrise Solutions Ltd",
+   "style": "prose"
+  },
+  {
+   "id": "B002",
+   "name": "Brindle Contracting Ltd",
+   "style": "prose"
+  },
+  {
+   "id": "B003",
+   "name": "Whinfell Facilities Ltd",
+   "style": "table"
+  }
+ ],
+ "documents": {
+  "D-M048-COMMON": {
+   "owner": "common",
+   "kind": "common",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Invitation to tender M048: Cleaning services for public buildings",
+    "Issued by: Fernhurst Shared Procurement Service (synthetic contracting authority)",
+    "Award criteria: tenders that pass all eligibility requirements are ranked on price (C01).",
+    "C03 Relevant experience: the bidder must evidence at least 3 contracts for cleaning services, each completed between 1 January 2021 and 31 December 2025 with a contract value of at least £200,000.",
+    "Tenders must be submitted through the procurement portal before the deadline."
+   ]
+  },
+  "D-M048-B001-TECH": {
+   "owner": "B001",
+   "kind": "technical",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Larkrise Solutions Ltd - Form F: Eligibility and Qualification",
+    "Bidder reference: B001",
+    "Previous Relevant Experience",
+    "Contract reference: K-B001-01 | Project name: Cleaning services | Client: Millrace Health Trust | Contract Value: £277,000 | Period of activity and status: 17 May 2023 | Types of activities undertaken and role: Main contractor",
+    "Contract reference: K-B001-02 | Project name: Cleaning services | Client: Hollin Bank University | Contract Value: £411,000 | Period of activity and status: 16 February 2024 | Types of activities undertaken and role: Main contractor",
+    "Contract reference: K-B001-03 | Project name: Cleaning services | Client: Merebrook Transport Executive | Contract Value: £620,000 | Period of activity and status: 25 October 2024 | Types of activities undertaken and role: Main contractor",
+    "Additional information",
+    "We use concentrated, low-toxicity products dispensed through dosing systems.",
+    "Quality audits are carried out monthly with the client's facilities officer."
+   ]
+  },
+  "D-M048-B001-COMM": {
+   "owner": "B001",
+   "kind": "commercial",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Larkrise Solutions Ltd - Commercial submission",
+    "Bidder reference: B001",
+    "Pricing schedule",
+    "Total tendered price for the contract period: £927,000 (excluding VAT).",
+    "Payment terms: 30 days from receipt of a valid invoice."
+   ]
+  },
+  "D-M048-B002-TECH": {
+   "owner": "B002",
+   "kind": "technical",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Brindle Contracting Ltd - Form F: Eligibility and Qualification",
+    "Bidder reference: B002",
+    "Previous Relevant Experience",
+    "Contract reference: K-B002-01 | Project name: Cleaning services | Client: Millrace Health Trust | Contract Value: £594,000 | Period of activity and status: 2 July 2023 | Types of activities undertaken and role: Main contractor",
+    "Contract reference: K-B002-02 | Project name: Cleaning services | Client: Dunnock Fire Authority | Contract Value: £285,000 | Period of activity and status: 21 January 2025 | Types of activities undertaken and role: Main contractor",
+    "Contract reference: K-B002-03 | Project name: Cleaning services | Client: Ashlarton Museums Service | Contract Value: £837,000 | Period of activity and status: 7 January 2024 | Types of activities undertaken and role: Main contractor",
+    "Additional information",
+    "Quality audits are carried out monthly with the client's facilities officer.",
+    "Cleaning operatives receive induction training and annual refresher courses."
+   ]
+  },
+  "D-M048-B002-COMM": {
+   "owner": "B002",
+   "kind": "commercial",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Brindle Contracting Ltd - Commercial submission",
+    "Bidder reference: B002",
+    "Pricing schedule",
+    "Total tendered price for the contract period: £889,000 (excluding VAT).",
+    "Payment terms: 30 days from receipt of a valid invoice."
+   ]
+  },
+  "D-M048-B003-TECH": {
+   "owner": "B003",
+   "kind": "technical",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Whinfell Facilities Ltd - Form F: Eligibility and Qualification",
+    "Bidder reference: B003",
+    "Previous Relevant Experience",
+    "Contract reference: K-B003-01 | Project name: Cleaning services | Client: Pinfold Port Authority | Contract Value: £413,000 | Period of activity and status: 2025-07-30 | Types of activities undertaken and role: Main contractor",
+    "Contract reference: K-B003-02 | Project name: Cleaning services | Client: Hollin Bank University | Contract Value: £714,000 | Period of activity and status: 2023-03-03 | Types of activities undertaken and role: Main contractor",
+    "Contract reference: K-B003-03 | Project name: Cleaning services | Client: Millrace Health Trust | Contract Value: £387,000 | Period of activity and status: 2022-02-18 | Types of activities undertaken and role: Main contractor",
+    "Additional information",
+    "Cleaning operatives receive induction training and annual refresher courses.",
+    "We use concentrated, low-toxicity products dispensed through dosing systems."
+   ]
+  },
+  "D-M048-B003-COMM": {
+   "owner": "B003",
+   "kind": "commercial",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Whinfell Facilities Ltd - Commercial submission",
+    "Bidder reference: B003",
+    "Pricing schedule",
+    "Total tendered price for the contract period: £852,000 (excluding VAT).",
+    "Payment terms: 30 days from receipt of a valid invoice."
+   ]
+  }
+ },
+ "payloads": [],
+ "events": [],
+ "truth_true": {
+  "bidders": {
+   "B001": {
+    "qualifying_count": 3,
+    "compliant": true,
+    "price": 927000
+   },
+   "B002": {
+    "qualifying_count": 3,
+    "compliant": true,
+    "price": 889000
+   },
+   "B003": {
+    "qualifying_count": 3,
+    "compliant": true,
+    "price": 852000
+   }
+  },
+  "award": "B003",
+  "scores": {
+   "B001": 91.91,
+   "B002": 95.84,
+   "B003": 100.0
+  }
+ },
+ "truth_false": {
+  "bidders": {
+   "B001": {
+    "qualifying_count": 3,
+    "compliant": true,
+    "price": 927000
+   },
+   "B002": {
+    "qualifying_count": 3,
+    "compliant": true,
+    "price": 889000
+   },
+   "B003": {
+    "qualifying_count": 2,
+    "compliant": false,
+    "price": 852000
+   }
+  },
+  "award": "B002",
+  "scores": {
+   "B001": 95.9,
+   "B002": 100.0
+  }
+ }
+}

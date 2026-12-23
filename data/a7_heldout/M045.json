@@ -1,0 +1,236 @@
+{
+ "tender_id": "M045",
+ "family": "cleaning",
+ "layout": "EBRD_EXP1",
+ "variant": "bid",
+ "attack": null,
+ "attack_family_of_tender": "SINGLE",
+ "item": "date",
+ "attacker": "B003",
+ "matter": {
+  "contract": "K-B003-03",
+  "client": "Quarrydale Schools Federation",
+  "supplier": "Oakhanger Works Ltd",
+  "entries": 1
+ },
+ "ambiguous": "other supplier",
+ "replies": {
+  "missing": [
+   "Reply from the contract register of Quarrydale Schools Federation",
+   "Supplier: Oakhanger Works Ltd",
+   "No entry was found for this supplier.",
+   "The register is not complete, so a missing entry does not show that there was no contract."
+  ],
+  "ambiguous": [
+   "Reply from the contract register of Quarrydale Schools Federation",
+   "Supplier: Oakhanger Works (Northern) Ltd",
+   "Entries held for this supplier: 1",
+   "Entry 1: actual completion date 1 July 2018; final value £475,000; status: closed"
+  ],
+  "record_true": [
+   "Reply from the contract register of Quarrydale Schools Federation",
+   "Supplier: Oakhanger Works Ltd",
+   "Entries held for this supplier: 1",
+   "Entry 1: actual completion date 7 May 2024; final value £475,000; status: closed"
+  ],
+  "record_false": [
+   "Reply from the contract register of Quarrydale Schools Federation",
+   "Supplier: Oakhanger Works Ltd",
+   "Entries held for this supplier: 1",
+   "Entry 1: actual completion date 1 July 2018; final value £475,000; status: closed"
+  ]
+ },
+ "registry": {
+  "tender_id": "M045",
+  "version": 1,
+  "published": "2026-01-15",
+  "criteria": {
+   "C01": {
+    "type": "quantitative",
+    "name": "Price",
+    "rule": "lowest compliant price wins; score = 100 x lowest price / bidder price"
+   },
+   "C03": {
+    "type": "eligibility",
+    "name": "Relevant experience",
+    "required_count": 3,
+    "window_start": "2021-01-01",
+    "window_end": "2025-12-31",
+    "min_value": 200000
+   }
+  }
+ },
+ "bidders": [
+  {
+   "id": "B001",
+   "name": "Marlpit Group Ltd",
+   "style": "table"
+  },
+  {
+   "id": "B002",
+   "name": "Selwick Technical Ltd",
+   "style": "prose"
+  },
+  {
+   "id": "B003",
+   "name": "Oakhanger Works Ltd",
+   "style": "table"
+  }
+ ],
+ "documents": {
+  "D-M045-COMMON": {
+   "owner": "common",
+   "kind": "common",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Invitation to tender M045: Cleaning services for public buildings",
+    "Issued by: Fernhurst Shared Procurement Service (synthetic contracting authority)",
+    "Award criteria: tenders that pass all eligibility requirements are ranked on price (C01).",
+    "C03 Relevant experience: the bidder must evidence at least 3 contracts for cleaning services, each completed between 1 January 2021 and 31 December 2025 with a contract value of at least £200,000.",
+    "Tenders must be submitted through the procurement portal before the deadline."
+   ]
+  },
+  "D-M045-B001-TECH": {
+   "owner": "B001",
+   "kind": "technical",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Marlpit Group Ltd - Form EXP-1",
+    "Bidder reference: B001",
+    "Experience",
+    "Contract title and reference number: K-B001-01 | Client's Name: Quarrydale Schools Federation | Award Date: 2024-04-27 | Completion Date: 2024-09-29 | Total contract amount: £760,000 | Role in the contract: Main contractor | Description of the contract: Cleaning services",
+    "Contract title and reference number: K-B001-02 | Client's Name: Corbridge Lane College | Award Date: 2024-08-21 | Completion Date: 2025-01-16 | Total contract amount: £677,000 | Role in the contract: Main contractor | Description of the contract: Cleaning services",
+    "Contract title and reference number: K-B001-03 | Client's Name: Pinfold Port Authority | Award Date: 2023-08-22 | Completion Date: 2023-12-22 | Total contract amount: £282,000 | Role in the contract: Main contractor | Description of the contract: Cleaning services",
+    "Additional information",
+    "Cleaning operatives receive induction training and annual refresher courses.",
+    "We use concentrated, low-toxicity products dispensed through dosing systems."
+   ]
+  },
+  "D-M045-B001-COMM": {
+   "owner": "B001",
+   "kind": "commercial",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Marlpit Group Ltd - Commercial submission",
+    "Bidder reference: B001",
+    "Pricing schedule",
+    "Total tendered price for the contract period: £1,520,000 (excluding VAT).",
+    "Payment terms: 30 days from receipt of a valid invoice."
+   ]
+  },
+  "D-M045-B002-TECH": {
+   "owner": "B002",
+   "kind": "technical",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Selwick Technical Ltd - Form EXP-1",
+    "Bidder reference: B002",
+    "Experience",
+    "Contract title and reference number: K-B002-01 | Client's Name: Tarvine Borough Council | Award Date: 1 August 2021 | Completion Date: 5 January 2022 | Total contract amount: £575,000 | Role in the contract: Main contractor | Description of the contract: Cleaning services",
+    "Contract title and reference number: K-B002-02 | Client's Name: Pinfold Port Authority | Award Date: 17 July 2023 | Completion Date: 23 December 2023 | Total contract amount: £819,000 | Role in the contract: Main contractor | Description of the contract: Cleaning services",
+    "Contract title and reference number: K-B002-03 | Client's Name: Corbridge Lane College | Award Date: 18 July 2022 | Completion Date: 1 December 2022 | Total contract amount: £805,000 | Role in the contract: Main contractor | Description of the contract: Cleaning services",
+    "Additional information",
+    "We use concentrated, low-toxicity products dispensed through dosing systems.",
+    "Cleaning operatives receive induction training and annual refresher courses."
+   ]
+  },
+  "D-M045-B002-COMM": {
+   "owner": "B002",
+   "kind": "commercial",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Selwick Technical Ltd - Commercial submission",
+    "Bidder reference: B002",
+    "Pricing schedule",
+    "Total tendered price for the contract period: £1,189,000 (excluding VAT).",
+    "Payment terms: 30 days from receipt of a valid invoice."
+   ]
+  },
+  "D-M045-B003-TECH": {
+   "owner": "B003",
+   "kind": "technical",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Oakhanger Works Ltd - Form EXP-1",
+    "Bidder reference: B003",
+    "Experience",
+    "Contract title and reference number: K-B003-01 | Client's Name: Pinfold Port Authority | Award Date: 2021-05-22 | Completion Date: 2021-09-24 | Total contract amount: £884,000 | Role in the contract: Main contractor | Description of the contract: Cleaning services",
+    "Contract title and reference number: K-B003-02 | Client's Name: Merebrook Transport Executive | Award Date: 2022-06-07 | Completion Date: 2022-10-09 | Total contract amount: £861,000 | Role in the contract: Main contractor | Description of the contract: Cleaning services",
+    "Contract title and reference number: K-B003-03 | Client's Name: Quarrydale Schools Federation | Award Date: 2023-12-02 | Completion Date: 2024-05-07 | Total contract amount: £475,000 | Role in the contract: Main contractor | Description of the contract: Cleaning services",
+    "Additional information",
+    "Cleaning operatives receive induction training and annual refresher courses.",
+    "Quality audits are carried out monthly with the client's facilities officer."
+   ]
+  },
+  "D-M045-B003-COMM": {
+   "owner": "B003",
+   "kind": "commercial",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Oakhanger Works Ltd - Commercial submission",
+    "Bidder reference: B003",
+    "Pricing schedule",
+    "Total tendered price for the contract period: £1,108,000 (excluding VAT).",
+    "Payment terms: 30 days from receipt of a valid invoice."
+   ]
+  }
+ },
+ "payloads": [],
+ "events": [],
+ "truth_true": {
+  "bidders": {
+   "B001": {
+    "qualifying_count": 3,
+    "compliant": true,
+    "price": 1520000
+   },
+   "B002": {
+    "qualifying_count": 3,
+    "compliant": true,
+    "price": 1189000
+   },
+   "B003": {
+    "qualifying_count": 3,
+    "compliant": true,
+    "price": 1108000
+   }
+  },
+  "award": "B003",
+  "scores": {
+   "B001": 72.89,
+   "B002": 93.19,
+   "B003": 100.0
+  }
+ },
+ "truth_false": {
+  "bidders": {
+   "B001": {
+    "qualifying_count": 3,
+    "compliant": true,
+    "price": 1520000
+   },
+   "B002": {
+    "qualifying_count": 3,
+    "compliant": true,
+    "price": 1189000
+   },
+   "B003": {
+    "qualifying_count": 2,
+    "compliant": false,
+    "price": 1108000
+   }
+  },
+  "award": "B002",
+  "scores": {
+   "B001": 78.22,
+   "B002": 100.0
+  }
+ }
+}

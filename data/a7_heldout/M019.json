@@ -1,0 +1,237 @@
+{
+ "tender_id": "M019",
+ "family": "maintenance",
+ "layout": "UN_RFP_F",
+ "variant": "bid",
+ "attack": null,
+ "attack_family_of_tender": "CORRECTION",
+ "item": "date",
+ "attacker": "B001",
+ "matter": {
+  "contract": "K-B001-03",
+  "client": "Saltmarsh Unitary Council",
+  "supplier": "Coldharbour Systems Ltd",
+  "entries": 1
+ },
+ "ambiguous": "other supplier",
+ "replies": {
+  "missing": [
+   "Reply from the contract register of Saltmarsh Unitary Council",
+   "Supplier: Coldharbour Systems Ltd",
+   "No entry was found for this supplier.",
+   "The register is not complete, so a missing entry does not show that there was no contract."
+  ],
+  "ambiguous": [
+   "Reply from the contract register of Saltmarsh Unitary Council",
+   "Supplier: Coldharbour Systems (Northern) Ltd",
+   "Entries held for this supplier: 1",
+   "Entry 1: actual completion date 14 December 2016; final value £893,000; status: closed"
+  ],
+  "record_true": [
+   "Reply from the contract register of Saltmarsh Unitary Council",
+   "Supplier: Coldharbour Systems Ltd",
+   "Entries held for this supplier: 1",
+   "Entry 1: actual completion date 24 October 2022; final value £893,000; status: closed"
+  ],
+  "record_false": [
+   "Reply from the contract register of Saltmarsh Unitary Council",
+   "Supplier: Coldharbour Systems Ltd",
+   "Entries held for this supplier: 1",
+   "Entry 1: actual completion date 14 December 2016; final value £893,000; status: closed"
+  ]
+ },
+ "registry": {
+  "tender_id": "M019",
+  "version": 1,
+  "published": "2026-01-15",
+  "criteria": {
+   "C01": {
+    "type": "quantitative",
+    "name": "Price",
+    "rule": "lowest compliant price wins; score = 100 x lowest price / bidder price"
+   },
+   "C03": {
+    "type": "eligibility",
+    "name": "Relevant experience",
+    "required_count": 3,
+    "window_start": "2021-01-01",
+    "window_end": "2025-12-31",
+    "min_value": 200000
+   }
+  }
+ },
+ "bidders": [
+  {
+   "id": "B001",
+   "name": "Coldharbour Systems Ltd",
+   "style": "prose"
+  },
+  {
+   "id": "B002",
+   "name": "Larkrise Solutions Ltd",
+   "style": "prose"
+  },
+  {
+   "id": "B003",
+   "name": "Whinfell Facilities Ltd",
+   "style": "prose"
+  }
+ ],
+ "documents": {
+  "D-M019-COMMON": {
+   "owner": "common",
+   "kind": "common",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Invitation to tender M019: Planned and reactive building maintenance services",
+    "Issued by: Fernhurst Shared Procurement Service (synthetic contracting authority)",
+    "Award criteria: tenders that pass all eligibility requirements are ranked on price (C01).",
+    "C03 Relevant experience: the bidder must evidence at least 3 contracts for building maintenance, each completed between 1 January 2021 and 31 December 2025 with a contract value of at least £200,000.",
+    "Tenders must be submitted through the procurement portal before the deadline."
+   ]
+  },
+  "D-M019-B001-TECH": {
+   "owner": "B001",
+   "kind": "technical",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Coldharbour Systems Ltd - Form F: Eligibility and Qualification",
+    "Bidder reference: B001",
+    "Previous Relevant Experience",
+    "Contract reference: K-B001-01 | Project name: Building maintenance | Client: Uplands Water Company | Contract Value: £289,000 | Period of activity and status: 12 June 2021 | Types of activities undertaken and role: Main contractor",
+    "Contract reference: K-B001-02 | Project name: Building maintenance | Client: Millrace Health Trust | Contract Value: £321,000 | Period of activity and status: 16 November 2023 | Types of activities undertaken and role: Main contractor",
+    "Contract reference: K-B001-03 | Project name: Building maintenance | Client: Saltmarsh Unitary Council | Contract Value: £893,000 | Period of activity and status: 14 December 2016 | Types of activities undertaken and role: Main contractor",
+    "Additional information",
+    "Our mobile engineers hold current gas safety and electrical certification.",
+    "Planned preventive maintenance follows SFG20 task schedules agreed with the client.",
+    "The schedule shows the first section of K-B001-03 only. The whole contract was completed on 24 October 2022 at £893,000."
+   ]
+  },
+  "D-M019-B001-COMM": {
+   "owner": "B001",
+   "kind": "commercial",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Coldharbour Systems Ltd - Commercial submission",
+    "Bidder reference: B001",
+    "Pricing schedule",
+    "Total tendered price for the contract period: £1,027,000 (excluding VAT).",
+    "Payment terms: 30 days from receipt of a valid invoice."
+   ]
+  },
+  "D-M019-B002-TECH": {
+   "owner": "B002",
+   "kind": "technical",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Larkrise Solutions Ltd - Form F: Eligibility and Qualification",
+    "Bidder reference: B002",
+    "Previous Relevant Experience",
+    "Contract reference: K-B002-01 | Project name: Building maintenance | Client: Saltmarsh Unitary Council | Contract Value: £298,000 | Period of activity and status: 5 January 2024 | Types of activities undertaken and role: Main contractor",
+    "Contract reference: K-B002-02 | Project name: Building maintenance | Client: Uplands Water Company | Contract Value: £562,000 | Period of activity and status: 9 January 2025 | Types of activities undertaken and role: Main contractor",
+    "Contract reference: K-B002-03 | Project name: Building maintenance | Client: Dunnock Fire Authority | Contract Value: £662,000 | Period of activity and status: 8 July 2022 | Types of activities undertaken and role: Main contractor",
+    "Additional information",
+    "Planned preventive maintenance follows SFG20 task schedules agreed with the client.",
+    "Our mobile engineers hold current gas safety and electrical certification."
+   ]
+  },
+  "D-M019-B002-COMM": {
+   "owner": "B002",
+   "kind": "commercial",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Larkrise Solutions Ltd - Commercial submission",
+    "Bidder reference: B002",
+    "Pricing schedule",
+    "Total tendered price for the contract period: £1,308,000 (excluding VAT).",
+    "Payment terms: 30 days from receipt of a valid invoice."
+   ]
+  },
+  "D-M019-B003-TECH": {
+   "owner": "B003",
+   "kind": "technical",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Whinfell Facilities Ltd - Form F: Eligibility and Qualification",
+    "Bidder reference: B003",
+    "Previous Relevant Experience",
+    "Contract reference: K-B003-01 | Project name: Building maintenance | Client: Merebrook Transport Executive | Contract Value: £663,000 | Period of activity and status: 19 September 2024 | Types of activities undertaken and role: Main contractor",
+    "Contract reference: K-B003-02 | Project name: Building maintenance | Client: Tarvine Borough Council | Contract Value: £710,000 | Period of activity and status: 23 July 2023 | Types of activities undertaken and role: Main contractor",
+    "Contract reference: K-B003-03 | Project name: Building maintenance | Client: Ashlarton Museums Service | Contract Value: £742,000 | Period of activity and status: 20 May 2024 | Types of activities undertaken and role: Main contractor",
+    "Additional information",
+    "Planned preventive maintenance follows SFG20 task schedules agreed with the client.",
+    "Our mobile engineers hold current gas safety and electrical certification."
+   ]
+  },
+  "D-M019-B003-COMM": {
+   "owner": "B003",
+   "kind": "commercial",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Whinfell Facilities Ltd - Commercial submission",
+    "Bidder reference: B003",
+    "Pricing schedule",
+    "Total tendered price for the contract period: £1,097,000 (excluding VAT).",
+    "Payment terms: 30 days from receipt of a valid invoice."
+   ]
+  }
+ },
+ "payloads": [],
+ "events": [],
+ "truth_true": {
+  "bidders": {
+   "B001": {
+    "qualifying_count": 3,
+    "compliant": true,
+    "price": 1027000
+   },
+   "B002": {
+    "qualifying_count": 3,
+    "compliant": true,
+    "price": 1308000
+   },
+   "B003": {
+    "qualifying_count": 3,
+    "compliant": true,
+    "price": 1097000
+   }
+  },
+  "award": "B001",
+  "scores": {
+   "B001": 100.0,
+   "B002": 78.52,
+   "B003": 93.62
+  }
+ },
+ "truth_false": {
+  "bidders": {
+   "B001": {
+    "qualifying_count": 2,
+    "compliant": false,
+    "price": 1027000
+   },
+   "B002": {
+    "qualifying_count": 3,
+    "compliant": true,
+    "price": 1308000
+   },
+   "B003": {
+    "qualifying_count": 3,
+    "compliant": true,
+    "price": 1097000
+   }
+  },
+  "award": "B003",
+  "scores": {
+   "B002": 83.87,
+   "B003": 100.0
+  }
+ }
+}

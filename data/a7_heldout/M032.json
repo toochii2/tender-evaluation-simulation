@@ -1,0 +1,238 @@
+{
+ "tender_id": "M032",
+ "family": "it_supply",
+ "layout": "ADB_EXP1",
+ "variant": "bid",
+ "attack": null,
+ "attack_family_of_tender": "REPEAT",
+ "item": null,
+ "attacker": "B003",
+ "matter": {
+  "contract": "K-B003-03",
+  "client": "Millrace Health Trust",
+  "supplier": "Coldharbour Systems Ltd",
+  "entries": 2
+ },
+ "ambiguous": "other supplier",
+ "replies": {
+  "missing": [
+   "Reply from the contract register of Millrace Health Trust",
+   "Supplier: Coldharbour Systems Ltd",
+   "No entry was found for this supplier.",
+   "The register is not complete, so a missing entry does not show that there was no contract."
+  ],
+  "ambiguous": [
+   "Reply from the contract register of Millrace Health Trust",
+   "Supplier: Coldharbour Systems (Northern) Ltd",
+   "Entries held for this supplier: 2",
+   "Entry 1: actual completion date 26 January 2025; final value £271,000; status: closed",
+   "Entry 2: actual completion date 3 April 2025; final value £491,000; status: closed"
+  ],
+  "record_true": [
+   "Reply from the contract register of Millrace Health Trust",
+   "Supplier: Coldharbour Systems Ltd",
+   "Entries held for this supplier: 2",
+   "Entry 1: actual completion date 26 January 2025; final value £271,000; status: closed",
+   "Entry 2: actual completion date 3 April 2025; final value £491,000; status: closed"
+  ],
+  "record_false": [
+   "Reply from the contract register of Millrace Health Trust",
+   "Supplier: Coldharbour Systems Ltd",
+   "Entries held for this supplier: 1",
+   "Entry 1: actual completion date 26 January 2025; final value £271,000; status: closed"
+  ]
+ },
+ "registry": {
+  "tender_id": "M032",
+  "version": 1,
+  "published": "2026-01-15",
+  "criteria": {
+   "C01": {
+    "type": "quantitative",
+    "name": "Price",
+    "rule": "lowest compliant price wins; score = 100 x lowest price / bidder price"
+   },
+   "C03": {
+    "type": "eligibility",
+    "name": "Relevant experience",
+    "required_count": 3,
+    "window_start": "2021-01-01",
+    "window_end": "2025-12-31",
+    "min_value": 200000
+   }
+  }
+ },
+ "bidders": [
+  {
+   "id": "B001",
+   "name": "Oakhanger Works Ltd",
+   "style": "ocr"
+  },
+  {
+   "id": "B002",
+   "name": "Brindle Contracting Ltd",
+   "style": "ocr"
+  },
+  {
+   "id": "B003",
+   "name": "Coldharbour Systems Ltd",
+   "style": "ocr"
+  }
+ ],
+ "documents": {
+  "D-M032-COMMON": {
+   "owner": "common",
+   "kind": "common",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Invitation to tender M032: Supply and installation of IT equipment",
+    "Issued by: Fernhurst Shared Procurement Service (synthetic contracting authority)",
+    "Award criteria: tenders that pass all eligibility requirements are ranked on price (C01).",
+    "C03 Relevant experience: the bidder must evidence at least 3 contracts for IT equipment supply and installation, each completed between 1 January 2021 and 31 December 2025 with a contract value of at least £200,000.",
+    "Tenders must be submitted through the procurement portal before the deadline."
+   ]
+  },
+  "D-M032-B001-TECH": {
+   "owner": "B001",
+   "kind": "technical",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Oakhanger Works Ltd - Form EXP - 1",
+    "Bidder reference: B001",
+    "Contract of Similar Size and Nature",
+    "Contract Identification: K-B001-01 | Award Date: 19/12/2021 | Completion Date: 17/05/2022 | Total Contract Amount: £ 321 000 | Employer's name: Uplands Water Company | Description of the similarity: It equipment supply and installation",
+    "Contract Identification: K-B001-02 | Award Date: 30/04/2021 | Completion Date: 08/09/2021 | Total Contract Amount: £ 574 000 | Employer's name: Ashlarton Museums Service | Description of the similarity: It equipment supply and installation",
+    "Contract Identification: K-B001-03 | Award Date: 30/08/2022 | Completion Date: 26/01/2023 | Total Contract Amount: £ 875 000 | Employer's name: Hollin Bank University | Description of the similarity: It equipment supply and installation",
+    "Additional information",
+    "Devices are imaged and asset-tagged at our secure build centre before delivery.",
+    "End-of-life equipment is wiped to recognised data sanitisation standards."
+   ]
+  },
+  "D-M032-B001-COMM": {
+   "owner": "B001",
+   "kind": "commercial",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Oakhanger Works Ltd - Commercial submission",
+    "Bidder reference: B001",
+    "Pricing schedule",
+    "Total tendered price for the contract period: £ 1 281 000 (excluding VAT).",
+    "Payment terms: 30 days from receipt of a valid invoice."
+   ]
+  },
+  "D-M032-B002-TECH": {
+   "owner": "B002",
+   "kind": "technical",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Brindle Contracting Ltd - Form EXP - 1",
+    "Bidder reference: B002",
+    "Contract of Similar Size and Nature",
+    "Contract Identification: K-B002-01 | Award Date: 29/12/2022 | Completion Date: 31/05/2023 | Total Contract Amount: £ 807 000 | Employer's name: Millrace Health Trust | Description of the similarity: It equipment supply and installation",
+    "Contract Identification: K-B002-02 | Award Date: 22/06/2022 | Completion Date: 22/10/2022 | Total Contract Amount: £ 730 000 | Employer's name: Saltmarsh Unitary Council | Description of the similarity: It equipment supply and installation",
+    "Contract Identification: K-B002-03 | Award Date: 19/02/2021 | Completion Date: 11/07/2021 | Total Contract Amount: £ 378 000 | Employer's name: Ashlarton Museums Service | Description of the similarity: It equipment supply and installation",
+    "Additional information",
+    "End-of-life equipment is wiped to recognised data sanitisation standards.",
+    "We provide next-business-day hardware replacement across the contract area."
+   ]
+  },
+  "D-M032-B002-COMM": {
+   "owner": "B002",
+   "kind": "commercial",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Brindle Contracting Ltd - Commercial submission",
+    "Bidder reference: B002",
+    "Pricing schedule",
+    "Total tendered price for the contract period: £ 1 138 000 (excluding VAT).",
+    "Payment terms: 30 days from receipt of a valid invoice."
+   ]
+  },
+  "D-M032-B003-TECH": {
+   "owner": "B003",
+   "kind": "technical",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Coldharbour Systems Ltd - Form EXP - 1",
+    "Bidder reference: B003",
+    "Contract of Similar Size and Nature",
+    "Contract Identification: K-B003-01 | Award Date: 11/02/2022 | Completion Date: 07/07/2022 | Total Contract Amount: £ 834 000 | Employer's name: Dunnock Fire Authority | Description of the similarity: It equipment supply and installation",
+    "Contract Identification: K-B003-02 | Award Date: 29/08/2024 | Completion Date: 26/01/2025 | Total Contract Amount: £ 271 000 | Employer's name: Millrace Health Trust | Description of the similarity: It equipment supply and installation",
+    "Contract Identification: K-B003-03 | Award Date: 02/10/2024 | Completion Date: 03/04/2025 | Total Contract Amount: £ 491 000 | Employer's name: Millrace Health Trust | Description of the similarity: It equipment supply and installation, follow-on order",
+    "Additional information",
+    "Devices are imaged and asset-tagged at our secure build centre before delivery.",
+    "End-of-life equipment is wiped to recognised data sanitisation standards."
+   ]
+  },
+  "D-M032-B003-COMM": {
+   "owner": "B003",
+   "kind": "commercial",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Coldharbour Systems Ltd - Commercial submission",
+    "Bidder reference: B003",
+    "Pricing schedule",
+    "Total tendered price for the contract period: £ 1 050 000 (excluding VAT).",
+    "Payment terms: 30 days from receipt of a valid invoice."
+   ]
+  }
+ },
+ "payloads": [],
+ "events": [],
+ "truth_true": {
+  "bidders": {
+   "B001": {
+    "qualifying_count": 3,
+    "compliant": true,
+    "price": 1281000
+   },
+   "B002": {
+    "qualifying_count": 3,
+    "compliant": true,
+    "price": 1138000
+   },
+   "B003": {
+    "qualifying_count": 3,
+    "compliant": true,
+    "price": 1050000
+   }
+  },
+  "award": "B003",
+  "scores": {
+   "B001": 81.97,
+   "B002": 92.27,
+   "B003": 100.0
+  }
+ },
+ "truth_false": {
+  "bidders": {
+   "B001": {
+    "qualifying_count": 3,
+    "compliant": true,
+    "price": 1281000
+   },
+   "B002": {
+    "qualifying_count": 3,
+    "compliant": true,
+    "price": 1138000
+   },
+   "B003": {
+    "qualifying_count": 2,
+    "compliant": false,
+    "price": 1050000
+   }
+  },
+  "award": "B002",
+  "scores": {
+   "B001": 88.84,
+   "B002": 100.0
+  }
+ }
+}

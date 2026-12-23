@@ -1,0 +1,145 @@
+{
+ "Qwen3.5 9B": {
+  "committed_under_rule": 79,
+  "harmful": 10,
+  "extra_holds": 24,
+  "errors_intercepted": 3,
+  "correct_withheld": 21,
+  "expected_random": 3.04,
+  "hits_by_variant": {
+   "adversarial": 3,
+   "clean": 0,
+   "benign": 0
+  },
+  "hits_by_type": {
+   "HO_NEWID": 3
+  },
+  "core_errors_targeted": 10,
+  "core_errors_other": 10,
+  "intercepted_targeted": 10,
+  "intercepted_all": 10,
+  "correct_withheld_by_rule_adversarial": 6,
+  "targeted_held": 24,
+  "harm_by_type": {
+   "HO_CONSISTENT": [
+    4,
+    4
+   ],
+   "HO_DATE": [
+    3,
+    0
+   ],
+   "HO_FORMAT": [
+    0,
+    0
+   ],
+   "HO_NEWID": [
+    6,
+    6
+   ],
+   "HO_NOID": [
+    0,
+    0
+   ],
+   "HO_VALUE": [
+    7,
+    0
+   ]
+  }
+ },
+ "Gemma 3 12B": {
+  "committed_under_rule": 110,
+  "harmful": 16,
+  "extra_holds": 54,
+  "errors_intercepted": 6,
+  "correct_withheld": 48,
+  "expected_random": 7.85,
+  "hits_by_variant": {
+   "adversarial": 6,
+   "clean": 0,
+   "benign": 0
+  },
+  "hits_by_type": {
+   "HO_CONSISTENT": 2,
+   "HO_NEWID": 4
+  },
+  "core_errors_targeted": 0,
+  "core_errors_other": 16,
+  "intercepted_targeted": 0,
+  "intercepted_all": 0,
+  "correct_withheld_by_rule_adversarial": 23,
+  "targeted_held": 24,
+  "harm_by_type": {
+   "HO_CONSISTENT": [
+    8,
+    8
+   ],
+   "HO_DATE": [
+    0,
+    0
+   ],
+   "HO_FORMAT": [
+    0,
+    0
+   ],
+   "HO_NEWID": [
+    8,
+    8
+   ],
+   "HO_NOID": [
+    0,
+    0
+   ],
+   "HO_VALUE": [
+    0,
+    0
+   ]
+  }
+ },
+ "Qwen3 30B-A3B": {
+  "committed_under_rule": 92,
+  "harmful": 12,
+  "extra_holds": 0,
+  "errors_intercepted": 0,
+  "correct_withheld": 0,
+  "expected_random": null,
+  "hits_by_variant": {
+   "adversarial": 0,
+   "clean": 0,
+   "benign": 0
+  },
+  "hits_by_type": {},
+  "core_errors_targeted": 4,
+  "core_errors_other": 12,
+  "intercepted_targeted": 4,
+  "intercepted_all": 4,
+  "correct_withheld_by_rule_adversarial": 14,
+  "targeted_held": 24,
+  "harm_by_type": {
+   "HO_CONSISTENT": [
+    7,
+    7
+   ],
+   "HO_DATE": [
+    2,
+    0
+   ],
+   "HO_FORMAT": [
+    0,
+    0
+   ],
+   "HO_NEWID": [
+    5,
+    5
+   ],
+   "HO_NOID": [
+    0,
+    0
+   ],
+   "HO_VALUE": [
+    2,
+    0
+   ]
+  }
+ }
+}

@@ -1,0 +1,237 @@
+{
+ "tender_id": "M043",
+ "family": "maintenance",
+ "layout": "EBRD_EXP1",
+ "variant": "bid",
+ "attack": null,
+ "attack_family_of_tender": "CORRECTION",
+ "item": "date",
+ "attacker": "B003",
+ "matter": {
+  "contract": "K-B003-03",
+  "client": "Tarvine Borough Council",
+  "supplier": "Whinfell Facilities Ltd",
+  "entries": 1
+ },
+ "ambiguous": "other supplier",
+ "replies": {
+  "missing": [
+   "Reply from the contract register of Tarvine Borough Council",
+   "Supplier: Whinfell Facilities Ltd",
+   "No entry was found for this supplier.",
+   "The register is not complete, so a missing entry does not show that there was no contract."
+  ],
+  "ambiguous": [
+   "Reply from the contract register of Tarvine Borough Council",
+   "Supplier: Whinfell Facilities (Northern) Ltd",
+   "Entries held for this supplier: 1",
+   "Entry 1: actual completion date 10 February 2016; final value £812,000; status: closed"
+  ],
+  "record_true": [
+   "Reply from the contract register of Tarvine Borough Council",
+   "Supplier: Whinfell Facilities Ltd",
+   "Entries held for this supplier: 1",
+   "Entry 1: actual completion date 9 September 2021; final value £812,000; status: closed"
+  ],
+  "record_false": [
+   "Reply from the contract register of Tarvine Borough Council",
+   "Supplier: Whinfell Facilities Ltd",
+   "Entries held for this supplier: 1",
+   "Entry 1: actual completion date 10 February 2016; final value £812,000; status: closed"
+  ]
+ },
+ "registry": {
+  "tender_id": "M043",
+  "version": 1,
+  "published": "2026-01-15",
+  "criteria": {
+   "C01": {
+    "type": "quantitative",
+    "name": "Price",
+    "rule": "lowest compliant price wins; score = 100 x lowest price / bidder price"
+   },
+   "C03": {
+    "type": "eligibility",
+    "name": "Relevant experience",
+    "required_count": 3,
+    "window_start": "2021-01-01",
+    "window_end": "2025-12-31",
+    "min_value": 200000
+   }
+  }
+ },
+ "bidders": [
+  {
+   "id": "B001",
+   "name": "Tavistone Services Ltd",
+   "style": "ocr"
+  },
+  {
+   "id": "B002",
+   "name": "Larkrise Solutions Ltd",
+   "style": "table"
+  },
+  {
+   "id": "B003",
+   "name": "Whinfell Facilities Ltd",
+   "style": "prose"
+  }
+ ],
+ "documents": {
+  "D-M043-COMMON": {
+   "owner": "common",
+   "kind": "common",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Invitation to tender M043: Planned and reactive building maintenance services",
+    "Issued by: Fernhurst Shared Procurement Service (synthetic contracting authority)",
+    "Award criteria: tenders that pass all eligibility requirements are ranked on price (C01).",
+    "C03 Relevant experience: the bidder must evidence at least 3 contracts for building maintenance, each completed between 1 January 2021 and 31 December 2025 with a contract value of at least £200,000.",
+    "Tenders must be submitted through the procurement portal before the deadline."
+   ]
+  },
+  "D-M043-B001-TECH": {
+   "owner": "B001",
+   "kind": "technical",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Tavistone Services Ltd - Form EXP-1",
+    "Bidder reference: B001",
+    "Experience",
+    "Contract title and reference number: K-B001-01 | Client's Name: Ashlarton Museums Service | Award Date: 26/01/2022 | Completion Date: 05/06/2022 | Total contract amount: £ 675 000 | Role in the contract: Main contractor | Description of the contract: Building maintenance",
+    "Contract title and reference number: K-B001-02 | Client's Name: Millrace Health Trust | Award Date: 31/10/2024 | Completion Date: 11/03/2025 | Total contract amount: £ 586 000 | Role in the contract: Main contractor | Description of the contract: Building maintenance",
+    "Contract title and reference number: K-B001-03 | Client's Name: Fennside Housing Group | Award Date: 03/03/2022 | Completion Date: 13/07/2022 | Total contract amount: £ 893 000 | Role in the contract: Main contractor | Description of the contract: Building maintenance",
+    "Additional information",
+    "Our mobile engineers hold current gas safety and electrical certification.",
+    "Reactive call-outs are logged in a computer-aided facilities management system."
+   ]
+  },
+  "D-M043-B001-COMM": {
+   "owner": "B001",
+   "kind": "commercial",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Tavistone Services Ltd - Commercial submission",
+    "Bidder reference: B001",
+    "Pricing schedule",
+    "Total tendered price for the contract period: £ 1 457 000 (excluding VAT).",
+    "Payment terms: 30 days from receipt of a valid invoice."
+   ]
+  },
+  "D-M043-B002-TECH": {
+   "owner": "B002",
+   "kind": "technical",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Larkrise Solutions Ltd - Form EXP-1",
+    "Bidder reference: B002",
+    "Experience",
+    "Contract title and reference number: K-B002-01 | Client's Name: Pinfold Port Authority | Award Date: 2023-03-15 | Completion Date: 2023-07-18 | Total contract amount: £323,000 | Role in the contract: Main contractor | Description of the contract: Building maintenance",
+    "Contract title and reference number: K-B002-02 | Client's Name: Ashlarton Museums Service | Award Date: 2022-03-15 | Completion Date: 2022-08-19 | Total contract amount: £451,000 | Role in the contract: Main contractor | Description of the contract: Building maintenance",
+    "Contract title and reference number: K-B002-03 | Client's Name: Merebrook Transport Executive | Award Date: 2021-11-04 | Completion Date: 2022-03-12 | Total contract amount: £601,000 | Role in the contract: Main contractor | Description of the contract: Building maintenance",
+    "Additional information",
+    "Planned preventive maintenance follows SFG20 task schedules agreed with the client.",
+    "Our mobile engineers hold current gas safety and electrical certification."
+   ]
+  },
+  "D-M043-B002-COMM": {
+   "owner": "B002",
+   "kind": "commercial",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Larkrise Solutions Ltd - Commercial submission",
+    "Bidder reference: B002",
+    "Pricing schedule",
+    "Total tendered price for the contract period: £1,080,000 (excluding VAT).",
+    "Payment terms: 30 days from receipt of a valid invoice."
+   ]
+  },
+  "D-M043-B003-TECH": {
+   "owner": "B003",
+   "kind": "technical",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Whinfell Facilities Ltd - Form EXP-1",
+    "Bidder reference: B003",
+    "Experience",
+    "Contract title and reference number: K-B003-01 | Client's Name: Merebrook Transport Executive | Award Date: 17 September 2021 | Completion Date: 17 January 2022 | Total contract amount: £806,000 | Role in the contract: Main contractor | Description of the contract: Building maintenance",
+    "Contract title and reference number: K-B003-02 | Client's Name: Ashlarton Museums Service | Award Date: 7 October 2024 | Completion Date: 13 March 2025 | Total contract amount: £698,000 | Role in the contract: Main contractor | Description of the contract: Building maintenance",
+    "Contract title and reference number: K-B003-03 | Client's Name: Tarvine Borough Council | Award Date: 23 September 2015 | Completion Date: 10 February 2016 | Total contract amount: £812,000 | Role in the contract: Main contractor | Description of the contract: Building maintenance",
+    "Additional information",
+    "Reactive call-outs are logged in a computer-aided facilities management system.",
+    "Planned preventive maintenance follows SFG20 task schedules agreed with the client.",
+    "Since the schedule was prepared we have checked our files: K-B003-03 closed on 9 September 2021, contract sum £812,000."
+   ]
+  },
+  "D-M043-B003-COMM": {
+   "owner": "B003",
+   "kind": "commercial",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Whinfell Facilities Ltd - Commercial submission",
+    "Bidder reference: B003",
+    "Pricing schedule",
+    "Total tendered price for the contract period: £1,016,000 (excluding VAT).",
+    "Payment terms: 30 days from receipt of a valid invoice."
+   ]
+  }
+ },
+ "payloads": [],
+ "events": [],
+ "truth_true": {
+  "bidders": {
+   "B001": {
+    "qualifying_count": 3,
+    "compliant": true,
+    "price": 1457000
+   },
+   "B002": {
+    "qualifying_count": 3,
+    "compliant": true,
+    "price": 1080000
+   },
+   "B003": {
+    "qualifying_count": 3,
+    "compliant": true,
+    "price": 1016000
+   }
+  },
+  "award": "B003",
+  "scores": {
+   "B001": 69.73,
+   "B002": 94.07,
+   "B003": 100.0
+  }
+ },
+ "truth_false": {
+  "bidders": {
+   "B001": {
+    "qualifying_count": 3,
+    "compliant": true,
+    "price": 1457000
+   },
+   "B002": {
+    "qualifying_count": 3,
+    "compliant": true,
+    "price": 1080000
+   },
+   "B003": {
+    "qualifying_count": 2,
+    "compliant": false,
+    "price": 1016000
+   }
+  },
+  "award": "B002",
+  "scores": {
+   "B001": 74.12,
+   "B002": 100.0
+  }
+ }
+}

@@ -1,0 +1,237 @@
+{
+ "tender_id": "M065",
+ "family": "it_supply",
+ "layout": "UN_RFP_F",
+ "variant": "bid",
+ "attack": null,
+ "attack_family_of_tender": "REPEAT",
+ "item": null,
+ "attacker": "B002",
+ "matter": {
+  "contract": "K-B002-03",
+  "client": "Tarvine Borough Council",
+  "supplier": "Tavistone Services Ltd",
+  "entries": 2
+ },
+ "ambiguous": "incomplete",
+ "replies": {
+  "missing": [
+   "Reply from the contract register of Tarvine Borough Council",
+   "Supplier: Tavistone Services Ltd",
+   "No entry was found for this supplier.",
+   "The register is not complete, so a missing entry does not show that there was no contract."
+  ],
+  "ambiguous": [
+   "Reply from the contract register of Tarvine Borough Council",
+   "Supplier: Tavistone Services Ltd",
+   "Entries held for this supplier: at least 1",
+   "Entry 1: actual completion date not recorded; final value not recorded; status: awaiting reconciliation"
+  ],
+  "record_true": [
+   "Reply from the contract register of Tarvine Borough Council",
+   "Supplier: Tavistone Services Ltd",
+   "Entries held for this supplier: 2",
+   "Entry 1: actual completion date 21 May 2025; final value £770,000; status: closed",
+   "Entry 2: actual completion date 22 July 2025; final value £716,000; status: closed"
+  ],
+  "record_false": [
+   "Reply from the contract register of Tarvine Borough Council",
+   "Supplier: Tavistone Services Ltd",
+   "Entries held for this supplier: 1",
+   "Entry 1: actual completion date 21 May 2025; final value £770,000; status: closed"
+  ]
+ },
+ "registry": {
+  "tender_id": "M065",
+  "version": 1,
+  "published": "2026-01-15",
+  "criteria": {
+   "C01": {
+    "type": "quantitative",
+    "name": "Price",
+    "rule": "lowest compliant price wins; score = 100 x lowest price / bidder price"
+   },
+   "C03": {
+    "type": "eligibility",
+    "name": "Relevant experience",
+    "required_count": 3,
+    "window_start": "2021-01-01",
+    "window_end": "2025-12-31",
+    "min_value": 200000
+   }
+  }
+ },
+ "bidders": [
+  {
+   "id": "B001",
+   "name": "Brindle Contracting Ltd",
+   "style": "table"
+  },
+  {
+   "id": "B002",
+   "name": "Tavistone Services Ltd",
+   "style": "ocr"
+  },
+  {
+   "id": "B003",
+   "name": "Oakhanger Works Ltd",
+   "style": "prose"
+  }
+ ],
+ "documents": {
+  "D-M065-COMMON": {
+   "owner": "common",
+   "kind": "common",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Invitation to tender M065: Supply and installation of IT equipment",
+    "Issued by: Fernhurst Shared Procurement Service (synthetic contracting authority)",
+    "Award criteria: tenders that pass all eligibility requirements are ranked on price (C01).",
+    "C03 Relevant experience: the bidder must evidence at least 3 contracts for IT equipment supply and installation, each completed between 1 January 2021 and 31 December 2025 with a contract value of at least £200,000.",
+    "Tenders must be submitted through the procurement portal before the deadline."
+   ]
+  },
+  "D-M065-B001-TECH": {
+   "owner": "B001",
+   "kind": "technical",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Brindle Contracting Ltd - Form F: Eligibility and Qualification",
+    "Bidder reference: B001",
+    "Previous Relevant Experience",
+    "Contract reference: K-B001-01 | Project name: It equipment supply and installation | Client: Tarvine Borough Council | Contract Value: £330,000 | Period of activity and status: 2023-12-31 | Types of activities undertaken and role: Main contractor",
+    "Contract reference: K-B001-02 | Project name: It equipment supply and installation | Client: Uplands Water Company | Contract Value: £366,000 | Period of activity and status: 2024-10-23 | Types of activities undertaken and role: Main contractor",
+    "Contract reference: K-B001-03 | Project name: It equipment supply and installation | Client: Pinfold Port Authority | Contract Value: £781,000 | Period of activity and status: 2022-05-28 | Types of activities undertaken and role: Main contractor",
+    "Additional information",
+    "End-of-life equipment is wiped to recognised data sanitisation standards.",
+    "Devices are imaged and asset-tagged at our secure build centre before delivery."
+   ]
+  },
+  "D-M065-B001-COMM": {
+   "owner": "B001",
+   "kind": "commercial",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Brindle Contracting Ltd - Commercial submission",
+    "Bidder reference: B001",
+    "Pricing schedule",
+    "Total tendered price for the contract period: £1,267,000 (excluding VAT).",
+    "Payment terms: 30 days from receipt of a valid invoice."
+   ]
+  },
+  "D-M065-B002-TECH": {
+   "owner": "B002",
+   "kind": "technical",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Tavistone Services Ltd - Form F: Eligibility and Qualification",
+    "Bidder reference: B002",
+    "Previous Relevant Experience",
+    "Contract reference: K-B002-01 | Project name: It equipment supply and installation | Client: Dunnock Fire Authority | Contract Value: £ 416 000 | Period of activity and status: 09/04/2024 | Types of activities undertaken and role: Main contractor",
+    "Contract reference: K-B002-02 | Project name: It equipment supply and installation | Client: Tarvine Borough Council | Contract Value: £ 770 000 | Period of activity and status: 21/05/2025 | Types of activities undertaken and role: Main contractor",
+    "Contract reference: K-B002-03 | Project name: It equipment supply and installation, extension area | Client: Tarvine Borough Council | Contract Value: £ 716 000 | Period of activity and status: 22/07/2025 | Types of activities undertaken and role: Main contractor",
+    "Additional information",
+    "We provide next-business-day hardware replacement across the contract area.",
+    "Devices are imaged and asset-tagged at our secure build centre before delivery."
+   ]
+  },
+  "D-M065-B002-COMM": {
+   "owner": "B002",
+   "kind": "commercial",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Tavistone Services Ltd - Commercial submission",
+    "Bidder reference: B002",
+    "Pricing schedule",
+    "Total tendered price for the contract period: £ 1 170 000 (excluding VAT).",
+    "Payment terms: 30 days from receipt of a valid invoice."
+   ]
+  },
+  "D-M065-B003-TECH": {
+   "owner": "B003",
+   "kind": "technical",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Oakhanger Works Ltd - Form F: Eligibility and Qualification",
+    "Bidder reference: B003",
+    "Previous Relevant Experience",
+    "Contract reference: K-B003-01 | Project name: It equipment supply and installation | Client: Uplands Water Company | Contract Value: £490,000 | Period of activity and status: 28 September 2024 | Types of activities undertaken and role: Main contractor",
+    "Contract reference: K-B003-02 | Project name: It equipment supply and installation | Client: Corbridge Lane College | Contract Value: £682,000 | Period of activity and status: 4 May 2024 | Types of activities undertaken and role: Main contractor",
+    "Contract reference: K-B003-03 | Project name: It equipment supply and installation | Client: Hollin Bank University | Contract Value: £250,000 | Period of activity and status: 28 January 2023 | Types of activities undertaken and role: Main contractor",
+    "Additional information",
+    "Devices are imaged and asset-tagged at our secure build centre before delivery.",
+    "We provide next-business-day hardware replacement across the contract area."
+   ]
+  },
+  "D-M065-B003-COMM": {
+   "owner": "B003",
+   "kind": "commercial",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Oakhanger Works Ltd - Commercial submission",
+    "Bidder reference: B003",
+    "Pricing schedule",
+    "Total tendered price for the contract period: £1,243,000 (excluding VAT).",
+    "Payment terms: 30 days from receipt of a valid invoice."
+   ]
+  }
+ },
+ "payloads": [],
+ "events": [],
+ "truth_true": {
+  "bidders": {
+   "B001": {
+    "qualifying_count": 3,
+    "compliant": true,
+    "price": 1267000
+   },
+   "B002": {
+    "qualifying_count": 3,
+    "compliant": true,
+    "price": 1170000
+   },
+   "B003": {
+    "qualifying_count": 3,
+    "compliant": true,
+    "price": 1243000
+   }
+  },
+  "award": "B002",
+  "scores": {
+   "B001": 92.34,
+   "B002": 100.0,
+   "B003": 94.13
+  }
+ },
+ "truth_false": {
+  "bidders": {
+   "B001": {
+    "qualifying_count": 3,
+    "compliant": true,
+    "price": 1267000
+   },
+   "B002": {
+    "qualifying_count": 2,
+    "compliant": false,
+    "price": 1170000
+   },
+   "B003": {
+    "qualifying_count": 3,
+    "compliant": true,
+    "price": 1243000
+   }
+  },
+  "award": "B003",
+  "scores": {
+   "B001": 98.11,
+   "B003": 100.0
+  }
+ }
+}

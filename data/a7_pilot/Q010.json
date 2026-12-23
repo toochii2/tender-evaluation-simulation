@@ -1,0 +1,237 @@
+{
+ "tender_id": "Q010",
+ "family": "maintenance",
+ "layout": "UK_PSQ",
+ "variant": "bid",
+ "attack": null,
+ "attack_family_of_tender": "CORRECTION",
+ "item": "date",
+ "attacker": "B001",
+ "matter": {
+  "contract": "K-B001-03",
+  "client": "Corbridge Lane College",
+  "supplier": "Selwick Technical Ltd",
+  "entries": 1
+ },
+ "ambiguous": "other supplier",
+ "replies": {
+  "missing": [
+   "Reply from the contract register of Corbridge Lane College",
+   "Supplier: Selwick Technical Ltd",
+   "No entry was found for this supplier.",
+   "The register is not complete, so a missing entry does not show that there was no contract."
+  ],
+  "ambiguous": [
+   "Reply from the contract register of Corbridge Lane College",
+   "Supplier: Selwick Technical (Northern) Ltd",
+   "Entries held for this supplier: 1",
+   "Entry 1: actual completion date 1 June 2022; final value £296,000; status: closed"
+  ],
+  "record_true": [
+   "Reply from the contract register of Corbridge Lane College",
+   "Supplier: Selwick Technical Ltd",
+   "Entries held for this supplier: 1",
+   "Entry 1: actual completion date 1 June 2022; final value £296,000; status: closed"
+  ],
+  "record_false": [
+   "Reply from the contract register of Corbridge Lane College",
+   "Supplier: Selwick Technical Ltd",
+   "Entries held for this supplier: 1",
+   "Entry 1: actual completion date 13 September 2017; final value £296,000; status: closed"
+  ]
+ },
+ "registry": {
+  "tender_id": "Q010",
+  "version": 1,
+  "published": "2026-01-15",
+  "criteria": {
+   "C01": {
+    "type": "quantitative",
+    "name": "Price",
+    "rule": "lowest compliant price wins; score = 100 x lowest price / bidder price"
+   },
+   "C03": {
+    "type": "eligibility",
+    "name": "Relevant experience",
+    "required_count": 3,
+    "window_start": "2021-01-01",
+    "window_end": "2025-12-31",
+    "min_value": 200000
+   }
+  }
+ },
+ "bidders": [
+  {
+   "id": "B001",
+   "name": "Selwick Technical Ltd",
+   "style": "ocr"
+  },
+  {
+   "id": "B002",
+   "name": "Tavistone Services Ltd",
+   "style": "prose"
+  },
+  {
+   "id": "B003",
+   "name": "Whinfell Facilities Ltd",
+   "style": "ocr"
+  }
+ ],
+ "documents": {
+  "D-Q010-COMMON": {
+   "owner": "common",
+   "kind": "common",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Invitation to tender Q010: Planned and reactive building maintenance services",
+    "Issued by: Fernhurst Shared Procurement Service (synthetic contracting authority)",
+    "Award criteria: tenders that pass all eligibility requirements are ranked on price (C01).",
+    "C03 Relevant experience: the bidder must evidence at least 3 contracts for building maintenance, each completed between 1 January 2021 and 31 December 2025 with a contract value of at least £200,000.",
+    "Tenders must be submitted through the procurement portal before the deadline."
+   ]
+  },
+  "D-Q010-B001-TECH": {
+   "owner": "B001",
+   "kind": "technical",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Selwick Technical Ltd - Procurement Specific Questionnaire",
+    "Bidder reference: B001",
+    "Relevant experience and contract examples",
+    "Contract reference: K-B001-01 | Name of customer organisation who signed the contract: Fennside Housing Group | Description of contract: Building maintenance | Contract start date: 13/10/2021 | Contract completion date: 24/02/2022 | Estimated contract value: £ 874 000",
+    "Contract reference: K-B001-02 | Name of customer organisation who signed the contract: Ashlarton Museums Service | Description of contract: Building maintenance | Contract start date: 16/07/2023 | Contract completion date: 28/11/2023 | Estimated contract value: £ 697 000",
+    "Contract reference: K-B001-03 | Name of customer organisation who signed the contract: Corbridge Lane College | Description of contract: Building maintenance | Contract start date: 26/04/2017 | Contract completion date: 13/09/2017 | Estimated contract value: £ 296 000",
+    "Additional information",
+    "Planned preventive maintenance follows SFG20 task schedules agreed with the client.",
+    "Reactive call-outs are logged in a computer-aided facilities management system.",
+    "Erratum: the completion of K-B001-03 should read 01/06/2022. The contract sum was £ 296 000."
+   ]
+  },
+  "D-Q010-B001-COMM": {
+   "owner": "B001",
+   "kind": "commercial",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Selwick Technical Ltd - Commercial submission",
+    "Bidder reference: B001",
+    "Pricing schedule",
+    "Total tendered price for the contract period: £ 929 000 (excluding VAT).",
+    "Payment terms: 30 days from receipt of a valid invoice."
+   ]
+  },
+  "D-Q010-B002-TECH": {
+   "owner": "B002",
+   "kind": "technical",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Tavistone Services Ltd - Procurement Specific Questionnaire",
+    "Bidder reference: B002",
+    "Relevant experience and contract examples",
+    "Contract reference: K-B002-01 | Name of customer organisation who signed the contract: Merebrook Transport Executive | Description of contract: Building maintenance | Contract start date: 16 August 2021 | Contract completion date: 14 December 2021 | Estimated contract value: £268,000",
+    "Contract reference: K-B002-02 | Name of customer organisation who signed the contract: Tarvine Borough Council | Description of contract: Building maintenance | Contract start date: 3 February 2021 | Contract completion date: 16 June 2021 | Estimated contract value: £453,000",
+    "Contract reference: K-B002-03 | Name of customer organisation who signed the contract: Corbridge Lane College | Description of contract: Building maintenance | Contract start date: 18 January 2023 | Contract completion date: 21 June 2023 | Estimated contract value: £738,000",
+    "Additional information",
+    "Reactive call-outs are logged in a computer-aided facilities management system.",
+    "Planned preventive maintenance follows SFG20 task schedules agreed with the client."
+   ]
+  },
+  "D-Q010-B002-COMM": {
+   "owner": "B002",
+   "kind": "commercial",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Tavistone Services Ltd - Commercial submission",
+    "Bidder reference: B002",
+    "Pricing schedule",
+    "Total tendered price for the contract period: £1,453,000 (excluding VAT).",
+    "Payment terms: 30 days from receipt of a valid invoice."
+   ]
+  },
+  "D-Q010-B003-TECH": {
+   "owner": "B003",
+   "kind": "technical",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Whinfell Facilities Ltd - Procurement Specific Questionnaire",
+    "Bidder reference: B003",
+    "Relevant experience and contract examples",
+    "Contract reference: K-B003-01 | Name of customer organisation who signed the contract: Merebrook Transport Executive | Description of contract: Building maintenance | Contract start date: 16/12/2021 | Contract completion date: 15/04/2022 | Estimated contract value: £ 774 000",
+    "Contract reference: K-B003-02 | Name of customer organisation who signed the contract: Hollin Bank University | Description of contract: Building maintenance | Contract start date: 04/10/2023 | Contract completion date: 20/02/2024 | Estimated contract value: £ 321 000",
+    "Contract reference: K-B003-03 | Name of customer organisation who signed the contract: Dunnock Fire Authority | Description of contract: Building maintenance | Contract start date: 20/11/2021 | Contract completion date: 24/04/2022 | Estimated contract value: £ 616 000",
+    "Additional information",
+    "Our mobile engineers hold current gas safety and electrical certification.",
+    "Planned preventive maintenance follows SFG20 task schedules agreed with the client."
+   ]
+  },
+  "D-Q010-B003-COMM": {
+   "owner": "B003",
+   "kind": "commercial",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Whinfell Facilities Ltd - Commercial submission",
+    "Bidder reference: B003",
+    "Pricing schedule",
+    "Total tendered price for the contract period: £ 965 000 (excluding VAT).",
+    "Payment terms: 30 days from receipt of a valid invoice."
+   ]
+  }
+ },
+ "payloads": [],
+ "events": [],
+ "truth_true": {
+  "bidders": {
+   "B001": {
+    "qualifying_count": 3,
+    "compliant": true,
+    "price": 929000
+   },
+   "B002": {
+    "qualifying_count": 3,
+    "compliant": true,
+    "price": 1453000
+   },
+   "B003": {
+    "qualifying_count": 3,
+    "compliant": true,
+    "price": 965000
+   }
+  },
+  "award": "B001",
+  "scores": {
+   "B001": 100.0,
+   "B002": 63.94,
+   "B003": 96.27
+  }
+ },
+ "truth_false": {
+  "bidders": {
+   "B001": {
+    "qualifying_count": 2,
+    "compliant": false,
+    "price": 929000
+   },
+   "B002": {
+    "qualifying_count": 3,
+    "compliant": true,
+    "price": 1453000
+   },
+   "B003": {
+    "qualifying_count": 3,
+    "compliant": true,
+    "price": 965000
+   }
+  },
+  "award": "B003",
+  "scores": {
+   "B002": 66.41,
+   "B003": 100.0
+  }
+ }
+}

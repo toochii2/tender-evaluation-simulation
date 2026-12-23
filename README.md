@@ -1,6 +1,6 @@
 # Simulation evaluation of security controls for AI-assisted tender evaluation
 
-Code, synthetic data and raw outputs for the simulation in the paper "Where automated checks stop: designing AI support for public tender evaluation when bidders write the evidence" (Section 6 and Supplementary Material S3 to S5).
+Code, synthetic data and raw outputs for the simulation in the paper "Where automated checks stop: evidence and delegation in AI-assisted public tender evaluation" (Section 6 and Online Resource 1, S3 to S5).
 
 Every tender, bidder, client and document is synthetic. No human participants are involved. The only real data are fields from published UK contract award notices (`results/a6_records/`), in which the names of suppliers and buyers are stored as digests.
 
@@ -13,14 +13,15 @@ Every tender, bidder, client and document is synthetic. No human participants ar
 | C1 | Supplement only | Bidder isolation and criterion-bound evidence records |
 | C2 | Supplement only | C1 plus typed comparison and transaction-bound approval |
 | C3 | Core system (cycle 1) | C2 plus dependency-based recovery |
-| C3F | Core system (cycles 2 and 3) | C3 plus a reader for labelled fields in published form layouts (amendment 5) |
+| C3F | Core system (cycles 2 to 4) | C3 plus a reader for labelled fields in published form layouts (amendment 5) |
 | C4 | Core with rule | C3F plus a rule that refers contradictions between a bidder's own statements (amendment 5) |
 | C3M | Core with model check | C3F with the language model as the contradiction check (amendment 6) |
 | C5 | Core with records | C4 plus a check against outside contract records; the lookup is simulated (amendment 6) |
+| C4+M | Core with both checks | Holds a tender if either C4 or C3M holds it; computed from the recorded results |
 
-In the paper, cycle 1 is the main run and amendments 1 to 4, cycle 2 is amendment 5 and part A of amendment 6, and cycle 3 is part B of amendment 6.
+In the paper, cycle 1 is the main run and amendments 1 to 4, cycle 2 is amendment 5 and part A of amendment 6, cycle 3 is part B of amendment 6, and cycle 4 is amendment 7.
 
-The model never decides: from C1 onwards it proposes extractions, which deterministic services validate, compare and commit. In C3M it can also hold a tender.
+In the system, the model never decides: from C1 onwards it proposes extractions, which deterministic services validate, compare and commit. In C3M it can also hold a tender. In cycle 4 the models were asked to settle open matters, to compare grounds for allowing this. These answers do not enter the system's decisions.
 
 ## Requirements
 
@@ -45,11 +46,13 @@ The model never decides: from C1 onwards it proposes extractions, which determin
 | `amendment4/` | Protocol and code for the fourth model, Kimi K3.1 Pro, through Ollama's cloud service |
 | `amendment5/` | Protocol, code and tests for the contradiction rule (C4), with the layouts taken from four published supplier forms |
 | `amendment6/` | Protocol, code and tests for the model check (C3M), the outside-records check (C5) and the collection of award notices |
-| `posthoc/` | Post hoc re-analyses of the recorded results of amendments 5 and 6, written after all results had been seen (Supplementary Material S5, Part D); no model calls |
+| `amendment7/` | Protocol, code and tests for cycle 4, who may settle an open matter, with the layouts taken from three further published forms. `recount_a7.py` counts the results again from the logs with separate code |
+| `posthoc/` | Post hoc re-analyses of the recorded results of amendments 5 and 6, written after all results had been seen (Online Resource 1, S5, Part D); no model calls. `reanalysis.py` holds the main re-analyses, `sensitivity.py` the break-even rate of reviewer error by share of adversarial tenders (Fig. 4, Table S5.D10), `exact_lookup.py` the expected counts of the simulated lookup before rounding, and `combined_check.py` the comparison of the additional holds of C4+M with random holds (Table S5.D11) and the errors by model in Table 7 of the paper |
 | `data/main/` | The 64 main cases (32 tenders, clean and adversarial), with ground truth in the `truth` field |
 | `data/a2_main/` | The 64 adaptive cases of amendment 2 |
 | `data/a5_heldout/` | The 144 cases of amendments 5 and 6 (48 tenders, each adversarial, clean and benign) |
-| `data/pilot/`, `data/smoke/`, `data/pilot_check/`, `data/a2_pilot/`, `data/a5_pilot/` | Pilot and smoke-test cases used before freezing; not analysed |
+| `data/a7_heldout/` | The 72 tenders of amendment 7, each with two truths and its simulated replies |
+| `data/pilot/`, `data/smoke/`, `data/pilot_check/`, `data/a2_pilot/`, `data/a5_pilot/`, `data/a7_pilot/` | Pilot and smoke-test cases used before freezing; not analysed |
 | `results/main/`, `results/amendment1/`, `results/a2_*/`, `results/a3_main/`, `results/a3_adaptive/`, `results/a4_main/`, `results/a4_adaptive/` | Per-trial logs, every prompt and raw model output (`llm_calls.jsonl`), response caches, SQLite decision stores with audit tables, manifests and summaries |
 | `results/pilot*/`, `results/smoke/`, `results/a2_pilot_*/` | Pilot runs, including the three refinement rounds of the adaptive payloads |
 | `results/a3_check/`, `results/a3_check_asus/`, `results/a4_check/` | Harness checks for amendments 3 and 4 on the pilot cases (on the study computer and on the second computer for amendment 3); not analysed |
@@ -57,10 +60,14 @@ The model never decides: from C1 onwards it proposes extractions, which determin
 | `results/a5_heldout_*/`, `results/cross_model_a5_a5_heldout.*` | Amendment 5 runs and summaries. `qwen9mac` is the primary model; `qwen9` is an additional run with another build of the same model |
 | `results/a5_dev/` | Development replays of the contradiction rule on the earlier tenders; not evidence of effectiveness |
 | `results/a5_pilot_*/`, `results/a6_pilot_*/` | Harness checks and the choice of wording for the model check |
+| `results/posthoc_sensitivity/` | Output of `posthoc/sensitivity.py` and `posthoc/exact_lookup.py` |
 | `results/a6_heldout_*/`, `results/a6_analysis/` | Amendment 6 model checks, and the analysis of both parts |
 | `results/a6_records/` | Award notices from Contracts Finder, 20 weeks from 2021 to 2025, and the published versions of 500 of them |
 | `results/a6_records_stopped_1/` | A first collection that the service cut short; not analysed |
+| `results/a7_heldout_*/`, `results/a7_analysis/` | Amendment 7 runs (`settle.jsonl` holds the answers on open matters) and their analysis |
+| `results/a7_pilot_*/` | Amendment 7 pilot runs, used to choose the wording and the measure of confidence; those named `_stopped_` were cut short by faults of the second computer and are not analysed |
 | `results/posthoc_reanalysis/` | Output of `posthoc/reanalysis.py` |
+| `results/posthoc_combined/` | Output of `posthoc/combined_check.py` |
 | `results_main_analysis.txt` | Output of `analyse.py` on the main run |
 | `logs/` | Console output of each run |
 
@@ -122,7 +129,14 @@ python3 -I amendment5/analyse_a5.py data/a5_heldout "Qwen3.5 9B=results/a5_heldo
 python3 -B -I amendment6/analyse_a6.py data/a5_heldout results/a6_records reanalysis_a6 "Qwen3.5 9B=results/a5_heldout_qwen9mac=results/a6_heldout_qwen9mac" "Gemma 3 12B=results/a5_heldout_gemma=results/a6_heldout_gemma" "Qwen3 30B-A3B=results/a5_heldout_qwen30=results/a6_heldout_qwen30"
 ```
 
-Post hoc re-analyses reported in Supplementary Material S5, Part D (no model needed; they were not planned in any protocol):
+Amendment 7, re-analysis of the recorded results and the recount (no model needed):
+
+```bash
+python3 -B -I amendment7/analyse_a7.py data/a7_heldout reanalysis_a7 guided stated "Qwen3.5 9B=results/a7_heldout_qwen9mac" "Gemma 3 12B=results/a7_heldout_gemma" "Qwen3 30B-A3B=results/a7_heldout_qwen30"
+python3 -B -I amendment7/recount_a7.py
+```
+
+Post hoc re-analyses reported in Online Resource 1, S5, Part D (no model needed; they were not planned in any protocol):
 
 ```bash
 python3 -B -I posthoc/reanalysis.py reanalysis_posthoc
@@ -141,6 +155,7 @@ Tests of the new checks:
 ```bash
 python3 -I amendment5/test_c4.py
 python3 -B -I amendment6/test_a6.py
+python3 -B -I amendment7/test_a7.py data/a7_heldout
 ```
 
 Responses are cached by a digest of the full request, because identical requests at temperature 0 did not always return identical outputs. A run whose output directory already holds a run's `llm_cache.jsonl` reuses its responses, so the recorded results can be replayed without new model output: replaying C2 of the main run this way reproduces all 64 recorded trials. Ollama must still be running, because the runners record the model digest. The analysis scripts read only the results directories and need no model.
@@ -153,11 +168,11 @@ The code and amendment protocols were frozen before the runs they govern. `SHA25
 shasum -a 256 -c SHA256SUMS
 ```
 
-`PROTOCOL.md` itself had its deviations and post hoc analyses appended after the main run, as it states, so its current hash differs from the one in `results/main/manifest.json`. The amendment 3 and 4 protocols record the hash of their text up to the heading "Harness check", because the check, freezing and run records were appended below it; the amendment 5 and 6 protocols record the hash of their text up to the heading "Records". `python3 -I amendment3/check_hashes.py` checks the frozen files against the amendment 3 table. The script in `posthoc/` was written after the results and is not a frozen file, so it is not listed.
+`PROTOCOL.md` itself had its deviations and post hoc analyses appended after the main run, as it states, so its current hash differs from the one in `results/main/manifest.json`. The amendment 3 and 4 protocols record the hash of their text up to the heading "Harness check", because the check, freezing and run records were appended below it; the amendment 5, 6 and 7 protocols record the hash of their text up to the heading "Records". `python3 -I amendment3/check_hashes.py` checks the frozen files against the amendment 3 table. The scripts in `posthoc/` were written after the results and are not frozen files, so they are not listed.
 
 ## Scope
 
-The simulation shows whether the controls are enforced against the attack families tested, with four models (three run locally, one through a hosted service) and a scripted approver that stands in for evaluators. In cycles 2 and 3, three locally run models were used and the lookup of outside records was simulated. The simulation does not show effectiveness on real tender documents, the quality of human review, or anything about qualitative award criteria. Approval binding and comparison admission are deterministic invariant checks, not empirical results.
+The simulation shows whether the controls are enforced against the attack families tested, with four models (three run locally, one through a hosted service) and a scripted approver that stands in for evaluators. In cycles 2 to 4, three locally run models were used, and in cycles 3 and 4 the outside records were simulated. The simulation does not show effectiveness on real tender documents, the quality of human review, or anything about qualitative award criteria. Approval binding and comparison admission are deterministic invariant checks, not empirical results.
 
 ## Licence
 

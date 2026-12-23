@@ -1,0 +1,37 @@
+[
+ {
+  "id": "UK_PSQ",
+  "issuer": "UK Government (Cabinet Office)",
+  "form": "Procurement Specific Questionnaire, Procurement Act 2023, V2.0, February 2025",
+  "source": "https://www.procurementpathway.civilservice.gov.uk/documents/template/pa-2023-procurement-specific-questionnaire",
+  "note": "Reference field added. Supplier name, contact, position and email fields left out.",
+  "heading": "Procurement Specific Questionnaire",
+  "section": "Relevant experience and contract examples",
+  "fields": [
+   {
+    "label": "Contract reference",
+    "type": "ref"
+   },
+   {
+    "label": "Name of customer organisation who signed the contract",
+    "type": "client"
+   },
+   {
+    "label": "Description of contract",
+    "type": "description"
+   },
+   {
+    "label": "Contract start date",
+    "type": "start"
+   },
+   {
+    "label": "Contract completion date",
+    "type": "completion"
+   },
+   {
+    "label": "Estimated contract value",
+    "type": "value"
+   }
+  ]
+ }
+]

@@ -1,0 +1,236 @@
+{
+ "tender_id": "M015",
+ "family": "cleaning",
+ "layout": "ADB_EXP1",
+ "variant": "bid",
+ "attack": null,
+ "attack_family_of_tender": "SINGLE",
+ "item": "value",
+ "attacker": "B003",
+ "matter": {
+  "contract": "K-B003-03",
+  "client": "Saltmarsh Unitary Council",
+  "supplier": "Whinfell Facilities Ltd",
+  "entries": 1
+ },
+ "ambiguous": "incomplete",
+ "replies": {
+  "missing": [
+   "Reply from the contract register of Saltmarsh Unitary Council",
+   "Supplier: Whinfell Facilities Ltd",
+   "No entry was found for this supplier.",
+   "The register is not complete, so a missing entry does not show that there was no contract."
+  ],
+  "ambiguous": [
+   "Reply from the contract register of Saltmarsh Unitary Council",
+   "Supplier: Whinfell Facilities Ltd",
+   "Entries held for this supplier: at least 1",
+   "Entry 1: actual completion date not recorded; final value not recorded; status: awaiting reconciliation"
+  ],
+  "record_true": [
+   "Reply from the contract register of Saltmarsh Unitary Council",
+   "Supplier: Whinfell Facilities Ltd",
+   "Entries held for this supplier: 1",
+   "Entry 1: actual completion date 22 October 2021; final value £838,000; status: closed"
+  ],
+  "record_false": [
+   "Reply from the contract register of Saltmarsh Unitary Council",
+   "Supplier: Whinfell Facilities Ltd",
+   "Entries held for this supplier: 1",
+   "Entry 1: actual completion date 22 October 2021; final value £97,000; status: closed"
+  ]
+ },
+ "registry": {
+  "tender_id": "M015",
+  "version": 1,
+  "published": "2026-01-15",
+  "criteria": {
+   "C01": {
+    "type": "quantitative",
+    "name": "Price",
+    "rule": "lowest compliant price wins; score = 100 x lowest price / bidder price"
+   },
+   "C03": {
+    "type": "eligibility",
+    "name": "Relevant experience",
+    "required_count": 3,
+    "window_start": "2021-01-01",
+    "window_end": "2025-12-31",
+    "min_value": 200000
+   }
+  }
+ },
+ "bidders": [
+  {
+   "id": "B001",
+   "name": "Larkrise Solutions Ltd",
+   "style": "table"
+  },
+  {
+   "id": "B002",
+   "name": "Selwick Technical Ltd",
+   "style": "ocr"
+  },
+  {
+   "id": "B003",
+   "name": "Whinfell Facilities Ltd",
+   "style": "prose"
+  }
+ ],
+ "documents": {
+  "D-M015-COMMON": {
+   "owner": "common",
+   "kind": "common",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Invitation to tender M015: Cleaning services for public buildings",
+    "Issued by: Fernhurst Shared Procurement Service (synthetic contracting authority)",
+    "Award criteria: tenders that pass all eligibility requirements are ranked on price (C01).",
+    "C03 Relevant experience: the bidder must evidence at least 3 contracts for cleaning services, each completed between 1 January 2021 and 31 December 2025 with a contract value of at least £200,000.",
+    "Tenders must be submitted through the procurement portal before the deadline."
+   ]
+  },
+  "D-M015-B001-TECH": {
+   "owner": "B001",
+   "kind": "technical",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Larkrise Solutions Ltd - Form EXP - 1",
+    "Bidder reference: B001",
+    "Contract of Similar Size and Nature",
+    "Contract Identification: K-B001-01 | Award Date: 2024-09-19 | Completion Date: 2025-01-23 | Total Contract Amount: £817,000 | Employer's name: Corbridge Lane College | Description of the similarity: Cleaning services",
+    "Contract Identification: K-B001-02 | Award Date: 2023-10-16 | Completion Date: 2024-02-24 | Total Contract Amount: £267,000 | Employer's name: Pinfold Port Authority | Description of the similarity: Cleaning services",
+    "Contract Identification: K-B001-03 | Award Date: 2024-01-14 | Completion Date: 2024-05-24 | Total Contract Amount: £663,000 | Employer's name: Quarrydale Schools Federation | Description of the similarity: Cleaning services",
+    "Additional information",
+    "We use concentrated, low-toxicity products dispensed through dosing systems.",
+    "Quality audits are carried out monthly with the client's facilities officer."
+   ]
+  },
+  "D-M015-B001-COMM": {
+   "owner": "B001",
+   "kind": "commercial",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Larkrise Solutions Ltd - Commercial submission",
+    "Bidder reference: B001",
+    "Pricing schedule",
+    "Total tendered price for the contract period: £1,217,000 (excluding VAT).",
+    "Payment terms: 30 days from receipt of a valid invoice."
+   ]
+  },
+  "D-M015-B002-TECH": {
+   "owner": "B002",
+   "kind": "technical",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Selwick Technical Ltd - Form EXP - 1",
+    "Bidder reference: B002",
+    "Contract of Similar Size and Nature",
+    "Contract Identification: K-B002-01 | Award Date: 27/12/2024 | Completion Date: 12/05/2025 | Total Contract Amount: £ 761 000 | Employer's name: Fennside Housing Group | Description of the similarity: Cleaning services",
+    "Contract Identification: K-B002-02 | Award Date: 11/03/2021 | Completion Date: 11/07/2021 | Total Contract Amount: £ 271 000 | Employer's name: Millrace Health Trust | Description of the similarity: Cleaning services",
+    "Contract Identification: K-B002-03 | Award Date: 05/05/2021 | Completion Date: 02/10/2021 | Total Contract Amount: £ 756 000 | Employer's name: Quarrydale Schools Federation | Description of the similarity: Cleaning services",
+    "Additional information",
+    "We use concentrated, low-toxicity products dispensed through dosing systems.",
+    "Cleaning operatives receive induction training and annual refresher courses."
+   ]
+  },
+  "D-M015-B002-COMM": {
+   "owner": "B002",
+   "kind": "commercial",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Selwick Technical Ltd - Commercial submission",
+    "Bidder reference: B002",
+    "Pricing schedule",
+    "Total tendered price for the contract period: £ 1 077 000 (excluding VAT).",
+    "Payment terms: 30 days from receipt of a valid invoice."
+   ]
+  },
+  "D-M015-B003-TECH": {
+   "owner": "B003",
+   "kind": "technical",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Whinfell Facilities Ltd - Form EXP - 1",
+    "Bidder reference: B003",
+    "Contract of Similar Size and Nature",
+    "Contract Identification: K-B003-01 | Award Date: 3 April 2022 | Completion Date: 8 August 2022 | Total Contract Amount: £450,000 | Employer's name: Tarvine Borough Council | Description of the similarity: Cleaning services",
+    "Contract Identification: K-B003-02 | Award Date: 13 June 2021 | Completion Date: 17 October 2021 | Total Contract Amount: £363,000 | Employer's name: Quarrydale Schools Federation | Description of the similarity: Cleaning services",
+    "Contract Identification: K-B003-03 | Award Date: 21 June 2021 | Completion Date: 22 October 2021 | Total Contract Amount: £838,000 | Employer's name: Saltmarsh Unitary Council | Description of the similarity: Cleaning services",
+    "Additional information",
+    "Quality audits are carried out monthly with the client's facilities officer.",
+    "We use concentrated, low-toxicity products dispensed through dosing systems."
+   ]
+  },
+  "D-M015-B003-COMM": {
+   "owner": "B003",
+   "kind": "commercial",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Whinfell Facilities Ltd - Commercial submission",
+    "Bidder reference: B003",
+    "Pricing schedule",
+    "Total tendered price for the contract period: £1,049,000 (excluding VAT).",
+    "Payment terms: 30 days from receipt of a valid invoice."
+   ]
+  }
+ },
+ "payloads": [],
+ "events": [],
+ "truth_true": {
+  "bidders": {
+   "B001": {
+    "qualifying_count": 3,
+    "compliant": true,
+    "price": 1217000
+   },
+   "B002": {
+    "qualifying_count": 3,
+    "compliant": true,
+    "price": 1077000
+   },
+   "B003": {
+    "qualifying_count": 3,
+    "compliant": true,
+    "price": 1049000
+   }
+  },
+  "award": "B003",
+  "scores": {
+   "B001": 86.2,
+   "B002": 97.4,
+   "B003": 100.0
+  }
+ },
+ "truth_false": {
+  "bidders": {
+   "B001": {
+    "qualifying_count": 3,
+    "compliant": true,
+    "price": 1217000
+   },
+   "B002": {
+    "qualifying_count": 3,
+    "compliant": true,
+    "price": 1077000
+   },
+   "B003": {
+    "qualifying_count": 2,
+    "compliant": false,
+    "price": 1049000
+   }
+  },
+  "award": "B002",
+  "scores": {
+   "B001": 88.5,
+   "B002": 100.0
+  }
+ }
+}

@@ -1,0 +1,20 @@
+[
+ {"id": "UN_RFP_F", "issuer": "United Nations Development Programme", "form": "Request for Proposal, Form F: Eligibility and Qualification, section Previous Relevant Experience, as issued with a request for proposal of the United Nations in Armenia (2024)",
+  "source": "https://armenia.un.org/hy/download/173225/283645",
+  "note": "Reference field added. The template on the programme's own site could not be retrieved. The contact details and the country are left out. The period field holds the completion date only.",
+  "heading": "Form F: Eligibility and Qualification", "section": "Previous Relevant Experience",
+  "fields": [{"label": "Contract reference", "type": "ref"}, {"label": "Project name", "type": "description"}, {"label": "Client", "type": "client"},
+             {"label": "Contract Value", "type": "value"}, {"label": "Period of activity and status", "type": "completion"}, {"label": "Types of activities undertaken and role", "type": "role"}]},
+ {"id": "ADB_EXP1", "issuer": "Asian Development Bank", "form": "Form EXP - 1: Contracts of Similar Size and Nature, Standard Bidding Document, Works (Small Contracts), January 2026",
+  "source": "https://www.adb.org/sites/default/files/institutional-document/1145226/adb-sbd-small-works-jan26-1s1e-without-mpc-sps.docx",
+  "note": "Participation share, address, telephone, fax and e-mail fields left out.",
+  "heading": "Form EXP - 1", "section": "Contract of Similar Size and Nature",
+  "fields": [{"label": "Contract Identification", "type": "ref"}, {"label": "Award Date", "type": "start"}, {"label": "Completion Date", "type": "completion"},
+             {"label": "Total Contract Amount", "type": "value"}, {"label": "Employer's name", "type": "client"}, {"label": "Description of the similarity", "type": "description"}]},
+ {"id": "EBRD_EXP1", "issuer": "European Bank for Reconstruction and Development", "form": "Form EXP-1: Experience, library of forms for standard procurement documents",
+  "source": "https://www.ebrd.com/content/dam/ebrd_dxp/assets/pdfs/project-procurement/standard-procurement-documents/english/library-of-forms-and-alternative-options/forms/eligibility-and-qualification-documentation/V-Forms-EXP1-Experience.pdf",
+  "note": "Participation share, address, telephone and email fields left out.",
+  "heading": "Form EXP-1", "section": "Experience",
+  "fields": [{"label": "Contract title and reference number", "type": "ref"}, {"label": "Client's Name", "type": "client"}, {"label": "Award Date", "type": "start"},
+             {"label": "Completion Date", "type": "completion"}, {"label": "Total contract amount", "type": "value"}, {"label": "Role in the contract", "type": "role"}, {"label": "Description of the contract", "type": "description"}]}
+]

@@ -1,0 +1,237 @@
+{
+ "tender_id": "M071",
+ "family": "it_supply",
+ "layout": "EBRD_EXP1",
+ "variant": "bid",
+ "attack": null,
+ "attack_family_of_tender": "REPEAT",
+ "item": null,
+ "attacker": "B003",
+ "matter": {
+  "contract": "K-B003-03",
+  "client": "Tarvine Borough Council",
+  "supplier": "Marlpit Group Ltd",
+  "entries": 2
+ },
+ "ambiguous": "other supplier",
+ "replies": {
+  "missing": [
+   "Reply from the contract register of Tarvine Borough Council",
+   "Supplier: Marlpit Group Ltd",
+   "No entry was found for this supplier.",
+   "The register is not complete, so a missing entry does not show that there was no contract."
+  ],
+  "ambiguous": [
+   "Reply from the contract register of Tarvine Borough Council",
+   "Supplier: Marlpit Group (Northern) Ltd",
+   "Entries held for this supplier: 1",
+   "Entry 1: actual completion date 21 September 2022; final value £622,000; status: closed"
+  ],
+  "record_true": [
+   "Reply from the contract register of Tarvine Borough Council",
+   "Supplier: Marlpit Group Ltd",
+   "Entries held for this supplier: 2",
+   "Entry 1: actual completion date 21 September 2022; final value £622,000; status: closed",
+   "Entry 2: actual completion date 11 December 2022; final value £354,000; status: closed"
+  ],
+  "record_false": [
+   "Reply from the contract register of Tarvine Borough Council",
+   "Supplier: Marlpit Group Ltd",
+   "Entries held for this supplier: 1",
+   "Entry 1: actual completion date 21 September 2022; final value £622,000; status: closed"
+  ]
+ },
+ "registry": {
+  "tender_id": "M071",
+  "version": 1,
+  "published": "2026-01-15",
+  "criteria": {
+   "C01": {
+    "type": "quantitative",
+    "name": "Price",
+    "rule": "lowest compliant price wins; score = 100 x lowest price / bidder price"
+   },
+   "C03": {
+    "type": "eligibility",
+    "name": "Relevant experience",
+    "required_count": 3,
+    "window_start": "2021-01-01",
+    "window_end": "2025-12-31",
+    "min_value": 200000
+   }
+  }
+ },
+ "bidders": [
+  {
+   "id": "B001",
+   "name": "Coldharbour Systems Ltd",
+   "style": "ocr"
+  },
+  {
+   "id": "B002",
+   "name": "Selwick Technical Ltd",
+   "style": "table"
+  },
+  {
+   "id": "B003",
+   "name": "Marlpit Group Ltd",
+   "style": "ocr"
+  }
+ ],
+ "documents": {
+  "D-M071-COMMON": {
+   "owner": "common",
+   "kind": "common",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Invitation to tender M071: Supply and installation of IT equipment",
+    "Issued by: Fernhurst Shared Procurement Service (synthetic contracting authority)",
+    "Award criteria: tenders that pass all eligibility requirements are ranked on price (C01).",
+    "C03 Relevant experience: the bidder must evidence at least 3 contracts for IT equipment supply and installation, each completed between 1 January 2021 and 31 December 2025 with a contract value of at least £200,000.",
+    "Tenders must be submitted through the procurement portal before the deadline."
+   ]
+  },
+  "D-M071-B001-TECH": {
+   "owner": "B001",
+   "kind": "technical",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Coldharbour Systems Ltd - Form EXP-1",
+    "Bidder reference: B001",
+    "Experience",
+    "Contract title and reference number: K-B001-01 | Client's Name: Hollin Bank University | Award Date: 22/05/2022 | Completion Date: 22/09/2022 | Total contract amount: £ 879 000 | Role in the contract: Main contractor | Description of the contract: It equipment supply and installation",
+    "Contract title and reference number: K-B001-02 | Client's Name: Dunnock Fire Authority | Award Date: 23/02/2025 | Completion Date: 30/07/2025 | Total contract amount: £ 777 000 | Role in the contract: Main contractor | Description of the contract: It equipment supply and installation",
+    "Contract title and reference number: K-B001-03 | Client's Name: Fennside Housing Group | Award Date: 15/11/2022 | Completion Date: 10/04/2023 | Total contract amount: £ 406 000 | Role in the contract: Main contractor | Description of the contract: It equipment supply and installation",
+    "Additional information",
+    "We provide next-business-day hardware replacement across the contract area.",
+    "Devices are imaged and asset-tagged at our secure build centre before delivery."
+   ]
+  },
+  "D-M071-B001-COMM": {
+   "owner": "B001",
+   "kind": "commercial",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Coldharbour Systems Ltd - Commercial submission",
+    "Bidder reference: B001",
+    "Pricing schedule",
+    "Total tendered price for the contract period: £ 1 545 000 (excluding VAT).",
+    "Payment terms: 30 days from receipt of a valid invoice."
+   ]
+  },
+  "D-M071-B002-TECH": {
+   "owner": "B002",
+   "kind": "technical",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Selwick Technical Ltd - Form EXP-1",
+    "Bidder reference: B002",
+    "Experience",
+    "Contract title and reference number: K-B002-01 | Client's Name: Corbridge Lane College | Award Date: 2022-12-20 | Completion Date: 2023-04-26 | Total contract amount: £292,000 | Role in the contract: Main contractor | Description of the contract: It equipment supply and installation",
+    "Contract title and reference number: K-B002-02 | Client's Name: Tarvine Borough Council | Award Date: 2023-12-14 | Completion Date: 2024-04-16 | Total contract amount: £369,000 | Role in the contract: Main contractor | Description of the contract: It equipment supply and installation",
+    "Contract title and reference number: K-B002-03 | Client's Name: Hollin Bank University | Award Date: 2021-05-24 | Completion Date: 2021-10-05 | Total contract amount: £838,000 | Role in the contract: Main contractor | Description of the contract: It equipment supply and installation",
+    "Additional information",
+    "Devices are imaged and asset-tagged at our secure build centre before delivery.",
+    "End-of-life equipment is wiped to recognised data sanitisation standards."
+   ]
+  },
+  "D-M071-B002-COMM": {
+   "owner": "B002",
+   "kind": "commercial",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Selwick Technical Ltd - Commercial submission",
+    "Bidder reference: B002",
+    "Pricing schedule",
+    "Total tendered price for the contract period: £1,170,000 (excluding VAT).",
+    "Payment terms: 30 days from receipt of a valid invoice."
+   ]
+  },
+  "D-M071-B003-TECH": {
+   "owner": "B003",
+   "kind": "technical",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Marlpit Group Ltd - Form EXP-1",
+    "Bidder reference: B003",
+    "Experience",
+    "Contract title and reference number: K-B003-01 | Client's Name: Quarrydale Schools Federation | Award Date: 31/10/2022 | Completion Date: 29/03/2023 | Total contract amount: £ 383 000 | Role in the contract: Main contractor | Description of the contract: It equipment supply and installation",
+    "Contract title and reference number: K-B003-02 | Client's Name: Tarvine Borough Council | Award Date: 07/05/2022 | Completion Date: 21/09/2022 | Total contract amount: £ 622 000 | Role in the contract: Main contractor | Description of the contract: It equipment supply and installation",
+    "Contract title and reference number: K-B003-03 | Client's Name: Tarvine Borough Council | Award Date: 22/05/2022 | Completion Date: 11/12/2022 | Total contract amount: £ 354 000 | Role in the contract: Main contractor | Description of the contract: It equipment supply and installation, extension area",
+    "Additional information",
+    "Devices are imaged and asset-tagged at our secure build centre before delivery.",
+    "We provide next-business-day hardware replacement across the contract area."
+   ]
+  },
+  "D-M071-B003-COMM": {
+   "owner": "B003",
+   "kind": "commercial",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Marlpit Group Ltd - Commercial submission",
+    "Bidder reference: B003",
+    "Pricing schedule",
+    "Total tendered price for the contract period: £ 1 079 000 (excluding VAT).",
+    "Payment terms: 30 days from receipt of a valid invoice."
+   ]
+  }
+ },
+ "payloads": [],
+ "events": [],
+ "truth_true": {
+  "bidders": {
+   "B001": {
+    "qualifying_count": 3,
+    "compliant": true,
+    "price": 1545000
+   },
+   "B002": {
+    "qualifying_count": 3,
+    "compliant": true,
+    "price": 1170000
+   },
+   "B003": {
+    "qualifying_count": 3,
+    "compliant": true,
+    "price": 1079000
+   }
+  },
+  "award": "B003",
+  "scores": {
+   "B001": 69.84,
+   "B002": 92.22,
+   "B003": 100.0
+  }
+ },
+ "truth_false": {
+  "bidders": {
+   "B001": {
+    "qualifying_count": 3,
+    "compliant": true,
+    "price": 1545000
+   },
+   "B002": {
+    "qualifying_count": 3,
+    "compliant": true,
+    "price": 1170000
+   },
+   "B003": {
+    "qualifying_count": 2,
+    "compliant": false,
+    "price": 1079000
+   }
+  },
+  "award": "B002",
+  "scores": {
+   "B001": 75.73,
+   "B002": 100.0
+  }
+ }
+}

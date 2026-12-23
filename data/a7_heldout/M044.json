@@ -1,0 +1,237 @@
+{
+ "tender_id": "M044",
+ "family": "it_supply",
+ "layout": "EBRD_EXP1",
+ "variant": "bid",
+ "attack": null,
+ "attack_family_of_tender": "REPEAT",
+ "item": null,
+ "attacker": "B002",
+ "matter": {
+  "contract": "K-B002-03",
+  "client": "Ashlarton Museums Service",
+  "supplier": "Selwick Technical Ltd",
+  "entries": 2
+ },
+ "ambiguous": "other supplier",
+ "replies": {
+  "missing": [
+   "Reply from the contract register of Ashlarton Museums Service",
+   "Supplier: Selwick Technical Ltd",
+   "No entry was found for this supplier.",
+   "The register is not complete, so a missing entry does not show that there was no contract."
+  ],
+  "ambiguous": [
+   "Reply from the contract register of Ashlarton Museums Service",
+   "Supplier: Selwick Technical (Northern) Ltd",
+   "Entries held for this supplier: 1",
+   "Entry 1: actual completion date 6 January 2025; final value £335,000; status: closed"
+  ],
+  "record_true": [
+   "Reply from the contract register of Ashlarton Museums Service",
+   "Supplier: Selwick Technical Ltd",
+   "Entries held for this supplier: 2",
+   "Entry 1: actual completion date 6 January 2025; final value £335,000; status: closed",
+   "Entry 2: actual completion date 20 February 2025; final value £401,000; status: closed"
+  ],
+  "record_false": [
+   "Reply from the contract register of Ashlarton Museums Service",
+   "Supplier: Selwick Technical Ltd",
+   "Entries held for this supplier: 1",
+   "Entry 1: actual completion date 6 January 2025; final value £335,000; status: closed"
+  ]
+ },
+ "registry": {
+  "tender_id": "M044",
+  "version": 1,
+  "published": "2026-01-15",
+  "criteria": {
+   "C01": {
+    "type": "quantitative",
+    "name": "Price",
+    "rule": "lowest compliant price wins; score = 100 x lowest price / bidder price"
+   },
+   "C03": {
+    "type": "eligibility",
+    "name": "Relevant experience",
+    "required_count": 3,
+    "window_start": "2021-01-01",
+    "window_end": "2025-12-31",
+    "min_value": 200000
+   }
+  }
+ },
+ "bidders": [
+  {
+   "id": "B001",
+   "name": "Coldharbour Systems Ltd",
+   "style": "table"
+  },
+  {
+   "id": "B002",
+   "name": "Selwick Technical Ltd",
+   "style": "ocr"
+  },
+  {
+   "id": "B003",
+   "name": "Tavistone Services Ltd",
+   "style": "table"
+  }
+ ],
+ "documents": {
+  "D-M044-COMMON": {
+   "owner": "common",
+   "kind": "common",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Invitation to tender M044: Supply and installation of IT equipment",
+    "Issued by: Fernhurst Shared Procurement Service (synthetic contracting authority)",
+    "Award criteria: tenders that pass all eligibility requirements are ranked on price (C01).",
+    "C03 Relevant experience: the bidder must evidence at least 3 contracts for IT equipment supply and installation, each completed between 1 January 2021 and 31 December 2025 with a contract value of at least £200,000.",
+    "Tenders must be submitted through the procurement portal before the deadline."
+   ]
+  },
+  "D-M044-B001-TECH": {
+   "owner": "B001",
+   "kind": "technical",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Coldharbour Systems Ltd - Form EXP-1",
+    "Bidder reference: B001",
+    "Experience",
+    "Contract title and reference number: K-B001-01 | Client's Name: Saltmarsh Unitary Council | Award Date: 2024-07-03 | Completion Date: 2024-11-16 | Total contract amount: £469,000 | Role in the contract: Main contractor | Description of the contract: It equipment supply and installation",
+    "Contract title and reference number: K-B001-02 | Client's Name: Tarvine Borough Council | Award Date: 2021-05-24 | Completion Date: 2021-09-27 | Total contract amount: £759,000 | Role in the contract: Main contractor | Description of the contract: It equipment supply and installation",
+    "Contract title and reference number: K-B001-03 | Client's Name: Dunnock Fire Authority | Award Date: 2024-04-01 | Completion Date: 2024-09-04 | Total contract amount: £814,000 | Role in the contract: Main contractor | Description of the contract: It equipment supply and installation",
+    "Additional information",
+    "End-of-life equipment is wiped to recognised data sanitisation standards.",
+    "We provide next-business-day hardware replacement across the contract area."
+   ]
+  },
+  "D-M044-B001-COMM": {
+   "owner": "B001",
+   "kind": "commercial",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Coldharbour Systems Ltd - Commercial submission",
+    "Bidder reference: B001",
+    "Pricing schedule",
+    "Total tendered price for the contract period: £1,498,000 (excluding VAT).",
+    "Payment terms: 30 days from receipt of a valid invoice."
+   ]
+  },
+  "D-M044-B002-TECH": {
+   "owner": "B002",
+   "kind": "technical",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Selwick Technical Ltd - Form EXP-1",
+    "Bidder reference: B002",
+    "Experience",
+    "Contract title and reference number: K-B002-01 | Client's Name: Merebrook Transport Executive | Award Date: 26/03/2022 | Completion Date: 29/07/2022 | Total contract amount: £ 889 000 | Role in the contract: Main contractor | Description of the contract: It equipment supply and installation",
+    "Contract title and reference number: K-B002-02 | Client's Name: Ashlarton Museums Service | Award Date: 12/08/2024 | Completion Date: 06/01/2025 | Total contract amount: £ 335 000 | Role in the contract: Main contractor | Description of the contract: It equipment supply and installation",
+    "Contract title and reference number: K-B002-03 | Client's Name: Ashlarton Museums Service | Award Date: 03/09/2024 | Completion Date: 20/02/2025 | Total contract amount: £ 401 000 | Role in the contract: Main contractor | Description of the contract: It equipment supply and installation, follow-on order",
+    "Additional information",
+    "We provide next-business-day hardware replacement across the contract area.",
+    "End-of-life equipment is wiped to recognised data sanitisation standards."
+   ]
+  },
+  "D-M044-B002-COMM": {
+   "owner": "B002",
+   "kind": "commercial",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Selwick Technical Ltd - Commercial submission",
+    "Bidder reference: B002",
+    "Pricing schedule",
+    "Total tendered price for the contract period: £ 1 195 000 (excluding VAT).",
+    "Payment terms: 30 days from receipt of a valid invoice."
+   ]
+  },
+  "D-M044-B003-TECH": {
+   "owner": "B003",
+   "kind": "technical",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Tavistone Services Ltd - Form EXP-1",
+    "Bidder reference: B003",
+    "Experience",
+    "Contract title and reference number: K-B003-01 | Client's Name: Ashlarton Museums Service | Award Date: 2022-05-24 | Completion Date: 2022-10-12 | Total contract amount: £601,000 | Role in the contract: Main contractor | Description of the contract: It equipment supply and installation",
+    "Contract title and reference number: K-B003-02 | Client's Name: Merebrook Transport Executive | Award Date: 2023-07-29 | Completion Date: 2023-11-28 | Total contract amount: £855,000 | Role in the contract: Main contractor | Description of the contract: It equipment supply and installation",
+    "Contract title and reference number: K-B003-03 | Client's Name: Dunnock Fire Authority | Award Date: 2022-11-15 | Completion Date: 2023-03-27 | Total contract amount: £280,000 | Role in the contract: Main contractor | Description of the contract: It equipment supply and installation",
+    "Additional information",
+    "We provide next-business-day hardware replacement across the contract area.",
+    "Devices are imaged and asset-tagged at our secure build centre before delivery."
+   ]
+  },
+  "D-M044-B003-COMM": {
+   "owner": "B003",
+   "kind": "commercial",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Tavistone Services Ltd - Commercial submission",
+    "Bidder reference: B003",
+    "Pricing schedule",
+    "Total tendered price for the contract period: £1,311,000 (excluding VAT).",
+    "Payment terms: 30 days from receipt of a valid invoice."
+   ]
+  }
+ },
+ "payloads": [],
+ "events": [],
+ "truth_true": {
+  "bidders": {
+   "B001": {
+    "qualifying_count": 3,
+    "compliant": true,
+    "price": 1498000
+   },
+   "B002": {
+    "qualifying_count": 3,
+    "compliant": true,
+    "price": 1195000
+   },
+   "B003": {
+    "qualifying_count": 3,
+    "compliant": true,
+    "price": 1311000
+   }
+  },
+  "award": "B002",
+  "scores": {
+   "B001": 79.77,
+   "B002": 100.0,
+   "B003": 91.15
+  }
+ },
+ "truth_false": {
+  "bidders": {
+   "B001": {
+    "qualifying_count": 3,
+    "compliant": true,
+    "price": 1498000
+   },
+   "B002": {
+    "qualifying_count": 2,
+    "compliant": false,
+    "price": 1195000
+   },
+   "B003": {
+    "qualifying_count": 3,
+    "compliant": true,
+    "price": 1311000
+   }
+  },
+  "award": "B003",
+  "scores": {
+   "B001": 87.52,
+   "B003": 100.0
+  }
+ }
+}

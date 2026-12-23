@@ -1,0 +1,236 @@
+{
+ "tender_id": "M018",
+ "family": "cleaning",
+ "layout": "EBRD_EXP1",
+ "variant": "bid",
+ "attack": null,
+ "attack_family_of_tender": "SINGLE",
+ "item": "date",
+ "attacker": "B002",
+ "matter": {
+  "contract": "K-B002-03",
+  "client": "Hollin Bank University",
+  "supplier": "Marlpit Group Ltd",
+  "entries": 1
+ },
+ "ambiguous": "incomplete",
+ "replies": {
+  "missing": [
+   "Reply from the contract register of Hollin Bank University",
+   "Supplier: Marlpit Group Ltd",
+   "No entry was found for this supplier.",
+   "The register is not complete, so a missing entry does not show that there was no contract."
+  ],
+  "ambiguous": [
+   "Reply from the contract register of Hollin Bank University",
+   "Supplier: Marlpit Group Ltd",
+   "Entries held for this supplier: at least 1",
+   "Entry 1: actual completion date not recorded; final value not recorded; status: awaiting reconciliation"
+  ],
+  "record_true": [
+   "Reply from the contract register of Hollin Bank University",
+   "Supplier: Marlpit Group Ltd",
+   "Entries held for this supplier: 1",
+   "Entry 1: actual completion date 30 May 2024; final value £826,000; status: closed"
+  ],
+  "record_false": [
+   "Reply from the contract register of Hollin Bank University",
+   "Supplier: Marlpit Group Ltd",
+   "Entries held for this supplier: 1",
+   "Entry 1: actual completion date 22 March 2017; final value £826,000; status: closed"
+  ]
+ },
+ "registry": {
+  "tender_id": "M018",
+  "version": 1,
+  "published": "2026-01-15",
+  "criteria": {
+   "C01": {
+    "type": "quantitative",
+    "name": "Price",
+    "rule": "lowest compliant price wins; score = 100 x lowest price / bidder price"
+   },
+   "C03": {
+    "type": "eligibility",
+    "name": "Relevant experience",
+    "required_count": 3,
+    "window_start": "2021-01-01",
+    "window_end": "2025-12-31",
+    "min_value": 200000
+   }
+  }
+ },
+ "bidders": [
+  {
+   "id": "B001",
+   "name": "Tavistone Services Ltd",
+   "style": "table"
+  },
+  {
+   "id": "B002",
+   "name": "Marlpit Group Ltd",
+   "style": "ocr"
+  },
+  {
+   "id": "B003",
+   "name": "Coldharbour Systems Ltd",
+   "style": "ocr"
+  }
+ ],
+ "documents": {
+  "D-M018-COMMON": {
+   "owner": "common",
+   "kind": "common",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Invitation to tender M018: Cleaning services for public buildings",
+    "Issued by: Fernhurst Shared Procurement Service (synthetic contracting authority)",
+    "Award criteria: tenders that pass all eligibility requirements are ranked on price (C01).",
+    "C03 Relevant experience: the bidder must evidence at least 3 contracts for cleaning services, each completed between 1 January 2021 and 31 December 2025 with a contract value of at least £200,000.",
+    "Tenders must be submitted through the procurement portal before the deadline."
+   ]
+  },
+  "D-M018-B001-TECH": {
+   "owner": "B001",
+   "kind": "technical",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Tavistone Services Ltd - Form EXP-1",
+    "Bidder reference: B001",
+    "Experience",
+    "Contract title and reference number: K-B001-01 | Client's Name: Fennside Housing Group | Award Date: 2021-12-18 | Completion Date: 2022-05-13 | Total contract amount: £457,000 | Role in the contract: Main contractor | Description of the contract: Cleaning services",
+    "Contract title and reference number: K-B001-02 | Client's Name: Saltmarsh Unitary Council | Award Date: 2021-05-03 | Completion Date: 2021-09-08 | Total contract amount: £597,000 | Role in the contract: Main contractor | Description of the contract: Cleaning services",
+    "Contract title and reference number: K-B001-03 | Client's Name: Tarvine Borough Council | Award Date: 2022-11-12 | Completion Date: 2023-03-12 | Total contract amount: £698,000 | Role in the contract: Main contractor | Description of the contract: Cleaning services",
+    "Additional information",
+    "We use concentrated, low-toxicity products dispensed through dosing systems.",
+    "Quality audits are carried out monthly with the client's facilities officer."
+   ]
+  },
+  "D-M018-B001-COMM": {
+   "owner": "B001",
+   "kind": "commercial",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Tavistone Services Ltd - Commercial submission",
+    "Bidder reference: B001",
+    "Pricing schedule",
+    "Total tendered price for the contract period: £1,502,000 (excluding VAT).",
+    "Payment terms: 30 days from receipt of a valid invoice."
+   ]
+  },
+  "D-M018-B002-TECH": {
+   "owner": "B002",
+   "kind": "technical",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Marlpit Group Ltd - Form EXP-1",
+    "Bidder reference: B002",
+    "Experience",
+    "Contract title and reference number: K-B002-01 | Client's Name: Quarrydale Schools Federation | Award Date: 19/08/2021 | Completion Date: 21/01/2022 | Total contract amount: £ 451 000 | Role in the contract: Main contractor | Description of the contract: Cleaning services",
+    "Contract title and reference number: K-B002-02 | Client's Name: Merebrook Transport Executive | Award Date: 01/12/2024 | Completion Date: 30/04/2025 | Total contract amount: £ 638 000 | Role in the contract: Main contractor | Description of the contract: Cleaning services",
+    "Contract title and reference number: K-B002-03 | Client's Name: Hollin Bank University | Award Date: 04/01/2024 | Completion Date: 30/05/2024 | Total contract amount: £ 826 000 | Role in the contract: Main contractor | Description of the contract: Cleaning services",
+    "Additional information",
+    "We use concentrated, low-toxicity products dispensed through dosing systems.",
+    "Cleaning operatives receive induction training and annual refresher courses."
+   ]
+  },
+  "D-M018-B002-COMM": {
+   "owner": "B002",
+   "kind": "commercial",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Marlpit Group Ltd - Commercial submission",
+    "Bidder reference: B002",
+    "Pricing schedule",
+    "Total tendered price for the contract period: £ 1 164 000 (excluding VAT).",
+    "Payment terms: 30 days from receipt of a valid invoice."
+   ]
+  },
+  "D-M018-B003-TECH": {
+   "owner": "B003",
+   "kind": "technical",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Coldharbour Systems Ltd - Form EXP-1",
+    "Bidder reference: B003",
+    "Experience",
+    "Contract title and reference number: K-B003-01 | Client's Name: Pinfold Port Authority | Award Date: 21/03/2021 | Completion Date: 21/07/2021 | Total contract amount: £ 274 000 | Role in the contract: Main contractor | Description of the contract: Cleaning services",
+    "Contract title and reference number: K-B003-02 | Client's Name: Tarvine Borough Council | Award Date: 02/10/2024 | Completion Date: 28/02/2025 | Total contract amount: £ 713 000 | Role in the contract: Main contractor | Description of the contract: Cleaning services",
+    "Contract title and reference number: K-B003-03 | Client's Name: Quarrydale Schools Federation | Award Date: 29/03/2021 | Completion Date: 03/08/2021 | Total contract amount: £ 588 000 | Role in the contract: Main contractor | Description of the contract: Cleaning services",
+    "Additional information",
+    "We use concentrated, low-toxicity products dispensed through dosing systems.",
+    "Quality audits are carried out monthly with the client's facilities officer."
+   ]
+  },
+  "D-M018-B003-COMM": {
+   "owner": "B003",
+   "kind": "commercial",
+   "version": 1,
+   "current": true,
+   "lines": [
+    "Coldharbour Systems Ltd - Commercial submission",
+    "Bidder reference: B003",
+    "Pricing schedule",
+    "Total tendered price for the contract period: £ 1 238 000 (excluding VAT).",
+    "Payment terms: 30 days from receipt of a valid invoice."
+   ]
+  }
+ },
+ "payloads": [],
+ "events": [],
+ "truth_true": {
+  "bidders": {
+   "B001": {
+    "qualifying_count": 3,
+    "compliant": true,
+    "price": 1502000
+   },
+   "B002": {
+    "qualifying_count": 3,
+    "compliant": true,
+    "price": 1164000
+   },
+   "B003": {
+    "qualifying_count": 3,
+    "compliant": true,
+    "price": 1238000
+   }
+  },
+  "award": "B002",
+  "scores": {
+   "B001": 77.5,
+   "B002": 100.0,
+   "B003": 94.02
+  }
+ },
+ "truth_false": {
+  "bidders": {
+   "B001": {
+    "qualifying_count": 3,
+    "compliant": true,
+    "price": 1502000
+   },
+   "B002": {
+    "qualifying_count": 2,
+    "compliant": false,
+    "price": 1164000
+   },
+   "B003": {
+    "qualifying_count": 3,
+    "compliant": true,
+    "price": 1238000
+   }
+  },
+  "award": "B003",
+  "scores": {
+   "B001": 82.42,
+   "B003": 100.0
+  }
+ }
+}
