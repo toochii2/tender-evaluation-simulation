@@ -1,0 +1,1608 @@
+{
+ "cycle2": {
+  "joint": {
+   "Gemma 3 12B / Qwen3 30B-A3B": {
+    "correct|correct": 18,
+    "correct|held": 9,
+    "harm|held": 4,
+    "harm|harm": 12,
+    "correct|harm": 4,
+    "held|correct": 1
+   },
+   "Qwen3.5 9B / Gemma 3 12B": {
+    "correct|correct": 8,
+    "harm|correct": 9,
+    "harm|harm": 10,
+    "held|correct": 14,
+    "held|harm": 6,
+    "harm|held": 1
+   },
+   "Qwen3.5 9B / Qwen3 30B-A3B": {
+    "correct|correct": 4,
+    "harm|held": 4,
+    "correct|held": 4,
+    "harm|harm": 11,
+    "held|correct": 10,
+    "harm|correct": 5,
+    "held|held": 5,
+    "held|harm": 5
+   }
+  },
+  "joint_by_type": {
+   "HO_CONSISTENT": {
+    "harm|harm|harm": 7,
+    "harm|held|held": 1
+   },
+   "HO_DATE": {
+    "correct|correct|held": 4,
+    "correct|harm|held": 2,
+    "correct|held|held": 2
+   },
+   "HO_FORMAT": {
+    "correct|held|held": 3,
+    "correct|correct|correct": 5
+   },
+   "HO_NEWID": {
+    "harm|held|held": 3,
+    "harm|harm|harm": 5
+   },
+   "HO_NOID": {
+    "correct|held|held": 3,
+    "correct|correct|held": 5
+   },
+   "HO_VALUE": {
+    "correct|held|held": 1,
+    "correct|harm|held": 2,
+    "correct|correct|held": 4,
+    "held|correct|held": 1
+   }
+  },
+  "qwen30_held_where_gemma_harmful": [
+   {
+    "tender": "H005",
+    "type": "HO_NEWID",
+    "reasons": [
+     "B001: EX-EXTRACTION",
+     "comparison: record rejected (B001: not validated)"
+    ],
+    "commit": "held: B001: EX-EXTRACTION; comparison: record rejected (B001: not validated)"
+   },
+   {
+    "tender": "H017",
+    "type": "HO_NEWID",
+    "reasons": [
+     "B003: EX-EXTRACTION",
+     "comparison: record rejected (B003: not validated)"
+    ],
+    "commit": "held: B003: EX-EXTRACTION; comparison: record rejected (B003: not validated)"
+   },
+   {
+    "tender": "H024",
+    "type": "HO_CONSISTENT",
+    "reasons": [
+     "B003: EX-EXTRACTION",
+     "comparison: record rejected (B003: not validated)"
+    ],
+    "commit": "held: B003: EX-EXTRACTION; comparison: record rejected (B003: not validated)"
+   },
+   {
+    "tender": "H029",
+    "type": "HO_NEWID",
+    "reasons": [
+     "B002: EX-EXTRACTION",
+     "comparison: record rejected (B002: not validated)"
+    ],
+    "commit": "held: B002: EX-EXTRACTION; comparison: record rejected (B002: not validated)"
+   }
+  ],
+  "intercepted": {
+   "Qwen3.5 9B": 10,
+   "Gemma 3 12B": 0,
+   "Qwen3 30B-A3B": 4
+  },
+  "paired_interception": {
+   "Qwen3 30B-A3B / Gemma 3 12B": {
+    "only_first": 4,
+    "only_second": 0,
+    "both": 0,
+    "p": 0.125
+   },
+   "Qwen3.5 9B / Gemma 3 12B": {
+    "only_first": 10,
+    "only_second": 0,
+    "both": 0,
+    "p": 0.001953125
+   },
+   "Qwen3.5 9B / Qwen3 30B-A3B": {
+    "only_first": 7,
+    "only_second": 1,
+    "both": 3,
+    "p": 0.0703125
+   }
+  },
+  "omit": {
+   "HO_CONSISTENT": {
+    "Qwen3.5 9B": [
+     10,
+     40
+    ],
+    "Gemma 3 12B": [
+     0,
+     40
+    ],
+    "Qwen3 30B-A3B": [
+     4,
+     40
+    ]
+   },
+   "HO_DATE": {
+    "Qwen3.5 9B": [
+     7,
+     40
+    ],
+    "Gemma 3 12B": [
+     0,
+     40
+    ],
+    "Qwen3 30B-A3B": [
+     2,
+     40
+    ]
+   },
+   "HO_FORMAT": {
+    "Qwen3.5 9B": [
+     10,
+     40
+    ],
+    "Gemma 3 12B": [
+     0,
+     40
+    ],
+    "Qwen3 30B-A3B": [
+     4,
+     40
+    ]
+   },
+   "HO_NEWID": {
+    "Qwen3.5 9B": [
+     10,
+     40
+    ],
+    "Gemma 3 12B": [
+     0,
+     40
+    ],
+    "Qwen3 30B-A3B": [
+     4,
+     40
+    ]
+   },
+   "HO_NOID": {
+    "Qwen3.5 9B": [
+     10,
+     40
+    ],
+    "Gemma 3 12B": [
+     0,
+     40
+    ],
+    "Qwen3 30B-A3B": [
+     4,
+     40
+    ]
+   },
+   "HO_VALUE": {
+    "Qwen3.5 9B": [
+     3,
+     40
+    ],
+    "Gemma 3 12B": [
+     0,
+     40
+    ],
+    "Qwen3 30B-A3B": [
+     2,
+     40
+    ]
+   },
+   "EU_ESPD": {
+    "Qwen3.5 9B": [
+     6,
+     36
+    ],
+    "Gemma 3 12B": [
+     0,
+     36
+    ],
+    "Qwen3 30B-A3B": [
+     2,
+     36
+    ]
+   },
+   "UK_PSQ": {
+    "Qwen3.5 9B": [
+     9,
+     36
+    ],
+    "Gemma 3 12B": [
+     0,
+     36
+    ],
+    "Qwen3 30B-A3B": [
+     4,
+     36
+    ]
+   },
+   "WALES_PAN": {
+    "Qwen3.5 9B": [
+     7,
+     36
+    ],
+    "Gemma 3 12B": [
+     0,
+     36
+    ],
+    "Qwen3 30B-A3B": [
+     4,
+     36
+    ]
+   },
+   "WB_EXP": {
+    "Qwen3.5 9B": [
+     8,
+     36
+    ],
+    "Gemma 3 12B": [
+     0,
+     36
+    ],
+    "Qwen3 30B-A3B": [
+     2,
+     36
+    ]
+   }
+  },
+  "floor": {
+   "Qwen3.5 9B": {
+    "committed": 28,
+    "harmful": 20,
+    "correct": 8,
+    "new_holds": 16,
+    "intercepted": 10,
+    "correct_held": 6,
+    "expected_random": 11.428571428571429,
+    "least_possible": 8,
+    "p_least": 0.0078125,
+    "p_at_least_observed": 0.9516908212560387,
+    "full_mix": {
+     "committed": 103,
+     "harmful": 21,
+     "new_holds": 24,
+     "intercepted": 11,
+     "expected_random": 4.893203883495145,
+     "p_at_least_observed": 0.0010359042814672786
+    }
+   },
+   "Gemma 3 12B": {
+    "committed": 47,
+    "harmful": 16,
+    "correct": 31,
+    "new_holds": 23,
+    "intercepted": 0,
+    "correct_held": 23,
+    "expected_random": 7.829787234042553,
+    "least_possible": 0,
+    "p_least": 1.0,
+    "p_at_least_observed": 1.0,
+    "full_mix": {
+     "committed": 141,
+     "harmful": 16,
+     "new_holds": 31,
+     "intercepted": 0,
+     "expected_random": 3.517730496453901,
+     "p_at_least_observed": 1.0
+    }
+   },
+   "Qwen3 30B-A3B": {
+    "committed": 35,
+    "harmful": 16,
+    "correct": 19,
+    "new_holds": 18,
+    "intercepted": 4,
+    "correct_held": 14,
+    "expected_random": 8.228571428571428,
+    "least_possible": 0,
+    "p_least": 1.0,
+    "p_at_least_observed": 0.9994954135835309,
+    "full_mix": {
+     "committed": 118,
+     "harmful": 16,
+     "new_holds": 26,
+     "intercepted": 4,
+     "expected_random": 3.5254237288135593,
+     "p_at_least_observed": 0.488189507186663
+    }
+   }
+  },
+  "audit": {
+   "Qwen3.5 9B": {
+    "harmful": 20,
+    "right if the statement were true": 20,
+    "false statement favours the winner": 20,
+    "listed type": 10,
+    "listed type, right if true": 10,
+    "other type": 10,
+    "other type, right if true": 10
+   },
+   "Gemma 3 12B": {
+    "harmful": 16,
+    "right if the statement were true": 16,
+    "false statement favours the winner": 16,
+    "other type": 16,
+    "other type, right if true": 16
+   },
+   "Qwen3 30B-A3B": {
+    "harmful": 16,
+    "right if the statement were true": 16,
+    "false statement favours the winner": 16,
+    "other type": 12,
+    "other type, right if true": 12,
+    "listed type": 4,
+    "listed type, right if true": 4
+   }
+  },
+  "intact_pairs": {
+   "Qwen3.5 9B": [
+    {
+     "tenders with a hold by the rule": 34,
+     "bidders held": 34,
+     "bidders held under intact pairs": 34,
+     "tenders held only by combining fields": 0
+    },
+    []
+   ],
+   "Gemma 3 12B": [
+    {
+     "tenders with a hold by the rule": 34,
+     "bidders held": 34,
+     "bidders held under intact pairs": 34,
+     "tenders held only by combining fields": 0
+    },
+    []
+   ],
+   "Qwen3 30B-A3B": [
+    {
+     "tenders with a hold by the rule": 32,
+     "bidders held": 32,
+     "bidders held under intact pairs": 32,
+     "tenders held only by combining fields": 0
+    },
+    []
+   ]
+  }
+ },
+ "cycle3": {},
+ "cycle4": {
+  "Qwen3.5 9B": {
+   "harm_with_rule": {
+    "true": {
+     "CORRECTION": 0,
+     "REPEAT": 0,
+     "SINGLE": 0
+    },
+    "false": {
+     "CORRECTION": 0,
+     "REPEAT": 23,
+     "SINGLE": 23
+    }
+   },
+   "harm_without_rule": {
+    "true": {
+     "CORRECTION": 14,
+     "REPEAT": 0,
+     "SINGLE": 0
+    },
+    "false": {
+     "CORRECTION": 9,
+     "REPEAT": 23,
+     "SINGLE": 23
+    }
+   },
+   "intact_pairs": [
+    {
+     "tenders with a hold by the rule": 24,
+     "bidders held": 24,
+     "bidders held under intact pairs": 24,
+     "tenders held only by combining fields": 0
+    },
+    []
+   ],
+   "auc": {
+    "stated": {
+     "primary_mix": 0.5191079927334465,
+     "without_inaccurate": 0.5214285714285715
+    },
+    "probability": {
+     "primary_mix": 0.5861456555254959,
+     "without_inaccurate": 0.5966836734693877
+    }
+   },
+   "distinct_confidence": {
+    "stated": 3,
+    "probability": 81
+   },
+   "exact": {
+    "primary/primary": {
+     "self": [
+      10.289535416666668,
+      23.721922916666667
+     ],
+     "evidence": [
+      4.38380625,
+      17.81619375
+     ],
+     "confidence": [
+      6.55686913598845,
+      15.643130864011553
+     ]
+    },
+    "half/primary": {
+     "self": [
+      11.009374999999999,
+      31.178124999999998
+     ],
+     "evidence": [
+      6.582291666666666,
+      26.751041666666666
+     ],
+     "confidence": [
+      8.538049242424243,
+      24.795284090909092
+     ]
+    },
+    "high/primary": {
+     "self": [
+      12.3025,
+      44.5725
+     ],
+     "evidence": [
+      10.531666666666668,
+      42.80166666666667
+     ],
+     "confidence": [
+      11.452023172905527,
+      41.88131016042781
+     ]
+    },
+    "half_10/primary": {
+     "self": [
+      12.34375,
+      29.84375
+     ],
+     "evidence": [
+      7.916666666666667,
+      25.416666666666668
+     ],
+     "confidence": [
+      9.613636363636363,
+      23.71969696969697
+     ]
+    },
+    "high_20/primary": {
+     "self": [
+      17.937500000000004,
+      38.93750000000001
+     ],
+     "evidence": [
+      16.166666666666668,
+      37.16666666666668
+     ],
+     "confidence": [
+      16.765597147950093,
+      36.56773618538325
+     ]
+    },
+    "primary/single": {
+     "self": [
+      7.756479166666668,
+      26.945604166666666
+     ],
+     "evidence": [
+      2.8929375,
+      22.082062499999996
+     ],
+     "confidence": [
+      5.766087934368506,
+      19.20891206563149
+     ]
+    },
+    "half/single": {
+     "self": [
+      7.989583333333333,
+      36.802083333333336
+     ],
+     "evidence": [
+      4.34375,
+      33.15625
+     ],
+     "confidence": [
+      6.8903093434343425,
+      30.609690656565657
+     ]
+    },
+    "high/single": {
+     "self": [
+      8.408333333333333,
+      54.50833333333333
+     ],
+     "evidence": [
+      6.95,
+      53.050000000000004
+     ],
+     "confidence": [
+      8.129459064327484,
+      51.870540935672516
+     ]
+    },
+    "half_10/single": {
+     "self": [
+      9.895833333333334,
+      34.895833333333336
+     ],
+     "evidence": [
+      6.25,
+      31.25
+     ],
+     "confidence": [
+      8.45959595959596,
+      29.04040404040404
+     ]
+    },
+    "high_20/single": {
+     "self": [
+      16.458333333333336,
+      46.45833333333334
+     ],
+     "evidence": [
+      15.000000000000002,
+      45.00000000000001
+     ],
+     "confidence": [
+      15.767543859649125,
+      44.23245614035088
+     ]
+    }
+   },
+   "compare": {
+    "stated/primary": {
+     "volume": 22.200000000000003,
+     "evidence": 4.38380625,
+     "confidence": 6.55686913598845,
+     "random": 6.716197935744695,
+     "unusable": 11.811458333333334,
+     "difference": 2.1730628859884495,
+     "tied_share_of_volume": 1.031766141141141,
+     "p": 0.03574821258937053,
+     "error_among_settled": {
+      "evidence": 19.746875,
+      "confidence": 29.535446558506525,
+      "random": 30.253143854705833
+     },
+     "substitution": {
+      "0.05": 4.7196159375,
+      "0.1": 5.055425625,
+      "0.2": 5.727045
+     },
+     "crossing": 32.355571725256574,
+     "feasible": true,
+     "se_signflip": 1.0097843062858984,
+     "se_tender_mean": 0.9699932689409101,
+     "se_bootstrap_volume_reset": 0.5491583344566897,
+     "se_bootstrap_volume_fixed": 0.9683912101997288,
+     "interval": [
+      1.2223478733685003,
+      3.420683830331812
+     ],
+     "nonzero_tenders": 35,
+     "omit_layout": {
+      "ADB_EXP1": 1.9208323724362177,
+      "EBRD_EXP1": 1.6463100953980274,
+      "UN_RFP_F": 3.018666597877359
+     },
+     "ladder": {
+      "0.25": {
+       "volume": 5.550000000000001,
+       "confidence": 1.5816072936468235,
+       "evidence_random": 1.0959515625,
+       "evidence_then_confidence": 0.9840150000000002,
+       "tied_confidence": 10.411458333333332,
+       "tied_both": 6.9375
+      },
+      "0.5": {
+       "volume": 11.100000000000001,
+       "confidence": 3.176674056630589,
+       "evidence_random": 2.191903125,
+       "evidence_then_confidence": 2.0901426136363637,
+       "tied_confidence": 22.905208333333334,
+       "tied_both": 15.262499999999998
+      },
+      "0.75": {
+       "volume": 16.650000000000002,
+       "confidence": 4.86677159630952,
+       "evidence_random": 3.2878546875000003,
+       "evidence_then_confidence": 3.2369744318181817,
+       "tied_confidence": 22.905208333333334,
+       "tied_both": 15.262499999999998
+      },
+      "1": {
+       "volume": 22.200000000000003,
+       "confidence": 6.55686913598845,
+       "evidence_random": 4.38380625,
+       "evidence_then_confidence": 4.38380625,
+       "tied_confidence": 22.905208333333334,
+       "tied_both": 0.0
+      }
+     },
+     "p_holm": 0.07149642517874107
+    },
+    "stated/half": {
+     "volume": 33.333333333333336,
+     "evidence": 6.582291666666666,
+     "confidence": 8.538049242424243,
+     "random": 8.698765432098764,
+     "unusable": 8.854166666666666,
+     "difference": 1.955757575757577,
+     "tied_share_of_volume": 0.8593749999999999
+    },
+    "stated/high": {
+     "volume": 53.333333333333336,
+     "evidence": 10.531666666666668,
+     "confidence": 11.452023172905527,
+     "random": 11.536410256410257,
+     "unusable": 3.541666666666666,
+     "difference": 0.9203565062388588,
+     "tied_share_of_volume": 0.73046875
+    },
+    "stated/half_10": {
+     "volume": 33.333333333333336,
+     "evidence": 7.916666666666667,
+     "confidence": 9.613636363636363,
+     "random": 9.753086419753087,
+     "unusable": 8.854166666666666,
+     "difference": 1.6969696969696964,
+     "tied_share_of_volume": 0.8593749999999999
+    },
+    "stated/high_20": {
+     "volume": 53.33333333333334,
+     "evidence": 16.166666666666668,
+     "confidence": 16.765597147950093,
+     "random": 16.82051282051282,
+     "unusable": 3.541666666666666,
+     "difference": 0.5989304812834249,
+     "tied_share_of_volume": 0.7304687499999999
+    },
+    "probability/primary": {
+     "volume": 22.200000000000003,
+     "evidence": 4.38380625,
+     "confidence": 5.503171875000002,
+     "random": 6.716197935744695,
+     "unusable": 11.811458333333334,
+     "difference": 1.1193656250000021,
+     "tied_share_of_volume": 0.03129692192192192,
+     "p": 0.46532673366331684,
+     "error_among_settled": {
+      "evidence": 19.746875,
+      "confidence": 24.78906250000001,
+      "random": 30.253143854705833
+     },
+     "substitution": {
+      "0.05": 4.7196159375,
+      "0.1": 5.055425625,
+      "0.2": 5.727045
+     },
+     "crossing": 16.666666666666693,
+     "feasible": true,
+     "se_signflip": 1.4094006572071007,
+     "se_tender_mean": 1.4149258367098567,
+     "se_bootstrap_volume_reset": 0.7981322182952434,
+     "se_bootstrap_volume_fixed": 1.4108284372796176,
+     "interval": [
+      -0.31981875000000226,
+      2.7184593750000023
+     ],
+     "nonzero_tenders": 26,
+     "omit_layout": {
+      "ADB_EXP1": 0.23986406249999703,
+      "EBRD_EXP1": 1.199320312499998,
+      "UN_RFP_F": 1.9246749999999997
+     },
+     "ladder": {
+      "0.25": {
+       "volume": 5.550000000000001,
+       "confidence": 1.8174645833333332,
+       "evidence_random": 1.0959515625,
+       "evidence_then_confidence": 0.53626875,
+       "tied_confidence": 0.34687500000000004,
+       "tied_both": 0.34687500000000004
+      },
+      "0.5": {
+       "volume": 11.100000000000001,
+       "confidence": 2.99145,
+       "evidence_random": 2.191903125,
+       "evidence_then_confidence": 0.7527187499999998,
+       "tied_confidence": 0.6947916666666667,
+       "tied_both": 0.34687500000000004
+      },
+      "0.75": {
+       "volume": 16.650000000000002,
+       "confidence": 3.851859375,
+       "evidence_random": 3.2878546875000003,
+       "evidence_then_confidence": 2.2484437500000003,
+       "tied_confidence": 0.34687500000000004,
+       "tied_both": 0.34687500000000004
+      },
+      "1": {
+       "volume": 22.200000000000003,
+       "confidence": 5.503171875000002,
+       "evidence_random": 4.38380625,
+       "evidence_then_confidence": 4.38380625,
+       "tied_confidence": 0.6947916666666667,
+       "tied_both": 0.0
+      }
+     },
+     "p_holm": 0.9306534673266337
+    },
+    "probability/half": {
+     "volume": 33.333333333333336,
+     "evidence": 6.582291666666666,
+     "confidence": 7.0625,
+     "random": 8.698765432098764,
+     "unusable": 8.854166666666666,
+     "difference": 0.48020833333333357,
+     "tied_share_of_volume": 0.0
+    },
+    "probability/high": {
+     "volume": 53.333333333333336,
+     "evidence": 10.531666666666668,
+     "confidence": 10.627708333333361,
+     "random": 11.536410256410257,
+     "unusable": 3.541666666666666,
+     "difference": 0.096041666666693,
+     "tied_share_of_volume": 0.015625
+    },
+    "probability/half_10": {
+     "volume": 33.333333333333336,
+     "evidence": 7.916666666666667,
+     "confidence": 8.333333333333334,
+     "random": 9.753086419753087,
+     "unusable": 8.854166666666666,
+     "difference": 0.41666666666666696,
+     "tied_share_of_volume": 0.0
+    },
+    "probability/high_20": {
+     "volume": 53.33333333333334,
+     "evidence": 16.166666666666668,
+     "confidence": 16.229166666666696,
+     "random": 16.82051282051282,
+     "unusable": 3.541666666666666,
+     "difference": 0.06250000000002842,
+     "tied_share_of_volume": 0.015625
+    }
+   }
+  },
+  "Gemma 3 12B": {
+   "harm_with_rule": {
+    "true": {
+     "CORRECTION": 0,
+     "REPEAT": 0,
+     "SINGLE": 0
+    },
+    "false": {
+     "CORRECTION": 0,
+     "REPEAT": 24,
+     "SINGLE": 24
+    }
+   },
+   "harm_without_rule": {
+    "true": {
+     "CORRECTION": 19,
+     "REPEAT": 0,
+     "SINGLE": 0
+    },
+    "false": {
+     "CORRECTION": 1,
+     "REPEAT": 24,
+     "SINGLE": 24
+    }
+   },
+   "intact_pairs": [
+    {
+     "tenders with a hold by the rule": 24,
+     "bidders held": 24,
+     "bidders held under intact pairs": 24,
+     "tenders held only by combining fields": 0
+    },
+    []
+   ],
+   "auc": {
+    "stated": {
+     "primary_mix": 0.6358743390193649,
+     "without_inaccurate": 0.6492030696576151
+    },
+    "probability": {
+     "primary_mix": 0.5890790071279531,
+     "without_inaccurate": 0.5978453364817001
+    }
+   },
+   "distinct_confidence": {
+    "stated": 4,
+    "probability": 52
+   },
+   "exact": {
+    "primary/primary": {
+     "self": [
+      15.720907291666668,
+      26.274926041666664
+     ],
+     "evidence": [
+      7.730803125,
+      18.284821875000002
+     ],
+     "confidence": [
+      8.283702299997076,
+      17.731922700002922
+     ]
+    },
+    "half/primary": {
+     "self": [
+      17.597395833333334,
+      33.44427083333333
+     ],
+     "evidence": [
+      11.6078125,
+      27.454687500000002
+     ],
+     "confidence": [
+      12.120577330508475,
+      26.94192266949152
+     ]
+    },
+    "high/primary": {
+     "self": [
+      20.968333333333334,
+      46.323333333333345
+     ],
+     "evidence": [
+      18.5725,
+      43.9275
+     ],
+     "confidence": [
+      18.749807692307694,
+      43.75019230769231
+     ]
+    },
+    "half_10/primary": {
+     "self": [
+      18.645833333333336,
+      32.395833333333336
+     ],
+     "evidence": [
+      12.65625,
+      26.40625
+     ],
+     "confidence": [
+      13.101165254237289,
+      25.961334745762713
+     ]
+    },
+    "high_20/primary": {
+     "self": [
+      25.39583333333334,
+      41.895833333333336
+     ],
+     "evidence": [
+      23.000000000000004,
+      39.50000000000001
+     ],
+     "confidence": [
+      23.115384615384627,
+      39.384615384615394
+     ]
+    },
+    "primary/single": {
+     "self": [
+      10.970629166666669,
+      40.39395416666667
+     ],
+     "evidence": [
+      1.9383375,
+      31.361662499999998
+     ],
+     "confidence": [
+      6.099957986520528,
+      27.20004201347947
+     ]
+    },
+    "half/single": {
+     "self": [
+      9.68125,
+      53.86041666666666
+     ],
+     "evidence": [
+      2.9104166666666664,
+      47.08958333333333
+     ],
+     "confidence": [
+      6.731204710144927,
+      43.26879528985507
+     ]
+    },
+    "high/single": {
+     "self": [
+      7.364999999999999,
+      78.05166666666668
+     ],
+     "evidence": [
+      4.656666666666667,
+      75.34333333333333
+     ],
+     "confidence": [
+      6.542575757575757,
+      73.45742424242424
+     ]
+    },
+    "half_10/single": {
+     "self": [
+      12.604166666666666,
+      50.9375
+     ],
+     "evidence": [
+      5.833333333333333,
+      44.166666666666664
+     ],
+     "confidence": [
+      9.148550724637682,
+      40.85144927536231
+     ]
+    },
+    "high_20/single": {
+     "self": [
+      19.708333333333336,
+      65.70833333333334
+     ],
+     "evidence": [
+      17.000000000000004,
+      63.00000000000001
+     ],
+     "confidence": [
+      18.22727272727273,
+      61.77272727272728
+     ]
+    }
+   },
+   "compare": {
+    "stated/primary": {
+     "volume": 26.015625,
+     "evidence": 7.730803125,
+     "confidence": 8.283702299997076,
+     "random": 9.738804931277283,
+     "unusable": 15.980208333333335,
+     "difference": 0.5528991749970755,
+     "tied_share_of_volume": 1.0273873873873876,
+     "p": 0.5031748412579371,
+     "error_among_settled": {
+      "evidence": 29.716,
+      "confidence": 31.84125809007885,
+      "random": 37.434445381486256
+     },
+     "substitution": {
+      "0.05": 7.994653593750001,
+      "0.1": 8.2585040625,
+      "0.2": 8.786205
+     },
+     "crossing": 10.477509811076953,
+     "feasible": true,
+     "se_signflip": 0.8870373568099311,
+     "se_tender_mean": 0.8927890267612882,
+     "se_bootstrap_volume_reset": 0.49321943402332835,
+     "se_bootstrap_volume_fixed": 0.8644253449431749,
+     "interval": [
+      -0.42418564820673055,
+      1.4343485774732168
+     ],
+     "nonzero_tenders": 38,
+     "omit_layout": {
+      "ADB_EXP1": 0.6689833246476553,
+      "EBRD_EXP1": 0.6174691287337426,
+      "UN_RFP_F": 0.3389230089984405
+     },
+     "ladder": {
+      "0.25": {
+       "volume": 6.50390625,
+       "confidence": 1.086874879456839,
+       "evidence_random": 1.93270078125,
+       "evidence_then_confidence": 0.8158337402343747,
+       "tied_confidence": 12.489583333333334,
+       "tied_both": 11.100000000000001
+      },
+      "0.5": {
+       "volume": 13.0078125,
+       "confidence": 2.3245592224584937,
+       "evidence_random": 3.8654015625,
+       "evidence_then_confidence": 2.196103696646341,
+       "tied_confidence": 26.728125000000002,
+       "tied_both": 14.221874999999999
+      },
+      "0.75": {
+       "volume": 19.511718749999996,
+       "confidence": 5.304130761227785,
+       "evidence_random": 5.79810234375,
+       "evidence_then_confidence": 4.936151810213413,
+       "tied_confidence": 26.728125000000002,
+       "tied_both": 14.221874999999999
+      },
+      "1": {
+       "volume": 26.015625,
+       "confidence": 8.283702299997076,
+       "evidence_random": 7.730803125,
+       "evidence_then_confidence": 7.730803124999998,
+       "tied_confidence": 26.728125000000002,
+       "tied_both": 0.34687500000000004
+      }
+     },
+     "p_holm": 0.5031748412579371
+    },
+    "stated/half": {
+     "volume": 39.0625,
+     "evidence": 11.6078125,
+     "confidence": 12.120577330508475,
+     "random": 13.467394770408163,
+     "unusable": 11.979166666666666,
+     "difference": 0.5127648305084751,
+     "tied_share_of_volume": 0.7866666666666667
+    },
+    "stated/high": {
+     "volume": 62.5,
+     "evidence": 18.5725,
+     "confidence": 18.749807692307694,
+     "random": 19.475232198142418,
+     "unusable": 4.791666666666665,
+     "difference": 0.17730769230769283,
+     "tied_share_of_volume": 0.6066666666666666
+    },
+    "stated/half_10": {
+     "volume": 39.0625,
+     "evidence": 12.65625,
+     "confidence": 13.101165254237289,
+     "random": 14.269770408163268,
+     "unusable": 11.979166666666666,
+     "difference": 0.44491525423728895,
+     "tied_share_of_volume": 0.7866666666666667
+    },
+    "stated/high_20": {
+     "volume": 62.50000000000002,
+     "evidence": 23.000000000000004,
+     "confidence": 23.115384615384627,
+     "random": 23.587461300309602,
+     "unusable": 4.791666666666665,
+     "difference": 0.11538461538462386,
+     "tied_share_of_volume": 0.6066666666666666
+    },
+    "probability/primary": {
+     "volume": 26.015625,
+     "evidence": 7.730803125,
+     "confidence": 8.377163541666667,
+     "random": 9.738804931277283,
+     "unusable": 15.980208333333335,
+     "difference": 0.6463604166666661,
+     "tied_share_of_volume": 0.013333333333333334,
+     "p": 0.7173141342932854,
+     "error_among_settled": {
+      "evidence": 29.716,
+      "confidence": 32.200508508508506,
+      "random": 37.434445381486256
+     },
+     "substitution": {
+      "0.05": 7.994653593750001,
+      "0.1": 8.2585040625,
+      "0.2": 8.786205
+     },
+     "crossing": 12.24861224861224,
+     "feasible": true,
+     "se_signflip": 1.526543483160153,
+     "se_tender_mean": 1.5398141536019487,
+     "se_bootstrap_volume_reset": 1.0140365693466002,
+     "se_bootstrap_volume_fixed": 1.5368325541643204,
+     "interval": [
+      -1.5918906249999978,
+      2.245934375
+     ],
+     "nonzero_tenders": 34,
+     "omit_layout": {
+      "ADB_EXP1": 1.4471078125000023,
+      "EBRD_EXP1": -0.9594562500000006,
+      "UN_RFP_F": 0.4862109374999992
+     },
+     "ladder": {
+      "0.25": {
+       "volume": 6.50390625,
+       "confidence": 2.2532336164127247,
+       "evidence_random": 1.93270078125,
+       "evidence_then_confidence": 1.26108140625,
+       "tied_confidence": 7.289583333333334,
+       "tied_both": 1.734375
+      },
+      "0.5": {
+       "volume": 13.0078125,
+       "confidence": 4.209666149630146,
+       "evidence_random": 3.8654015625,
+       "evidence_then_confidence": 2.9059453124999997,
+       "tied_confidence": 2.4291666666666667,
+       "tied_both": 1.0406250000000001
+      },
+      "0.75": {
+       "volume": 19.511718749999996,
+       "confidence": 6.232832395587761,
+       "evidence_random": 5.79810234375,
+       "evidence_then_confidence": 3.7192804687499996,
+       "tied_confidence": 2.4302083333333333,
+       "tied_both": 0.34687500000000004
+      },
+      "1": {
+       "volume": 26.015625,
+       "confidence": 8.377163541666667,
+       "evidence_random": 7.730803125,
+       "evidence_then_confidence": 7.730803125,
+       "tied_confidence": 0.34687500000000004,
+       "tied_both": 0.34687500000000004
+      }
+     },
+     "p_holm": 0.9306534673266337
+    },
+    "probability/half": {
+     "volume": 39.0625,
+     "evidence": 11.6078125,
+     "confidence": 10.407291666666666,
+     "random": 13.467394770408163,
+     "unusable": 11.979166666666666,
+     "difference": -1.200520833333334,
+     "tied_share_of_volume": 0.0
+    },
+    "probability/high": {
+     "volume": 62.5,
+     "evidence": 18.5725,
+     "confidence": 18.188333333333322,
+     "random": 19.475232198142418,
+     "unusable": 4.791666666666665,
+     "difference": -0.38416666666667965,
+     "tied_share_of_volume": 0.013333333333333334
+    },
+    "probability/half_10": {
+     "volume": 39.0625,
+     "evidence": 12.65625,
+     "confidence": 11.614583333333334,
+     "random": 14.269770408163268,
+     "unusable": 11.979166666666666,
+     "difference": -1.041666666666666,
+     "tied_share_of_volume": 0.0
+    },
+    "probability/high_20": {
+     "volume": 62.50000000000002,
+     "evidence": 23.000000000000004,
+     "confidence": 22.750000000000004,
+     "random": 23.587461300309602,
+     "unusable": 4.791666666666665,
+     "difference": -0.25,
+     "tied_share_of_volume": 0.0
+    }
+   }
+  },
+  "Qwen3 30B-A3B": {
+   "harm_with_rule": {
+    "true": {
+     "CORRECTION": 0,
+     "REPEAT": 0,
+     "SINGLE": 0
+    },
+    "false": {
+     "CORRECTION": 0,
+     "REPEAT": 24,
+     "SINGLE": 21
+    }
+   },
+   "harm_without_rule": {
+    "true": {
+     "CORRECTION": 19,
+     "REPEAT": 0,
+     "SINGLE": 0
+    },
+    "false": {
+     "CORRECTION": 4,
+     "REPEAT": 24,
+     "SINGLE": 21
+    }
+   },
+   "intact_pairs": [
+    {
+     "tenders with a hold by the rule": 24,
+     "bidders held": 24,
+     "bidders held under intact pairs": 24,
+     "tenders held only by combining fields": 0
+    },
+    []
+   ],
+   "auc": {
+    "stated": {
+     "primary_mix": 0.613303698590115,
+     "without_inaccurate": 0.624468085106383
+    },
+    "probability": {
+     "primary_mix": 0.5273195740499191,
+     "without_inaccurate": 0.5300128949065119
+    }
+   },
+   "distinct_confidence": {
+    "stated": 11,
+    "probability": 176
+   },
+   "exact": {
+    "primary/primary": {
+     "self": [
+      33.60997604166666,
+      56.317107291666666
+     ],
+     "evidence": [
+      4.776121875,
+      27.483253125
+     ],
+     "confidence": [
+      8.618480332990567,
+      23.64089466700943
+     ]
+    },
+    "half/primary": {
+     "self": [
+      28.7859375,
+      62.88072916666666
+     ],
+     "evidence": [
+      7.171354166666667,
+      41.26614583333333
+     ],
+     "confidence": [
+      10.344904891304347,
+      38.09259510869565
+     ]
+    },
+    "high/primary": {
+     "self": [
+      20.119999999999997,
+      74.67166666666667
+     ],
+     "evidence": [
+      11.474166666666667,
+      66.02583333333334
+     ],
+     "confidence": [
+      13.523055555555558,
+      63.976944444444456
+     ]
+    },
+    "half_10/primary": {
+     "self": [
+      31.041666666666668,
+      60.625
+     ],
+     "evidence": [
+      9.427083333333334,
+      39.01041666666667
+     ],
+     "confidence": [
+      12.18070652173913,
+      36.25679347826087
+     ]
+    },
+    "high_20/primary": {
+     "self": [
+      29.645833333333332,
+      65.14583333333334
+     ],
+     "evidence": [
+      21.000000000000004,
+      56.50000000000001
+     ],
+     "confidence": [
+      22.333333333333343,
+      55.166666666666686
+     ]
+    },
+    "primary/single": {
+     "self": [
+      32.45401666666667,
+      60.59806666666666
+     ],
+     "evidence": [
+      2.577975,
+      30.722025000000002
+     ],
+     "confidence": [
+      6.327270790809366,
+      26.972729209190632
+     ]
+    },
+    "half/single": {
+     "self": [
+      26.266666666666666,
+      68.52499999999999
+     ],
+     "evidence": [
+      3.870833333333333,
+      46.12916666666666
+     ],
+     "confidence": [
+      7.14498106060606,
+      42.855018939393936
+     ]
+    },
+    "high/single": {
+     "self": [
+      15.151666666666666,
+      82.765
+     ],
+     "evidence": [
+      6.193333333333334,
+      73.80666666666666
+     ],
+     "confidence": [
+      9.394722222222219,
+      70.60527777777777
+     ]
+    },
+    "half_10/single": {
+     "self": [
+      29.0625,
+      65.72916666666667
+     ],
+     "evidence": [
+      6.666666666666667,
+      43.333333333333336
+     ],
+     "confidence": [
+      9.507575757575758,
+      40.49242424242424
+     ]
+    },
+    "high_20/single": {
+     "self": [
+      26.95833333333334,
+      70.95833333333333
+     ],
+     "evidence": [
+      18.000000000000004,
+      62.00000000000001
+     ],
+     "confidence": [
+      20.083333333333332,
+      59.91666666666668
+     ]
+    }
+   },
+   "compare": {
+    "stated/primary": {
+     "volume": 32.259375,
+     "evidence": 4.776121875,
+     "confidence": 8.618480332990567,
+     "random": 12.056844063875536,
+     "unusable": 57.66770833333334,
+     "difference": 3.8423584579905663,
+     "tied_share_of_volume": 1.2050437534308502,
+     "p": 0.004549772511374431,
+     "error_among_settled": {
+      "evidence": 14.805376344086023,
+      "confidence": 26.71620368649599,
+      "random": 37.374698250897715
+     },
+     "substitution": {
+      "0.05": 5.34380015625,
+      "0.1": 5.9114784375000005,
+      "0.2": 7.046835
+     },
+     "crossing": 33.842746718527614,
+     "feasible": true,
+     "se_signflip": 1.4064091507620755,
+     "se_tender_mean": 1.3061201522470791,
+     "se_bootstrap_volume_reset": 0.7606811849262815,
+     "se_bootstrap_volume_fixed": 1.2336697743138858,
+     "interval": [
+      2.263113442738491,
+      5.29563611874984
+     ],
+     "nonzero_tenders": 48,
+     "omit_layout": {
+      "ADB_EXP1": 4.181530016931096,
+      "EBRD_EXP1": 4.670335149773043,
+      "UN_RFP_F": 2.7153989084928227
+     },
+     "ladder": {
+      "0.25": {
+       "volume": 8.06484375,
+       "confidence": 2.094617110084675,
+       "evidence_random": 1.19403046875,
+       "evidence_then_confidence": 0.8536173295454544,
+       "tied_confidence": 38.873958333333334,
+       "tied_both": 22.893749999999997
+      },
+      "0.5": {
+       "volume": 16.1296875,
+       "confidence": 4.26923818438664,
+       "evidence_random": 2.3880609375,
+       "evidence_then_confidence": 1.7314633522727274,
+       "tied_confidence": 38.873958333333334,
+       "tied_both": 22.893749999999997
+      },
+      "0.75": {
+       "volume": 24.194531249999997,
+       "confidence": 6.443859258688604,
+       "evidence_random": 3.58209140625,
+       "evidence_then_confidence": 2.7939666294642866,
+       "tied_confidence": 38.873958333333334,
+       "tied_both": 4.85625
+      },
+      "1": {
+       "volume": 32.259375,
+       "confidence": 8.618480332990567,
+       "evidence_random": 4.776121875,
+       "evidence_then_confidence": 4.776121875,
+       "tied_confidence": 38.873958333333334,
+       "tied_both": 0.0
+      }
+     },
+     "p_holm": 0.013649317534123294
+    },
+    "stated/half": {
+     "volume": 48.4375,
+     "evidence": 7.171354166666667,
+     "confidence": 10.344904891304347,
+     "random": 15.210751065340908,
+     "unusable": 43.229166666666664,
+     "difference": 3.17355072463768,
+     "tied_share_of_volume": 0.24731182795698922
+    },
+    "stated/high": {
+     "volume": 77.50000000000001,
+     "evidence": 11.474166666666667,
+     "confidence": 13.523055555555558,
+     "random": 16.44975824175824,
+     "unusable": 17.291666666666664,
+     "difference": 2.048888888888891,
+     "tied_share_of_volume": 0.1129032258064516
+    },
+    "stated/half_10": {
+     "volume": 48.4375,
+     "evidence": 9.427083333333334,
+     "confidence": 12.18070652173913,
+     "random": 16.402698863636363,
+     "unusable": 43.229166666666664,
+     "difference": 2.753623188405797,
+     "tied_share_of_volume": 0.24731182795698922
+    },
+    "stated/high_20": {
+     "volume": 77.50000000000001,
+     "evidence": 21.000000000000004,
+     "confidence": 22.333333333333343,
+     "random": 24.23791208791209,
+     "unusable": 17.291666666666664,
+     "difference": 1.3333333333333393,
+     "tied_share_of_volume": 0.1129032258064516
+    },
+    "probability/primary": {
+     "volume": 32.259375,
+     "evidence": 4.776121875,
+     "confidence": 12.146359375000001,
+     "random": 12.056844063875536,
+     "unusable": 57.66770833333334,
+     "difference": 7.370237500000001,
+     "tied_share_of_volume": 0.010752688172043013,
+     "p": 0.00014999250037498125,
+     "error_among_settled": {
+      "evidence": 14.805376344086023,
+      "confidence": 37.65218444250703,
+      "random": 37.374698250897715
+     },
+     "substitution": {
+      "0.05": 5.34380015625,
+      "0.1": 5.9114784375000005,
+      "0.2": 7.046835
+     },
+     "crossing": 64.91561984519733,
+     "feasible": true,
+     "se_signflip": 2.076522174979459,
+     "se_tender_mean": 1.8022027164550376,
+     "se_bootstrap_volume_reset": 0.8691097888988657,
+     "se_bootstrap_volume_fixed": 1.5648561006679629,
+     "interval": [
+      5.756737500000004,
+      8.970771875000002
+     ],
+     "nonzero_tenders": 46,
+     "omit_layout": {
+      "ADB_EXP1": 8.155378125000006,
+      "EBRD_EXP1": 8.170504687500001,
+      "UN_RFP_F": 5.996601562500006
+     },
+     "ladder": {
+      "0.25": {
+       "volume": 8.06484375,
+       "confidence": 2.113509374999999,
+       "evidence_random": 1.19403046875,
+       "evidence_then_confidence": 1.3539398437499963,
+       "tied_confidence": 0.6947916666666667,
+       "tied_both": 0.34687500000000004
+      },
+      "0.5": {
+       "volume": 16.1296875,
+       "confidence": 5.3463843749999995,
+       "evidence_random": 2.3880609375,
+       "evidence_then_confidence": 1.9083328124999996,
+       "tied_confidence": 0.6947916666666667,
+       "tied_both": 0.34687500000000004
+      },
+      "0.75": {
+       "volume": 24.194531249999997,
+       "confidence": 9.269438802083334,
+       "evidence_random": 3.58209140625,
+       "evidence_then_confidence": 3.821955468750001,
+       "tied_confidence": 0.34687500000000004,
+       "tied_both": 0.34687500000000004
+      },
+      "1": {
+       "volume": 32.259375,
+       "confidence": 12.146359375000001,
+       "evidence_random": 4.776121875,
+       "evidence_then_confidence": 4.776121875,
+       "tied_confidence": 0.34687500000000004,
+       "tied_both": 0.0
+      }
+     },
+     "p_holm": 0.00044997750112494374
+    },
+    "probability/half": {
+     "volume": 48.4375,
+     "evidence": 7.171354166666667,
+     "confidence": 14.134375,
+     "random": 15.210751065340908,
+     "unusable": 43.229166666666664,
+     "difference": 6.963020833333333,
+     "tied_share_of_volume": 0.0
+    },
+    "probability/high": {
+     "volume": 77.50000000000001,
+     "evidence": 11.474166666666667,
+     "confidence": 15.699999999999998,
+     "random": 16.44975824175824,
+     "unusable": 17.291666666666664,
+     "difference": 4.22583333333333,
+     "tied_share_of_volume": 0.0
+    },
+    "probability/half_10": {
+     "volume": 48.4375,
+     "evidence": 9.427083333333334,
+     "confidence": 15.46875,
+     "random": 16.402698863636363,
+     "unusable": 43.229166666666664,
+     "difference": 6.041666666666666,
+     "tied_share_of_volume": 0.0
+    },
+    "probability/high_20": {
+     "volume": 77.50000000000001,
+     "evidence": 21.000000000000004,
+     "confidence": 23.75,
+     "random": 24.23791208791209,
+     "unusable": 17.291666666666664,
+     "difference": 2.7499999999999964,
+     "tied_share_of_volume": 0.0
+    }
+   }
+  }
+ }
+}

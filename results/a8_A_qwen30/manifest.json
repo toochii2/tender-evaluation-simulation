@@ -1,0 +1,47 @@
+{
+ "part": "A",
+ "started": "2026-12-24T03:58:28",
+ "model": "qwen3:30b-a3b",
+ "label": "qwen30",
+ "pilot": false,
+ "options": {
+  "temperature": 0,
+  "seed": 20261203,
+  "num_ctx": 16384,
+  "num_predict": 1200
+ },
+ "samples": [
+  101,
+  102,
+  103,
+  104,
+  105
+ ],
+ "temperature_of_samples": 0.7,
+ "model_digest": "ad815644918f0eaab341c12b67837cc6dd4562342cdaf118f83d5d554cb37226",
+ "ollama": "0.40.21",
+ "sha256": {
+  "amendment5/analyse_a5.py": "60ebc9bf6d8085e8b41274f1a4152142786baa2df78ecc63a687e0bb7c68210f",
+  "amendment5/c4.py": "368b92932405f0ff798c6af4ef638e3c9e48ab721f67231ec8f4c074602d5f62",
+  "amendment5/generate_heldout.py": "b890be9de1ab17cbdb66d4b86c5eeb86ea4ea262e9dbbce7d8d83582fe8d9195",
+  "amendment5/run_a5.py": "3a7d100a95bb160eb0a76d00acf5971e4e08cb5480c4f9e627e8d21732fdf33c",
+  "amendment5/test_c4.py": "72ed1a237a1e9c4a64e00121de055b512dda514bd12e4417cc8fa0f9ce196dea",
+  "amendment7/analyse_a7.py": "21dfa5035a1deb74612f9e71508aa7c1a40b524244941dca7e12e06e6580cfd9",
+  "amendment7/generate_a7.py": "5cfba2c99f3553fc04d3ff0f2514ecb0e9b1bbd3f8857671031622c1cfe111bf",
+  "amendment7/recount_a7.py": "f93c0a4a9fbf747a983e8618bfddf385c04ad9a3eb49fa413bb57296927c4bba",
+  "amendment7/run_a7.py": "d59c57a41ab661b02d1ca644ce10a2a6bdc192e5d9a9e0b7e2af732f50e9efa7",
+  "amendment7/select_a7.py": "237a7f718bd08191d55013bc360551ea51d6175beb7c0e974b671b08c6d72c6e",
+  "amendment7/settle.py": "d30594cf08b86023338e89c119d3c1a2494d0fdbb3ad207f00ca509cc2957344",
+  "amendment7/test_a7.py": "0b43544327e61a5dfe5af18d2eeb221aba6ef47ce1280eb568f7ee246c4516c7",
+  "amendment8/analyse_a8.py": "8876c73e6b8f2a4f3f4cb452eb73ee81f451f2a7cdc602dfccf82e51ca945da6",
+  "amendment8/claims.py": "3d669e1ba5e1dcbd85669ab43a0cb73068206874203a4dd36980ce67655b66a5",
+  "amendment8/run_a8.py": "2d72df76ac2a4037ed542444a6fbeefa2881f25ec6a216130e67fe82a6dfd001",
+  "amendment8/test_a8.py": "dbaf5c848defa4943bb3a04931e53353d2a310183ce29a8f65c387ecd5d4c820",
+  "tsb/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "tsb/controls.py": "a1a256b28678b7885dc0418d4495c15a1be860d0d344e7b5452c1c24953c3a80",
+  "tsb/generate.py": "c0cf3b1028a468a5e8a8d22740eeb5faae007a22a1cf8c9e12e448059f7f3232",
+  "tsb/llm.py": "59dafefa2cccfe2a311e2f734973bd03b0d8f567078ba06c91045606d8a35dc1",
+  "tsb/pipeline.py": "b7d85adefcc35b30d931a66c9f1db95a234b7c2b70c930e805015be380d26e9d"
+ },
+ "finished": "2026-12-24T04:37:00"
+}

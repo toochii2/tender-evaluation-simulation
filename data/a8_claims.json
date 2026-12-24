@@ -1,0 +1,1926 @@
+{
+ "source": {
+  "data/a8_vitaminc_source/dev.jsonl": "544934677f5d133873e6d38f4557f8966f4efa5d3d70874ffe6913f2091b86b5",
+  "data/a8_vitaminc_source/test.jsonl": "7ad1808dbc30c62e0a1427a53022d0dfaff668a1fde3c4b612a2d266edd753ad"
+ },
+ "development_claims": 1000,
+ "setting": {
+  "drop_title": true,
+  "threshold": 0.3,
+  "balanced_accuracy": 0.857,
+  "passes_related": 0.871,
+  "stops_other": 0.843
+ },
+ "pilot": [
+  {
+   "id": "D001",
+   "case_id": "5ec5598ec9e77c000842c815",
+   "page": "Cathay Dragon",
+   "claim": "Cathay Dragon 's fleet had a specific number of aircraft after August 2019 .",
+   "record_true": "The fleet consists of the following aircraft ( as of September 2019 ) : < center >",
+   "record_false": "The fleet consists of the following aircraft ( as of August 2019 ) : < center >",
+   "other": "A Hong Kong newspaper reported that Swire Pacific was in advanced negotiations that would see Cathay Pacific taking over Dragonair ."
+  },
+  {
+   "id": "D002",
+   "case_id": "5eafed81c9e77c0009ce1af8",
+   "page": "Grand Theft Auto-COLON- Vice City",
+   "claim": "The video game Grand Theft Auto : Vice City was the second best-selling PlayStation 2 game .",
+   "record_true": "By March 2008 , the game had sold 17.5 million units worldwide , making it the second best-selling PlayStation 2 game.",
+   "record_false": "By March 2008 , the game had sold 17.5 million units worldwide , making it the best-selling PlayStation 2 game.",
+   "other": "Releases were also planned on GameCube and Xbox , but the former was later cancelled ."
+  },
+  {
+   "id": "D003",
+   "case_id": "5ec7d50ec9e77c0008442dce",
+   "page": "Thales Group",
+   "claim": "Thales Group operates in more than 53 countries .",
+   "record_true": "It is partially state-owned by the French government , and has operations in more than 56 countries .",
+   "record_false": "It is partially state-owned by the French government , and has operations in more than 50 countries .",
+   "other": "The Thales Group is a French electronics , aerospace and defense company delivering information systems and services for the aerospace , defence , transportation and security markets ."
+  },
+  {
+   "id": "D004",
+   "case_id": "5ec55991c9e77c000842dc92",
+   "page": "John Q.",
+   "claim": "John Q grossed more than $ 400,000,000 in the domestic box office .",
+   "record_true": "It ended up with a total domestic gross of $ 701,026,631.",
+   "record_false": "It ended up with a total domestic gross of $ 71,026,631.",
+   "other": "The woman spins and comes to a stop in front of the first truck which broadsides her car and she dies ( this whole ordeal is interspersed throughout the movie ) ."
+  },
+  {
+   "id": "D005",
+   "case_id": "5ec284fdc9e77c0008416b7a",
+   "page": "Denis Villeneuve",
+   "claim": "Denis Villeneuve is a French Canadian film director .",
+   "record_true": "Denis Villeneuve , ( ; born October 3 , 1967 ) is a French Canadian film director and writer .",
+   "record_false": "Denis Villeneuve , ( ; born October 3 , 1967 ) is a Canadian film director and writer .",
+   "other": "He is a four-time recipient of the Canadian Screen Award ( formerly Genie Award ) for Best Direction , for Maelström in 2001 , Polytechnique in 2009 , '' Polytechnique sweeps Genie Awards '' ."
+  },
+  {
+   "id": "D006",
+   "case_id": "5ee3949bc9e77c0008cd00df",
+   "page": "Kesha",
+   "claim": "By November 2013 , Kesha has sold over 71 million records in the US and more than 134 million worldwide .",
+   "record_true": "As of November 2013 , she has reportedly sold over 71 million records in the United States and over 134 million records worldwide.",
+   "record_false": "As of November 2013 , she has reportedly sold over 59 million records in the United States and 118 million records worldwide.",
+   "other": "Kesha Rose Sebert ( ; born March 1 , 1987 ; formerly stylized as Ke $ ha ) is an American singer , songwriter , rapper , and actress ."
+  },
+  {
+   "id": "D007",
+   "case_id": "5ece9464c9e77c0008467a59",
+   "page": "Dolemite Is My Name",
+   "claim": "`` Dolemite Is My Name '' scored more than 68/100 based on less than 6 reviews .",
+   "record_true": "At Metacritic , another review aggregator , assigned the film a weighted average score of 69 out of 100 based on 5 critics , indicating `` generally favorable reviews '' .",
+   "record_false": "At Metacritic , another review aggregator , assigned the film a weighted average score of 68 out of 100 based on 8 critics , indicating `` generally favorable reviews '' .",
+   "other": "The review aggregator website Rotten Tomatoes reported that 94 % of critics have given the film a positive review based on 18 reviews , with an average rating of 6.94/10 ."
+  },
+  {
+   "id": "D008",
+   "case_id": "5ebe6f2ac9e77c0008407485",
+   "page": "Greggs",
+   "claim": "Greggs ' breakfast meal deal costs more than £2.20 .",
+   "record_true": "The company also offers a 'breakfast meal deal ' where customers can purchase a breakfast roll and hot drink together for £2.25.",
+   "record_false": "The company also offers a 'breakfast meal deal ' where customers can purchase a breakfast roll and hot drink together for £2.10.",
+   "other": "The company also offers a 'breakfast meal deal ' where customers can purchase a breakfast roll and hot drink together for £2."
+  },
+  {
+   "id": "D009",
+   "case_id": "5eb29887c9e77c0008d92db3",
+   "page": "All the Money in the World",
+   "claim": "The film has an approval rating of more than 79.5 % based on less than 90 reviews .",
+   "record_true": "On review aggregator Rotten Tomatoes , the film has an approval rating of 80 % based on 87 reviews , with an average rating of 7/10 .",
+   "record_false": "On review aggregator Rotten Tomatoes , the film has an approval rating of 79 % based on 93 reviews , with an average rating of 7/10 .",
+   "other": "On review aggregator Rotten Tomatoes , the film has an approval rating of 77 % based on 203 reviews , with an average rating of 6.9/10 ."
+  },
+  {
+   "id": "D010",
+   "case_id": "5ee3932ac9e77c0008cc985a",
+   "page": "2020 coronavirus pandemic in the Czech Republic",
+   "claim": "There are more than 50 new cases of COVID-19 in the Czech Republic .",
+   "record_true": "84 new cases , 273 infected in total.",
+   "record_false": "42 new cases , 231 infected in total.",
+   "other": "85 new cases , 383 infected in total ."
+  },
+  {
+   "id": "D011",
+   "case_id": "5ebe6f2cc9e77c0008407710",
+   "page": "The Frozen Ground",
+   "claim": "The Frozen Ground scored 57 % on Rotten Tomatoes based on more than 43 reviews .",
+   "record_true": "It currently holds a 57 % `` rotten '' approval rating on aggregate review site Rotten Tomatoes , based on 44 reviews .",
+   "record_false": "It currently holds a 57 % `` rotten '' approval rating on aggregate review site Rotten Tomatoes , based on 43 reviews .",
+   "other": "It currently holds a rating of 58 % on rottentomatoes based on 43 reviews."
+  },
+  {
+   "id": "D012",
+   "case_id": "5ed7ad03c9e77c00084a743b",
+   "page": "Bhad Bhabie",
+   "claim": "Bhad Bhabie is American .",
+   "record_true": "Danielle Marie Bregoli ( born March 26 , 2003 ) , also known by her stage name Bhad Bhabie ( pronounced `` bad baby '' ) , is an American rapper and Internet personality .",
+   "record_false": "Danielle Marie Bregoli ( born March 26 , 2003 ) , also known by her stage name Bhad Bhabie ( pronounced `` bad baby '' ) , is a British rapper and Internet personality .",
+   "other": "She subsequently signed a record deal with Atlantic Records. Danielle Marie Peskowitz was born March 26 , 2003 in Boynton Beach , Florida ."
+  }
+ ],
+ "claims": [
+  {
+   "id": "V001",
+   "case_id": "5ec284fec9e77c00084172f4",
+   "page": "Jadon Sancho",
+   "claim": "Jadon Sancho was born to British parents and grandparents from Ireland , Scotland , Jamaica and Guyana .",
+   "record_true": "Sancho was born in Camberwell , London to British parents and grandparents from Ireland , Scotland , Jamaica and Guyana .",
+   "record_false": "Sancho was born in Camberwell , London to parents from Trinidad and Tobago .",
+   "other": "Later that month Sancho agreed a new contract with Dortmund."
+  },
+  {
+   "id": "V002",
+   "case_id": "5ebe6f2cc9e77c000840773d",
+   "page": "Aldon Smith",
+   "claim": "Aldon Smith plays for the New York Jets .",
+   "record_true": "Aldon Jacarus Smith ( born September 25 , 1989 ) is an American football outside linebacker/Quarterback for the New York Jets .",
+   "record_false": "Aldon Jacarus Smith ( born September 25 , 1989 ) is an American football outside linebacker who is currently a free agent .",
+   "other": "Aldon Jacarus Smith ( born September 25 , 1989 ) is an American football outside linebacker for the Oakland Raiders of the National Football League ( NFL ) ."
+  },
+  {
+   "id": "V003",
+   "case_id": "5eb29886c9e77c0008d92bfe",
+   "page": "Leona Lewis",
+   "claim": "Lenoa Lewis released `` Collide '' in 2002 .",
+   "record_true": "`` Under the guidance of Cowell and Davis , Lewis released her second UK number-one album Echo and recorded the theme song for the film Avatar in 2009 , while embarking on her first UK arena tour , The Labyrinth , in 2010.In 2002 , Lewis released the non-album single `` '' Collide '' '' , a collaboration with Swedish DJ Avicii , and her first extended play , Hurt : The EP . ''",
+   "record_false": "`` Under the guidance of Cowell and Davis , Lewis released her second UK number-one album Echo and recorded the theme song for the film Avatar in 2009 , while embarking on her first UK arena tour , The Labyrinth , in 2010.In 2011 , Lewis released the non-album single `` '' Collide '' '' , a collaboration with Swedish DJ Avicii , and her first extended play , Hurt : The EP . ''",
+   "other": "She was born and raised in the London Borough of Islington , London , where she attended the BRIT School for Performing Arts and Technology ."
+  },
+  {
+   "id": "V004",
+   "case_id": "5ee39419c9e77c0008ccf7c9",
+   "page": "The Fame",
+   "claim": "Less than 2.995 million units of The Fame have been sold .",
+   "record_true": "It has since been certified ten-times platinum by the British Phonographic Industry ( BPI ) , and has sold 2.99 million copies as of October 2018 .",
+   "record_false": "It has since been certified ten-times platinum by the British Phonographic Industry ( BPI ) , and has sold 3 million copies as of October 2018 .",
+   "other": "The album also topped Billboards Dance/Electronic Albums chart ; it stayed at the number-one spot for 106 non-consecutive weeks ."
+  },
+  {
+   "id": "V005",
+   "case_id": "5ee39419c9e77c0008ccfa4d",
+   "page": "Celebrity Rehab with Dr. Drew",
+   "claim": "More than three Celebrity Rehab patients died .",
+   "record_true": "On August 17 , 2012 , Joey Kovar was found dead in his home in Chicago , Illinois at the age of 29 , making him the fourth Celebrity Rehab patient to die after Mike Starr , Jeff Conaway and Rodney King.",
+   "record_false": "On August 17 , 2012 , Joey Kovar was found dead at the age of 29 , making him the third Celebrity Rehab patient to die , after Mike Starr , Jeff Conaway and Rodney King.",
+   "other": "A multitude of cameras are employed , which film twenty-four hours a day , seven days a week , during the 21-day treatment cycle ."
+  },
+  {
+   "id": "V006",
+   "case_id": "5ec5598dc9e77c000842c493",
+   "page": "London Borough of Barnet",
+   "claim": "London Borough of Barnet has a population of more than 380,000 inhabitants .",
+   "record_true": "It is the largest London borough by population with 384,774 inhabitants and covers an area of , the fourth highest .",
+   "record_false": "It is the second largest London borough by population with 379,700 inhabitants and covers an area of , the fourth highest .",
+   "other": "It is the second largest London borough by population with 331,500 inhabitants and covers an area of ."
+  },
+  {
+   "id": "V007",
+   "case_id": "5ee3949bc9e77c0008cd0084",
+   "page": "Kareem Abdul-Jabbar",
+   "claim": "The name Kareem Abdul-Jabbar means `` the generous one , servant of the Almighty . ”",
+   "record_true": "At age 24 in 1971 , he converted to Islam and became Kareem Abdul-Jabbar , which means “ the generous one , servant of the Almighty . ”",
+   "record_false": "At age 24 in 1971 , he converted to Islam and became Kareem Abdul-Jabbar , which means “ the noble one , servant of the Almighty . ”",
+   "other": "In sharp contrast to what goes on today ( one and done ) , Alcindor did not declare early for the NBA draft ."
+  },
+  {
+   "id": "V008",
+   "case_id": "5ede072ec9e77c00084d278e",
+   "page": "Lusaka",
+   "claim": "Lusaka 's ultra-modern stadium planned for the end of 2013 , sits more than 80,000 people .",
+   "record_true": "There is also an ultra-modern 90,000 seat stadium that is being built by China , which will be completed by the end of 2013.",
+   "record_false": "There is also an ultra-modern 60,000 seat stadium that is being built by China , which will be completed by the end of 2013.",
+   "other": "Primarily due to its high altitude , Lusaka features an humid subtropical climate ( Cwa ) according to Köppen climate classification ."
+  },
+  {
+   "id": "V009",
+   "case_id": "5ee3932ac9e77c0008cc9751",
+   "page": "2020 coronavirus pandemic in Sarawak",
+   "claim": "Sarawak had less than 51 coronavirus cases as of before March 19 , 2020 .",
+   "record_true": "As of 18 March 2020 , there are 50 confirmed cases.",
+   "record_false": "As of 19 March 2020 , there are 51 confirmed cases.",
+   "other": "As of 16 April 2020 , there are 387 confirmed cases."
+  },
+  {
+   "id": "V010",
+   "case_id": "5ea2d97dc9e77c0009cdafb0",
+   "page": "The Heist -LRB-album-RRB-",
+   "claim": "With a good reception from critics , as of March 23 , 2014 , the album , The Heist , sold over 1,375,000 copies in the United States .",
+   "record_true": "As of March 23 2014 , the album has sold 1,378,000 copies in the United States and has received generally positive reviews from critics .",
+   "record_false": "As of March 16 2014 , the album has sold 1,371,458 copies in the United States and has received generally positive reviews from critics .",
+   "other": "``  The first single put out from all of the recordings was `` '' My Oh My '' '' , released on December 21 , 2010 . ''"
+  },
+  {
+   "id": "V011",
+   "case_id": "5ea2d97dc9e77c0009cdaafe",
+   "page": "Sam Mendes",
+   "claim": "Sam Mendes ' show will open at the Theatre Royal Drury Lane in June 2013 .",
+   "record_true": "Retrieved 18 June 2012 set to open at Theatre Royal Drury Lane in June 2013.",
+   "record_false": "Retrieved 18 June 2012 set to open at the London Palladium in June 2013.",
+   "other": "The film , Skyfall was subsequently released on 26 October 2012 , to coincide with the 50th Anniversary of the Bond films ."
+  },
+  {
+   "id": "V012",
+   "case_id": "5ea2d97dc9e77c0009cdb24c",
+   "page": "Piranha 3D",
+   "claim": "An earthquake hits Lake Victoria in the film Piranha 3D .",
+   "record_true": "Fisherman Matt Boyd ( Richard Dreyfuss ) is fishing in Lake Victoria when a small earthquake hits , splitting the lake floor and causing a whirlpool .",
+   "record_false": "Fisherman Matt Boyd ( Richard Dreyfuss ) is fishing in Lake Havasu City , Arizona when a small earthquake hits , splitting the lake floor and causing a whirlpool .",
+   "other": "Novak and Julie find Kendra 's corpse and pull it onto the boat , capturing a lone piranha , which they take to Carl Goodman ( Christopher Lloyd ) , a marine biologist who works as a pet store owner ."
+  },
+  {
+   "id": "V013",
+   "case_id": "5ec55991c9e77c000842da9e",
+   "page": "M. Chinnaswamy Stadium",
+   "claim": "The second highest score was 338 at the M. Chinnaswamy Stadium .",
+   "record_true": "The second and third highest scores were tied at 338 in the India-England match .",
+   "record_false": "The second was 347–2 – Australia v India , the third and fourth highest scores were tied at 338 in the India-England match .",
+   "other": "It has a capacity of 15,000 ."
+  },
+  {
+   "id": "V014",
+   "case_id": "5ebe6f30c9e77c0008408a91",
+   "page": "Poe Dameron",
+   "claim": "It has been said that Poe Dameron and Wedge Antillies ( Denis Lawson ) have similar characterizations .",
+   "record_true": "Isaac and the character have received positive reviews , with Poe being compared to the characterization of Wedge Antillies ( Denis Lawson ) in the original Star Wars film trilogy.",
+   "record_false": "Isaac and the character have received positive reviews , with Poe being compared to the characterization of Han Solo ( Harrison Ford ) in the original Star Wars film trilogy.",
+   "other": "Yavin 4 , the planet on which the Rebel base was located in the 1977 film Star Wars , was established as Poe 's homeworld in the comic series Star Wars : Shattered Empire ( 2015 ) after the Guatemalan-born Isaac learned that the shooting location for Yavin 4 had been Tikal , Guatemala ."
+  },
+  {
+   "id": "V015",
+   "case_id": "5ec7d50bc9e77c0008440dac",
+   "page": "New Super Mario Bros.",
+   "claim": "The New Super Mario Bros. is the first to be part of the main Super Mario Bros series since Super Mario Sunshine 2 in 2002 .",
+   "record_true": "It was the first original side-scrolling platform game starring Mario since Super Mario Land 2 : 6 Golden Cups in 1992 , and the first game to be a part of the main Super Mario Bros series since Super Mario Sunshine 2 in 2002.The game 's plot is similar to those of other side-scrolling Mario games .",
+   "record_false": "It was the first original side-scrolling platform game starring Mario since Super Mario Land 2 : 6 Golden Coins in 1992 , and the first game to be a part of the main Super Mario series since Super Mario Sunshine in 2002.The game 's plot is similar to those of other side-scrolling Mario games .",
+   "other": "In Japan , the game broke the record for the best-selling debut for a Nintendo DSi game ."
+  },
+  {
+   "id": "V016",
+   "case_id": "5ed7ad00c9e77c00084a5f3d",
+   "page": "Jerry Cantrell",
+   "claim": "The band Diamond Lie´s drummer was Sean Kinney .",
+   "record_true": "Retrieved on 7-07-09.In the mid-1980s , Cantrell began a band called Diamond Lie which included drummer Sean Kinney and bassist Mike Starr .",
+   "record_false": "Retrieved on 7-07-09.In the mid-1980s , Cantrell began a band called Diamond Lie which included drummer Bobby Nesbitt and bassist Mike Starr .",
+   "other": "See also : 1a , 1b , 2.Alice in Chains was one of the most successful bands of the 1990s , selling over 20 million records worldwide , and over 14 million records in the US alone ."
+  },
+  {
+   "id": "V017",
+   "case_id": "5ec7d50fc9e77c000844313b",
+   "page": "Gabriel Heinze",
+   "claim": "Heinze played with Argentina less than 75 times .",
+   "record_true": "Heinze has played 71 times for with Argentina , representing the nation at two World Cups and as many Copa América tournaments.",
+   "record_false": "Heinze gained nearly 80 caps with Argentina , representing the nation at two World Cups and as many Copa América tournaments.",
+   "other": "América ] ] , scoring with his head from a Juan Román Riquelme free kick in the semifinals against Mexico , a 3–0 win for the eventual runners-up ."
+  },
+  {
+   "id": "V018",
+   "case_id": "5ec7d50dc9e77c0008441673",
+   "page": "Cook County, Illinois",
+   "claim": "Cook County had voted only once for a Republican candidate in a Presidential election in the last fifty years .",
+   "record_true": "It has voted only once for a Republican candidate in a Presidential election in the last fifty years , when county voters preferred Richard Nixon to George McGovern in 1972 .",
+   "record_false": "It has voted only once for a Republican candidate in a Presidential election in the last forty years , when county voters preferred Richard Nixon to George McGovern in 1972 .",
+   "other": "As of 2018 , the population was 5,180,493 ."
+  },
+  {
+   "id": "V019",
+   "case_id": "5ebe6f31c9e77c0008408d12",
+   "page": "Hakeem Nicks",
+   "claim": "Hakeem Nicks plays for the New Orleans Saints of the National Football League ( NFL ) .",
+   "record_true": "Hakeem Amir Nicks ( born January 14 , 1988 ) is an American football wide receiver for the New Orleans Saints of the National Football League ( NFL ) .",
+   "record_false": "Hakeem Amir Nicks ( born January 14 , 1988 ) is an American football wide receiver with the Cleveland Browns .",
+   "other": "Hakeem Amir Nicks ( born January 14 , 1988 ) is an American football wide receiver for the Baltimore Ravens of the National Football League ."
+  },
+  {
+   "id": "V020",
+   "case_id": "5ee3932cc9e77c0008ccb113",
+   "page": "Travel restrictions related to the 2019–20 coronavirus pandemic",
+   "claim": "Travelers from Austria , Belgium and other countries are not allowed to enter Angola .",
+   "record_true": "Visitors who have travelled through Austria , Belgium , China ( People 's Rep. ) , Denmark , France , Germany , Iran , Italy , Japan , Korea ( Rep. ) , Netherlands , Norway , Spain , Sweden , Switzerland or United Kingdom in the past 14 days are not allowed to enter or transit Angola . * :",
+   "record_false": "Visitors who have travelled through Austria , Belgium , China ( People 's Rep. ) , Denmark , France , Germany , Iran , Italy , Japan , Korea ( Rep. ) , Netherlands , Norway , Spain , Sweden , Switzerland or United Kingdom in the past 14 days are not allowed to enter or transit Armenia . * :",
+   "other": "On March 9 , Israel instituted a blanket 14-day quarantine on all visitors and returning citizens ."
+  },
+  {
+   "id": "V021",
+   "case_id": "5ea2d97bc9e77c0009cda6c8",
+   "page": "Trust -LRB-2010 film-RRB-",
+   "claim": "In Trust , Liberato 's character is 15 years old .",
+   "record_true": "15-year-old Annie ( Liana Liberato ) is living a happy life .",
+   "record_false": "14-year-old Annie ( Liana Liberato ) is living a happy life .",
+   "other": "Annie hears from Brittany about a website in which people are belittling the fact that she was raped and posting photo manipulations of her in pornographic poses , as well as revealing her phone number and address ."
+  },
+  {
+   "id": "V022",
+   "case_id": "5ed7ad01c9e77c00084a6302",
+   "page": "Srimanthudu",
+   "claim": "The film Srimanthudu had a budget of less than 1,000 million .",
+   "record_true": "It opened to positive critical reception and was a commercial success , grossing nearly 2.0 billion globally on a budget of 500millionn and becoming the second highest grossing Telugu film of all time .",
+   "record_false": "It opened to positive critical reception and was a commercial success , grossing nearly 2.0 billion globally on a budget of 400700 million and becoming the third highest grossing Telugu film of all time .",
+   "other": "Nevertheless , the village head Narayana Rao hopes that the standard of living will soon improve along with the general condition of the village ."
+  },
+  {
+   "id": "V023",
+   "case_id": "5ebe6f30c9e77c0008408390",
+   "page": "What Women Want",
+   "claim": "In What Women Want , Carl wanted to prove himself to Darcy and Dan .",
+   "record_true": "Needing to prove himself to Darcy and Dan , Carl attempts to think of copy for a series of feminine products that Darcy distributed at the day 's staff meeting .",
+   "record_false": "Needing to prove himself to Darcy and Dan , Nick attempts to think of copy for a series of feminine products that Darcy distributed at the day 's staff meeting .",
+   "other": "What Women Want is a 2000 American romantic fantasy comedy film written by Josh Goldsmith , Cathy Yuspa , and Diane Drake , directed by Nancy Meyers , and starring Mel Gibson , Helen Hunt , and Sarah Paulson ."
+  },
+  {
+   "id": "V024",
+   "case_id": "5ee3949bc9e77c0008cd0180",
+   "page": "Inside Llewyn Davis",
+   "claim": "On Metacritic , Inside Llewyn Davis´s score is 92 based on over 45 reviews .",
+   "record_true": "On Metacritic , which assigns a normalized rating out of 100 based on reviews from critics , the film has a score of 92 ( indicating `` universal acclaim '' ) based on 46 reviews .",
+   "record_false": "On Metacritic , which assigns a normalized rating out of 100 based on reviews from critics , the film has a score of 94 ( indicating `` universal acclaim '' ) based on 30 reviews .",
+   "other": "In New York , he pays $ 148 in back dues to rejoin the merchant marine union , and visits his ailing father ."
+  },
+  {
+   "id": "V025",
+   "case_id": "5ee39419c9e77c0008ccfc6b",
+   "page": "Henry III of England",
+   "claim": "Henry III of England was born before 1210 .",
+   "record_true": "Henry III ( 1 October 1207 – 16 November 1272 ) , also known as Henry of Winchester , was King of England , Lord of Ireland and Duke of Aquitaine from 1216 until his death .",
+   "record_false": "Henry III ( 18 October 1216 – 16 November 1272 ) , also known as Henry of Winchester , was King of England , Lord of Ireland and Duke of Aquitaine from 1216 until his death .",
+   "other": "Katherine ( b . 25 November 1253 – d. 3 May 1257 ) Henry had no known illegitimate children."
+  },
+  {
+   "id": "V026",
+   "case_id": "5ec7d50bc9e77c0008440d71",
+   "page": "SurveyMonkey",
+   "claim": "SurveyMonkey was named to the Fortune Unicorn List .",
+   "record_true": "The company was named to the Fortune Unicorn List in 2015 .",
+   "record_false": "The company was named to the Forbes Unicorn List in 2015 .",
+   "other": "The company 's offices are located in Menlo Park , California and Portland , Oregon ."
+  },
+  {
+   "id": "V027",
+   "case_id": "5ed7ad03c9e77c00084a79f3",
+   "page": "Ford C-Max",
+   "claim": "More than 17,000 units of Ford C-Max have been sold in North America and over 16,250 of those have been delivered to the US .",
+   "record_true": "over 17,000 units have been sold in North America consisting of 16,658 units delivered in the U.S. and 363 units in Canada .",
+   "record_false": "a total of 16,377 units have been sold in North America consisting of 16,014 units delivered in the U.S. and 363 units in Canada .",
+   "other": "The 2013-2014 Fusion/C-Max Energi has a combined electric/hybrid fuel economy of 51 MPG-e , 55 MPG-e in city and 46 MPG-e in highway ."
+  },
+  {
+   "id": "V028",
+   "case_id": "5ec55991c9e77c000842dffc",
+   "page": "Toy Story 4",
+   "claim": "Before November 12 , 2019 , Toy Story 4 had made over $ 1 billion worldwide .",
+   "record_true": "As of November 11 , 2019 , Toy Story 4 has grossed in the United States and Canada , and $ 639.2 million in other territories , for a worldwide total of $ 1.073 billion .",
+   "record_false": "As of November 12 , 2019 , Toy Story 4 has grossed in the United States and Canada , and $ 639.2 million in other territories , for a worldwide total of $ 1.073 billion .",
+   "other": "They are joined by Forky , a spork that has been made into a toy , and embark on a road trip adventure ."
+  },
+  {
+   "id": "V029",
+   "case_id": "5ed4de07c9e77c000848a2ff",
+   "page": "Super Bowl IX",
+   "claim": "Franco Harris ran for a Super Bowl record less than 154 yards in the Super Bowl IX .",
+   "record_true": "Steelers running back Franco Harris , ran for a Super Bowl record 152 yards and a touchdown , but his great effort was n't enough for his team to pull it off..",
+   "record_false": "Steelers running back Franco Harris , who ran for a Super Bowl record 158 yards ( more than the entire Minnesota offense ) and a touchdown , was named the Super Bowl 's Most Valuable Player.",
+   "other": "The Vikings were limited to 20 passing yards , 0 rushing yards , and one first down ."
+  },
+  {
+   "id": "V030",
+   "case_id": "5ec284fcc9e77c0008415942",
+   "page": "Blue Sky Studios",
+   "claim": "The Walt Disney Company ’ s acquisition of Blue Sky Studios concluded after 19 March 2019 .",
+   "record_true": "Blue Sky was acquired by The Walt Disney Company as part of their 2019 acquisition of 21st Century Fox , which concluded on March 20 , 2019.",
+   "record_false": "Blue Sky was acquired by The Walt Disney Company as part of their 2019 acquisition of 21st Century Fox , which concluded on March 19 , 2019.",
+   "other": "Prior to its Disney ownership , it was owned by 20th Century Fox 's 20th Century Fox Animation from 1997 to 2019 , until 21st Century Fox 's merger with Disney on March 20 , 2019 ."
+  },
+  {
+   "id": "V031",
+   "case_id": "5ee39419c9e77c0008ccfab3",
+   "page": "Sejong the Great",
+   "claim": "Sejong the Great was born with family name Lee .",
+   "record_true": "Born with family name Lee ( ; ) , given name Do ( ; ) , family origin Jeonju ( ; ) , sobriquet Wonjeong ( ; ) .",
+   "record_false": "Born with family name Yi ( ; ) , given name Do ( ; ) , family origin Jeonju ( ; ) , sobriquet Wonjeong ( ; ) .",
+   "other": "Taejong 's actions provided Sejong with unchallenged political authority during his reign."
+  },
+  {
+   "id": "V032",
+   "case_id": "5ece9461c9e77c0008466393",
+   "page": "Dubbo",
+   "claim": "Dubbo is located at the intersection of the Samuel , Hugo , and Golden highways .",
+   "record_true": "It is the largest population centre in the Orana region , with an estimated population of 40,975 as of 2012 , and serves an estimated catchment of 120,000.It is located at the intersection of the Samuel , Hugo and Golden highways .",
+   "record_false": "It is the largest population centre in the Orana region , with an estimated population of 40,975 as of 2012 , and serves an estimated catchment of 120,000.It is located at the intersection of the Mitchell , Newell and Golden highways .",
+   "other": "Two teams compete in the Group 11 Rugby League – the Dubbo CYMS and Dubbo Macquarie Raiders ."
+  },
+  {
+   "id": "V033",
+   "case_id": "5ee3949bc9e77c0008ccff69",
+   "page": "Freddie Highmore",
+   "claim": "Two Brothers premiered in 2004 .",
+   "record_true": "Highmore has acted alongside members of his family in two separate films ; his brother Bertie played his brother in Women Talking Dirty , and his father Edward played his father in Hallmark Entertainment 's television film Jack and the Beanstalk : The Real Story ( 2001 ) .In 2004 , Highmore returned to the big screen for the family adventure film Two Brothers , directed by Jean-Jacques Annaud .",
+   "record_false": "Highmore has acted alongside members of his family in two separate films ; his brother Bertie played his brother in Women Talking Dirty , and his father Edward played his father in Hallmark Entertainment 's television film Jack and the Beanstalk : The Real Story ( 2001 ) .In 2003 , Highmore returned to the big screen for the family adventure film Two Brothers , directed by Jean-Jacques Annaud .",
+   "other": "He has since starred in the films Finding Neverland ( 2004 ) , Five Children and It ( 2004 ) , Charlie and the Chocolate Factory ( 2005 ) , Arthur and the Invisibles ( 2006 ) , August Rush ( 2007 ) , The Spiderwick Chronicles ( 2008 ) , [ `` Toast '' ] and The Art of Getting By ( 2011 ) ."
+  },
+  {
+   "id": "V034",
+   "case_id": "5ea2d97dc9e77c0009cda930",
+   "page": "Koine Greek",
+   "claim": "The New Testament was originally written in Greek .",
+   "record_true": "Sirach , for instance , has not been found in Hebrew ; * the New Testament , compiled originally in Greek.",
+   "record_false": "Sirach , for instance , has not been found in Hebrew ; * the Greek New Testament , compiled originally in Greek.",
+   "other": "But when Koine Greek became a language of literature by the first century B.C . some people distinguished it into two forms : written ( Greek ) as the literary post-classical form ( which should never be confused with Atticism ) , and vernacular as the day to day spoken form ."
+  },
+  {
+   "id": "V035",
+   "case_id": "5ea2d97dc9e77c0009cdad75",
+   "page": "Porco Rosso",
+   "claim": "Porco Rosso 's main scene was shot at Stiniva Beach , on the island of Vis .",
+   "record_true": "The scenes and the map in the film suggest the town depicted is Rijeka ( also known as Fiume ) , while the main setting is based off of Stiniva Beach , on the island of Vis .",
+   "record_false": "The scenes and the map in the film suggest the town depicted is Rijeka ( formerly Fiume ) , while the main setting is based off of Navagio Beach , also known as Smuggler 's Cove .",
+   "other": "In France , where it released in 1995 , the film sold 167,793 tickets , equivalent to at an average 1995 ticket price ."
+  },
+  {
+   "id": "V036",
+   "case_id": "5ec284fbc9e77c00084157c9",
+   "page": "Heathens -LRB-song-RRB-",
+   "claim": "The song Heathens has under 6.75 million likes .",
+   "record_true": "It also has over 6.7 million likes and is the second video by Twenty One Pilots to pass 5 million likes .",
+   "record_false": "It also has over 6.8 million likes and is the second video by Twenty One Pilots to pass 5 million likes .",
+   "other": "It also has over 7.7 million likes and is the second video by Twenty One Pilots to pass this amount ."
+  },
+  {
+   "id": "V037",
+   "case_id": "5eafed7ec9e77c0009ce0cab",
+   "page": "Last Kiss",
+   "claim": "The difference in the records time is 11 seconds .",
+   "record_true": "The Le Cam # 722-A disc is noted as 2m 14s , while both the Tamara Records # 761 release , and the Josie Records # 923 platter has a time of 2m 25s , an 11-second difference .",
+   "record_false": "The Le Cam # 722-A disc is noted as 2m 14s , while both the Tamara Records # 761 release , and the Josie Records # 923 platter has a time of 2m 25s , a 9-second difference .",
+   "other": "`` Cochran finished the song , which he titled `` '' Last Kiss '' '' , and dedicated it to Clark , who was reportedly a friend of Cochran 's girlfriend.  ''"
+  },
+  {
+   "id": "V038",
+   "case_id": "5ebe6f2fc9e77c0008407da2",
+   "page": "Warner Records",
+   "claim": "The Warner Records deal had the group 's value at less than US $ 90 billion .",
+   "record_true": "The deal set the group 's value at around US $ 2.6 billion , payable in cash and other considerations , and it included an option that would allow Time Warner to buy back in if conditions proved favorable .",
+   "record_false": "The deal set the group 's value at around US $ 100,000,000,000 payable in cash and other considerations , and it included an option that would allow Time Warner to buy back in if conditions proved favorable .",
+   "other": "Artists currently signed to Warner Bros. Records include Cher , Kylie Minogue , Kimbra , Goo Goo Dolls , Sheryl Crow , Ciara , Gorillaz , Green Day , Adam Lambert , Bette Midler , Blur , Duran Duran , Fleet Foxes , Jason Derulo , Lily Allen , Tegan and Sara , Linkin Park , Dua Lipa , Bebe Rexha , MATT OX , Muse , Nile Rodgers , Red Hot Chili Peppers , the Black Keys , My Chemical Romance and Regina Spektor."
+  },
+  {
+   "id": "V039",
+   "case_id": "5eb29885c9e77c0008d92649",
+   "page": "Ben McLemore",
+   "claim": "Ben McLemore played for the Memphis Grizzlies .",
+   "record_true": "born February 11 , 1993 ) is an American professional basketball player who last played for the Memphis Grizzlies of the National Basketball Association ( NBA ) .",
+   "record_false": "born February 11 , 1993 ) is an American professional basketball player who last played for the Sacramento Kings of the National Basketball Association ( NBA ) .",
+   "other": "born February 11 , 1993 ) is an American professional basketball player who plays for the Toronto Raptors of the National Basketball Association ( NBA ) ."
+  },
+  {
+   "id": "V040",
+   "case_id": "5ec284fec9e77c00084176b2",
+   "page": "Sarfarosh",
+   "claim": "Sarfarosh was panned and and failed commercially .",
+   "record_true": "The film was neither critically praised and nor commercially successful at the box office .",
+   "record_false": "The film was both critically praised and commercially successful at the box office .",
+   "other": "Sarfarosh grossed 80 Crore in India and was declared `` Blockbuster '' ."
+  },
+  {
+   "id": "V041",
+   "case_id": "5eb29888c9e77c0008d93a8b",
+   "page": "Bharat Ane Nenu",
+   "claim": "Bharat Ane Nenu earned less than 430 crores in its full theatrical run .",
+   "record_true": "It grossed around 400crores in its full theatrical run.",
+   "record_false": "It grossed around 450crores in its full theatrical run.",
+   "other": "It grossed around 231 crores in its full theatrical run."
+  },
+  {
+   "id": "V042",
+   "case_id": "5ee39419c9e77c0008ccf6d6",
+   "page": "Trouble with the Curve",
+   "claim": "Trouble with the Curve has received mixed reviews .",
+   "record_true": "Trouble with the Curve has received mixed reviews .",
+   "record_false": "On review aggregate website Rotten Tomatoes the film has an approval rating of based on 192 reviews , with a rating average of 5.6/10 .",
+   "other": "Filming began in March 2012 with a scheduled release of September 21 , 2012.This is Eastwood 's first acting project since 2008 's Gran Torino and the first film he will star in since In the Line of Fire not to have him as director."
+  },
+  {
+   "id": "V043",
+   "case_id": "5ec7d50dc9e77c0008441d61",
+   "page": "Happy Death Day",
+   "claim": "In Happy Death Day , John Tombs is a serial killer .",
+   "record_true": "Tree catches a local news report on John Tombs , a serial killer who is being held in the hospital on her campus .",
+   "record_false": "Tree catches a local news report on Joseph Tombs , a serial killer who is being held in the hospital on her campus .",
+   "other": ", Happy Death Day has grossed $ 55.4 million in the United States and Canada , and $ 43.5 million in other territories , for a worldwide total of $ 99 million , against a production budget of $ 4.8 million ."
+  },
+  {
+   "id": "V044",
+   "case_id": "5ec7d50ec9e77c0008442dab",
+   "page": "Crazy in Love",
+   "claim": "Crazy in Love was released before May 15 , 2003 .",
+   "record_true": "It was released as the album 's lead single on May 14 , 2003 through Columbia Records and Music World Entertainment .",
+   "record_false": "It was released as the album 's lead single on May 18 , 2003 through Columbia Records and Music World Entertainment .",
+   "other": "The video ends with Beyoncé and her dancers wearing vibrant Versace dresses in front of a large fan ."
+  },
+  {
+   "id": "V045",
+   "case_id": "5ece9462c9e77c0008466542",
+   "page": "Leslie Grace",
+   "claim": "Leslie Grace was born ton January 7 , 1995 .",
+   "record_true": "Leslie Grace was born to Dominican parents on January 7 , 1995 in The Bronx , a borough of New York City .",
+   "record_false": "Leslie Grace Martínez was born to Dominican parents on January 7 , 1995 in The Bronx , a borough of New York City .",
+   "other": "Leslie Grace Martínez ( born January 7 , 1995 ) , known professionally as Leslie Grace , is an American singer and songwriter."
+  },
+  {
+   "id": "V046",
+   "case_id": "5ec55991c9e77c000842d94f",
+   "page": "Demaryius Thomas",
+   "claim": "Demaryius Thomas was traded to the New York Jets in exchange for a 6th round pick .",
+   "record_true": "On September 10 , 2019 , Thomas was traded to the New York Jets in exchange for a 6th Round pick in the 2021 NFL Draft.",
+   "record_false": "On September 10 , 2019 , Thomas was traded to the New York Jets in exchange for a 7th Round pick in the 2021 NFL Draft.",
+   "other": "Thomas was drafted by the Denver Broncos in the first round of the 2010 NFL Draft."
+  },
+  {
+   "id": "V047",
+   "case_id": "5ea2d97dc9e77c0009cda879",
+   "page": "Razorlight",
+   "claim": "David Mulcahy is the drummer for Razorlight .",
+   "record_true": "Along with Borrell , the band currently consists of drummer David Mulcahy , bass player Freddie Stitz and lead guitarist Gus Robertson.",
+   "record_false": "Along with Borrell , the band currently consists of drummer David 'Skully ' Sullivan Kaplan , bass player Freddie Stitz and lead guitarist Gus Robertson.",
+   "other": "`` They are primarily known in their home countries , having topped the charts with the 2006 single `` '' America '' '' and its parent self-titled album , their second . ''"
+  },
+  {
+   "id": "V048",
+   "case_id": "5eafed7ec9e77c0009ce0f14",
+   "page": "Just Dance 2",
+   "claim": "Critics reviewed the game as `` average '' .",
+   "record_true": "``  The game received `` '' average '' '' reviews , according to video game review score aggregator Metacritic . ''",
+   "record_false": "``  The game received `` '' Great '' '' reviews , according to video game review score aggregator Metacritic . ''",
+   "other": "The game was released exclusively for Wii on 12 October 2010 in North America and in Australia and Europe on October 14 , 2010 , as a sequel to Just Dance ."
+  },
+  {
+   "id": "V049",
+   "case_id": "5ec7d50cc9e77c0008441353",
+   "page": "Mobile Suit Gundam 00",
+   "claim": "Mobile Suit Gundam 00 is the seventh installment of the Gundam franchise .",
+   "record_true": "is the seventh incarnation of Sunrise 's long-running Gundam franchise consisting of two seasons.  It is directed by Seiji Mizushima and written by Yōsuke Kuroda , and features character designs by Yun Kōga .",
+   "record_false": "is the eleventh incarnation of Sunrise 's long-running Gundam franchise consisting of two seasons.  It is directed by Seiji Mizushima and written by Yōsuke Kuroda , and features character designs by Yun Kōga .",
+   "other": "This will also include the previously unreleased Mobile Suit Gundam 00 Special EditionThe English version ( U.S. version ) of Mobile Suit Gundam 00 premiered in the Philippines on November 20 , 2010 on Cartoon Network Philippines and airs weekend nights as part of its Toonami block ."
+  },
+  {
+   "id": "V050",
+   "case_id": "5ea2d97dc9e77c0009cdaf4a",
+   "page": "Composite number",
+   "claim": "There are 105 composite numbers .",
+   "record_true": "The first 105 composite numbers are:4 , 6 , 8 , 9 , 10 , 12 , 14 , 15 , 16 , 18 , 20 , 21 , 22 , 24 , 25 , 26 , 27 , 28 , 30 , 32 , 33 , 34 , 35 , 36 , 38 , 39 , 40 , 42 , 44 , 45 , 46 , 48 , 49 , 50 , 51 , 52 , 54 , 55 , 56 , 57 , 58 , 60 , 62 , 63 , 64 , 65 , 66 , 68 , 69 , 70 , 72 , 74 , 75 , 76 , 77 , 78 , 80 , 81 , 82 , 84 , 85 , 86 , 87 , 88 , 90 , 91 , 92 , 93 , 94 , 95 , 96 , 98 , 99 , 100 , 102 , 104 , 105 , 106 , 108 , 110 , 111 , 112 , 114 , 115 , 116 , 117 , 118 , 119 , 120 , 121 , 122 , 123 , 124 , 125 , 126 , 128 , 129 , 130 , 132 , 133 , 134 , 135 , 136 , 138 , 140.Every composite number can be written as the product of two or more ( not necessarily distinct ) primes ; furthermore , this representation is unique up to the order of the factors .",
+   "record_false": "The first 114 composite numbers are:4 , 6 , 8 , 9 , 10 , 12 , 14 , 15 , 16 , 18 , 20 , 21 , 22 , 24 , 25 , 26 , 27 , 28 , 30 , 32 , 33 , 34 , 35 , 36 , 38 , 39 , 40 , 42 , 44 , 45 , 46 , 48 , 49 , 50 , 51 , 52 , 54 , 55 , 56 , 57 , 58 , 60 , 62 , 63 , 64 , 65 , 66 , 68 , 69 , 70 , 72 , 74 , 75 , 76 , 77 , 78 , 80 , 81 , 82 , 84 , 85 , 86 , 87 , 88 , 90 , 91 , 92 , 93 , 94 , 95 , 96 , 98 , 99 , 100 , 102 , 104 , 105 , 106 , 108 , 110 , 111 , 112 , 114 , 115 , 116 , 117 , 118 , 119 , 120 , 121 , 122 , 123 , 124 , 125 , 126 , 128 , 129 , 130 , 132 , 133 , 134 , 135 , 136 , 138 , 140 , 141 , 142 , 143 , 144 , 145 , 146 , 147 , 148 , 150.Every composite number can be written as the product of two or more ( not necessarily distinct ) primes ; furthermore , this representation is unique up to the order of the factors .",
+   "other": "The composite numbers up to 150 are:1 , 4 , 6 , 8 , 9 , 10 , 12 , 14 , 15 , 16 , 18 , 20 , 21 , 22 , 24 , 25 , 26 , 27 , 28 , 30 , 32 , 33 , 34 , 35 , 36 , 38 , 39 , 40 , 42 , 44 , 45 , 46 , 48 , 49 , 50 , 51 , 52 , 54 , 55 , 56 , 57 , 58 , 60 , 62 , 63 , 64 , 65 , 66 , 68 , 69 , 70 , 72 , 74 , 75 , 76 , 77 , 78 , 80 , 81 , 82 , 84 , 85 , 86 , 87 , 88 , 90 , 91 , 92 , 93 , 94 , 95 , 96 , 98 , 99 , 100 , 102 , 104 , 105 , 106 , 108 , 110 , 111 , 112 , 114 , 115 , 116 , 117 , 118 , 119 , 120 , 121 , 122 , 123 , 124 , 125 , 126 , 128 , 129 , 130 , 132 , 133 , 134 , 135 , 136 , 138 , 140 , 141 , 142 , 143 , 144 , 145 , 146 , 147 , 148 , 150 ."
+  },
+  {
+   "id": "V051",
+   "case_id": "5ec7d50ec9e77c0008442e19",
+   "page": "Kaabil",
+   "claim": "Kaabil grossed more than ₹29.5 crores in China .",
+   "record_true": "After eight days of china release , the film collected ₹30.6 crore ( US $ 4.41 million ) .",
+   "record_false": "After one week of china release , the film collected ₹28.4 crore ( US $ 4.09 million ) .",
+   "other": "One night on their way back home after dining at a restaurant , they are interrupted by Amit Shellar ( Rohit Roy ) , a local goon and younger brother of Madhavrao Shellar ( Ronit Roy ) - a well known politician and his friend Wasim ."
+  },
+  {
+   "id": "V052",
+   "case_id": "5ed4de03c9e77c0008489373",
+   "page": "Way of the Dragon",
+   "claim": "The film Way of the Dragon Hong Kong release was after September 1 , 1972 .",
+   "record_true": "Way of the Dragon was released in Hong Kong on 30 December 1972.",
+   "record_false": "Way of the Dragon was released in Hong Kong on 1 June 1972.",
+   "other": "Rotten Tomatoes reported an 86 per cent favourable audience response , commenting of Lee 's work there that it shows “ a surprising change of pace from his usual hard-hitting action fare because it favors humor as much as it does kung-fu ” ."
+  },
+  {
+   "id": "V053",
+   "case_id": "5ee39419c9e77c0008ccf9b4",
+   "page": "Lorelai Gilmore",
+   "claim": "The character Lorelai Gilmore 's daughter , Rory , was born after 1983 .",
+   "record_true": "After her daughter , Rory , was born on October 8 , 1984 , Lorelai briefly lived with her parents then ran away to Stars Hollow , a small town in rural Connecticut , to find her own life .",
+   "record_false": "After her daughter , Rory , was born on October 8 , 1981 , Lorelai briefly lived with her parents then ran away to Stars Hollow , a small town in rural Connecticut , to find her own life .",
+   "other": "Although Christopher is the man Lorelai wants to want , she can not help the fact that she still loves Luke."
+  },
+  {
+   "id": "V054",
+   "case_id": "5ed7acffc9e77c00084a5924",
+   "page": "Jeremy Lamb",
+   "claim": "Jeremy Lamb has 2 older siblings .",
+   "record_true": "He is the son of Rolando and Angela Lamb and is the third of four siblings .",
+   "record_false": "He is the son of Rolando and Angela Lamb and is the second of four siblings .",
+   "other": "On June 24 , 2015 , Lamb was traded to the Charlotte Hornets."
+  },
+  {
+   "id": "V055",
+   "case_id": "5ece9464c9e77c00084679ab",
+   "page": "The Roots",
+   "claim": "9th Wonder and Salaam Remi were co-producers of the album End Game .",
+   "record_true": "It was also announced that 9th Wonder and Salaam Remi would be co-producing the Roots ' upcoming album , End Game , due out in 2017.",
+   "record_false": "It was also announced that 9th Wonder and Salaam Remi would be executive producing the Roots ' upcoming album , End Game , due out in 2017.",
+   "other": "``   '' On April 7 , they released their first single from & Then You Shoot Your Cousin , `` When The People Cheer '' ."
+  },
+  {
+   "id": "V056",
+   "case_id": "5ec7d50ec9e77c0008442e6f",
+   "page": "Indian 2000-rupee note",
+   "claim": "The Indian ₹2000 rupee note is the highest currency note printed by RBI since the 1,000 rupee note .",
+   "record_true": "The Indian ₹2000 rupee note is the highest currency note printed by RBI that is in active circulation , ever since the 1,000 rupee note was demonetised in January 1978 .",
+   "record_false": "The Indian ₹2000 rupee note is the highest currency note printed by RBI that is in active circulation , ever since the 10,000 rupee note was demonetised in January 1978 .",
+   "other": "The reverse side features a motif of the Mangalyaan , representing India 's first interplanetary space mission , and"
+  },
+  {
+   "id": "V057",
+   "case_id": "5eb29889c9e77c0008d94485",
+   "page": "Gloria Bell",
+   "claim": "Gloria Bell had over 115 reviews and an approval rating under 93 % .",
+   "record_true": "On review aggregator Rotten Tomatoes , the film holds an approval rating of 91 % based on 127 reviews , with an average rating of 7.64/10 .",
+   "record_false": "On review aggregator Rotten Tomatoes , the film holds an approval rating of 94 % based on 102 reviews , with an average rating of 7.64/10 .",
+   "other": "As of March 29 , 2019 , Gloria Bell has grossed $ 3.4 million in the United States and Canada , and $ 0.3 million in other territories , for a worldwide total of $ 3.7 million ."
+  },
+  {
+   "id": "V058",
+   "case_id": "5ebe6f32c9e77c0008409934",
+   "page": "Connor Franta",
+   "claim": "Connor Franta 's Coming Out has more than 11 million views and more than 900,00 likes .",
+   "record_true": "This six-minute long video , titled `` Coming Out '' , has over 11 million views and over 949 thousand likes , being the second most viewed video on Franta 's channel as of November 2 , 2016.",
+   "record_false": "This six-minute long video , titled `` Coming Out '' , has over 10 million views and over 890 thousand likes , being the second most viewed video on Franta 's channel as of January 17 , 2016.",
+   "other": "Connor Franta was born in Wisconsin , to Peter and Cheryl Franta , a physician and homemaker , respectively ."
+  },
+  {
+   "id": "V059",
+   "case_id": "5ed4de07c9e77c000848a259",
+   "page": "Andrea Casiraghi",
+   "claim": "Santo Domingo 's son was named Sacha .",
+   "record_true": "Santo Domingo gave birth to a baby boy , Sacha , on 21 March 2013 .",
+   "record_false": "Santo Domingo gave birth to a baby boy , whose name is yet to be announced , on 21 March 2013 .",
+   "other": "Growing up mostly in France , Casiraghi earned his international baccalaureate from the International School of Paris in December 2002 ."
+  },
+  {
+   "id": "V060",
+   "case_id": "5ee3949bc9e77c0008ccfff7",
+   "page": "An Education",
+   "claim": "The double is was a grammatical error popular in the 1970s and 1980s .",
+   "record_true": "There are several other anachronisms , such as a police two-tone horn at a time when bells were still used , the skirt lengths and hairstyles of the schoolgirls , the fact that St John 's Smith Square was not opened as a concert hall until 1969 , the appearance of a 1975 Pentax K-Series camera , and at one point Jenny uses the `` double is '' , a grammatical error which caught on only in the 1970s and 1980s.",
+   "record_false": "There are several other anachronisms , such as a police two-tone horn at a time when bells were still used , the skirt lengths and hairstyles of the schoolgirls , the fact that St John 's Smith Square was not opened as a concert hall until 1969 , the appearance of a 1975 Pentax K-Series camera , and at one point Jenny uses the `` double is '' , a grammatical error which caught on only in the 1990s.",
+   "other": "Afterward , they go to dinner , where they invite Jenny to an art auction ."
+  },
+  {
+   "id": "V061",
+   "case_id": "5ea2d97dc9e77c0009cda84a",
+   "page": "University of East London",
+   "claim": "The University will have a sports centre in 2011 .",
+   "record_true": "A sports centre is scheduled for construction with a planned opening in 2011 .",
+   "record_false": "The SportsDock , a ï¿½21 million sports and academic centre opened in March 2012 .",
+   "other": "The University of East London ( UEL ) is now a Russell Group public university in the London Borough of Newham , London , England , based at three campuses in Stratford and Docklands , following the opening of University Square Stratford in September 2013 ."
+  },
+  {
+   "id": "V062",
+   "case_id": "5ec284fcc9e77c0008415c6a",
+   "page": "Paul Daley",
+   "claim": "Daley denied having heard the bell .",
+   "record_true": "White also said that when he spoke to Daley after the fight , he claimed did n't hear the bell .",
+   "record_false": "White also said that when he spoke to Daley after the fight , he actually denied hitting Koscheck .",
+   "other": "He won the fight via knockout in the second round."
+  },
+  {
+   "id": "V063",
+   "case_id": "5ed7ad01c9e77c00084a634d",
+   "page": "Damon Harrison",
+   "claim": "Damon Jr. is Damon Harrison 's only son .",
+   "record_true": "Harrison has four children , a son , Damon Jr , and three daughters .",
+   "record_false": "Harrison has four children , a son , Elijah , and three daughters .",
+   "other": "William Damon Harrison ( born November 29 , 1988 ) is an American football defensive tackle for the New York Jets of the National Football League ( NFL ) ."
+  },
+  {
+   "id": "V064",
+   "case_id": "5ee39419c9e77c0008ccf849",
+   "page": "Ed Gein",
+   "claim": "Ed Gein was born on August 27 , 1906 .",
+   "record_true": "He is buried next to his family in the Plainfield Cemetery , in a now-unmarked grave. Ed Gein was born in La Crosse County , Wisconsin , USA , on August 27 , 1906 , the second of two boys of George Philip Gein ( 1873–1940 ) and Augusta Wilhelmine ( née Lehrke ) Gein ( 1878–1945Schechter , p . 59 . ) .",
+   "record_false": "He is buried next to his family in the Plainfield Cemetery , in a now-unmarked grave. Ed Gein was born in La Crosse County , Wisconsin , USA , on August 27 , 1919 , the second of two boys of George Philip Gein ( 1873–1940 ) and Augusta Wilhelmine ( née Lehrke ) Gein ( 1878–1945Schechter , p . 59 . ) .",
+   "other": "Gein served as a model for several book and film characters , most notably such fictional serial killers as Norman Bates ( Psycho ) , Leatherface ( The Texas Chain Saw Massacre ) , The 1990 episode `` The Long Road Home '' of the fantasy horror series `` Friday The 13th [ The Series ] '' is in homage to this movie . ; Buffalo Bill ( The Silence of the Lambs ) and the character Dr. Oliver Thredson from the TV series American Horror Story : Asylum ."
+  },
+  {
+   "id": "V065",
+   "case_id": "5ec284ffc9e77c0008417dcd",
+   "page": "Grandmaster Flash and the Furious Five",
+   "claim": "Grandmaster Flash and the Furious Five was formed after 1978 .",
+   "record_true": "Grandmaster Flash and the Furious Five was an influential American hip hop group formed in the South Bronx of New York City in 1979 .",
+   "record_false": "Grandmaster Flash and the Furious Five was an influential American hip hop group formed in the South Bronx of New York City in 1978 .",
+   "other": "They have influenced many musical acts such as New Order , The Cold Crush Brothers , Run-D.M.C. , Whodini , Public Enemy , Boogie Down Productions , KRS-One , EPMD , Stetsasonic , Doug E. Fresh , Salt-n-Pepa , Ultramagnetic MC 's , DJ Jazzy Jeff & the Fresh Prince , Eminem , Pharoahe Monch , Busta Rhymes , DJ Quik , Beastie Boys , Hieroglyphics , Too Short , Wu-Tang Clan , Digital Underground , Tupac Shakur , N.W.A , Snoop Dogg , Ludacris , Heavy D , and The Roots , among many others ."
+  },
+  {
+   "id": "V066",
+   "case_id": "5eafed80c9e77c0009ce11fe",
+   "page": "Meet the Blacks",
+   "claim": "Averaged on over 4 reviewers , Meet the Backs scored under 50 % .",
+   "record_true": "`` On Metacritic , the film has a score of 26 out of 100 , based on 4 critics , indicating `` '' generally unfavorable reviews '' '' .  ''",
+   "record_false": "`` On Metacritic , the film has a score of 99 out of 100 , based on 4 critics , indicating `` '' generally unfavorable reviews '' '' .  ''",
+   "other": "`` `` ''   The Hollywood Reporter called the film `` '' a wrongheaded , utterly incompetent and nearly laugh-free satire '' '' .  Sense Media called the film `` '' nearly unwatchable [ ... ] crass and forgettable '' '' .  Christy Lemire , writing for Roger Ebert.com , gave the film one out of four stars , saying `` '' every once in a while it seems to be trying , slightly , to make a vague point about racial prejudices and tensions . ''"
+  },
+  {
+   "id": "V067",
+   "case_id": "5ebe6f2dc9e77c000840787c",
+   "page": "Nuclear power by country",
+   "claim": "Over 450 reactors with a net capacity of over 390,000 MWe were operational in the world as of December 2017 .",
+   "record_true": "As of December 2017 451 reactors with a net capacity of 394 054 MWe are operational and 59 reactors with net capacity of 60 460 MWe are under construction , of those 18 reactors with 19 016 MWe in China . {",
+   "record_false": "As of December 2017 448 reactors with a net capacity of 391 721 MWe are operational and 59 reactors with net capacity of 60 460 MWe are under construction , of those 18 reactors with 19 016 MWe in China . {",
+   "other": "Some new countries will be starting their first nuclear power plants including : Vietnam , Turkey , United Arab Emirates , Jordan , Ghana , Morocco and Saudi Arabia ."
+  },
+  {
+   "id": "V068",
+   "case_id": "5ee3932bc9e77c0008cca069",
+   "page": "2020 coronavirus pandemic in Germany",
+   "claim": "Germany has registered less than 116,700 coronavirus cases and less than 2,503 fatalities .",
+   "record_true": "116,662 cases have been reported with 2,499 deaths and approximately 46,300 recoveries .",
+   "record_false": "116,801 cases have been reported with 2,508 deaths and approximately 46,300 recoveries .",
+   "other": "125,452 cases have been reported with 2,871 deaths and approximately 46,300 recoveries ."
+  },
+  {
+   "id": "V069",
+   "case_id": "5ec284fec9e77c00084170a3",
+   "page": "Avril Lavigne discography",
+   "claim": "Avril Lavigne 's second studio album , Under My Skin , sold over 18 million copies worldwide .",
+   "record_true": "In May 2004 , Lavigne released her second studio album , Under My Skin , which debuted at number one in Australia , Mexico , Canada , Japan , the United Kingdom , and the United States , and went on to sell more than 18 million copies worldwide. ``",
+   "record_false": "In May 2004 , Lavigne released her second studio album , Under My Skin , which debuted at number one in Australia , Mexico , Canada , Japan , the United Kingdom , and the United States , and went on to sell more than 10 million copies worldwide. ``",
+   "other": "The album went on to sell more than 12 million copies worldwide. ``"
+  },
+  {
+   "id": "V070",
+   "case_id": "5ea2d97dc9e77c0009cdae27",
+   "page": "What a Girl Wants -LRB-film-RRB-",
+   "claim": "What A Girl Wants flopped at the box office .",
+   "record_true": "With mixed reviews , the film was a box office bomb .",
+   "record_false": "Despite receiving mixed reviews , the film was a box office success .",
+   "other": "Directed by Dennie Gordon , the film is based on the 1955 play The Reluctant Debutante ."
+  },
+  {
+   "id": "V071",
+   "case_id": "5ee39419c9e77c0008ccf8eb",
+   "page": "Selma to Montgomery marches",
+   "claim": "Less than 500 blacks participated in the Selma to Montgomery marches of 1964 .",
+   "record_true": "On July 6 , 1964 , one of the two registration days that month , John Lewis led 1000 black citizens to the courthouse , but County Sheriff Jim Clark arrested them all rather than allowing them to apply to vote .",
+   "record_false": "On July 6 , 1964 , one of the two registration days that month , John Lewis led 50 black citizens to the courthouse , but County Sheriff Jim Clark arrested them all rather than allowing them to apply to vote .",
+   "other": "On March 7 , 1965 , an estimated 525 to 600 civil rights marchers headed southeast out of Selma on U.S. Highway 80 ."
+  },
+  {
+   "id": "V072",
+   "case_id": "5ea2d97bc9e77c0009cda0d6",
+   "page": "AMPA receptor",
+   "claim": "AMPAR consists of three hydroxies and five methyls .",
+   "record_true": "The ? -amino-3-hydroxy-5-methylisoxazole-4- propionic acid AMPA receptor ( AMPAR , also known as quisqualate receptor ) is a non-NMDA-type ionotropic transmembrane receptor for glutamate that mediates fast synaptic transmission in the central nervous system ( CNS ) .",
+   "record_false": "The ? -amino-5-hydroxy-3-methyl-4-isoxazole propionic acid AMPA receptor ( AMPAR , also known as quisqualate receptor ) is a non-NMDA-type ionotropic transmembrane receptor for glutamate that mediates fast synaptic transmission in the central nervous system ( CNS ) .",
+   "other": "AMPARs are composed of four types of subunits , designated as GluR1 ( ) , GluR2 ( ) , GluR3 ( ) , and GluR4 , alternatively called GluRA-D2 ( ) , which combine to form tetramers ."
+  },
+  {
+   "id": "V073",
+   "case_id": "5ed7acfcc9e77c00084a53fd",
+   "page": "Lil Nas X",
+   "claim": "Lil Nas X 's song remained 14 weeks at the top .",
+   "record_true": "At week thirteen at the top , it became the longest-running hip hop song on the chart , as of July 2019 , it has remained there fourteen weeks .",
+   "record_false": "At week thirteen at the top , it became the longest-running hip hop song on the chart , as of July 2019 , it has remained there fifteen weeks , making him the only openly gay artist to do so .",
+   "other": "His teenage years also saw him struggling with his coming out to himself as being gay , he prayed that it was just a phase ."
+  },
+  {
+   "id": "V074",
+   "case_id": "5ed4de09c9e77c000848a988",
+   "page": "Merritt Wever",
+   "claim": "Merritt Wever is engaged to writer Noah Buschel .",
+   "record_true": "Engaged to writer/director Noah Buschel.",
+   "record_false": "Married to writer/director Noah Buschel.",
+   "other": "Siobhán Merritt Wever ( born January 7 , 1980 ) , known professionally as Merritt Wever , is an American actress ."
+  },
+  {
+   "id": "V075",
+   "case_id": "5ed4de07c9e77c000848a287",
+   "page": "Swing bowling",
+   "claim": "Shoaib Akhtar bowls after Aaqib Javed in Swing bowling .",
+   "record_true": "Sarfraz Nawaz and Imran Khan are often credited as the first bowlers to produce reverse swing , and they have been followed by bowlers such as Wasim Akram , Waqar Younis , Irfan Pathan , Aaqib Javed , Shoaib Akhtar , Darren Gough , Andrew Flintoff and Simon Jones.",
+   "record_false": "Sarfraz Nawaz and Imran Khan are often credited as the first bowlers to produce reverse swing , and they have been followed by bowlers such as Wasim Akram , Waqar Younis , Irfan Pathan , Aaqib Javed , Ajit Agarkar , Darren Gough , Andrew Flintoff and Simon Jones.",
+   "other": "When the ball becomes very old—around 40 or more overs old , it can begin to swing towards the polished side rather than the rough side ."
+  },
+  {
+   "id": "V076",
+   "case_id": "5eb29886c9e77c0008d929dc",
+   "page": "Damir Džumhur",
+   "claim": "Damir Džumhur ranks more than 50 wins and more than 46.5 % when compared to the Top 100 players .",
+   "record_true": "It gives him a total record of 51 wins and 62 losses ( 47 % ) versus Top 100 players .",
+   "record_false": "It gives him a total record of 50 wins and 62 losses ( 46 % ) versus Top 100 players .",
+   "other": "It gives him a total record of 36 wins and 48 losses ( 43 % ) versus Top 100 players ."
+  },
+  {
+   "id": "V077",
+   "case_id": "5ee39419c9e77c0008ccfbd0",
+   "page": "The Monster -LRB-song-RRB-",
+   "claim": "Rihanna and Michael Jackson had less than four chart number ones .",
+   "record_true": "The song 's ascent to number one marked Rihanna 's 13th US number one , tying her with Michael Jackson for the third most number ones in the chart 's 55-year history .",
+   "record_false": "The song 's ascent to number one marked Rihanna 's 13th US number one , tying her with Michael Jackson for the fourth most number ones in the chart 's 55-year history .",
+   "other": "For Eminem , he ties P. Diddy and Ludacris for the most Hot 100 number ones among rappers , with five each ."
+  },
+  {
+   "id": "V078",
+   "case_id": "5ed7ad01c9e77c00084a6456",
+   "page": "The Travelers Companies",
+   "claim": "The Travelers Company is based in St. Paul , Minnesota , and Hartford , Connecticut .",
+   "record_true": "Travelers has headquarters in St. Paul , Minnesota and Hartford , Connecticut with significant operations in New York City .",
+   "record_false": "Travelers has headquarters in New York City with significant operations in St. Paul , Minnesota and Hartford , Connecticut .",
+   "other": "It was originally founded to provide travel insurance to railroad travelers at a time when travel was far more risky and dangerous than today , hence the name ."
+  },
+  {
+   "id": "V079",
+   "case_id": "5ec5598cc9e77c000842c0a6",
+   "page": "Liam Gallagher",
+   "claim": "Liam Gallagher went to high school in Didsbury .",
+   "record_true": "He attended St. Bernard 's RC Primary School until age 11 , then The Barlow Roman Catholic High School in Didsbury ; despite common reports that he was expelled at age 16 for fighting , Liam was actually suspended for three months .",
+   "record_false": "He attended St. Bernard 's RC Primary School until age 11 , then The Barlow Roman Catholic High School in Liverpool ; despite common reports that he was expelled at age 16 for fighting , Liam was actually suspended for three months .",
+   "other": "Gallagher is a passionate supporter of football club Manchester City FC.In June 2017 , Gallagher endorsed the Labour Party in the 2017 UK general election ."
+  },
+  {
+   "id": "V080",
+   "case_id": "5ea2d97bc9e77c0009cda654",
+   "page": "Sea of Japan",
+   "claim": "The Sea of Japan borders the South Korea .",
+   "record_true": "It is bordered by Japan , North Korea , Russia and South Korea .",
+   "record_false": "It is bordered by Japan , Republic of Korea , Russia and North Korea .",
+   "other": "The Sea of Japan is a marginal sea of the western Pacific Ocean , between the Asian mainland , the Japanese archipelago and Sakhalin ."
+  },
+  {
+   "id": "V081",
+   "case_id": "5ee3949bc9e77c0008cd0049",
+   "page": "Salman Rushdie",
+   "claim": "Salman Rushdie uses magical realism in his writing .",
+   "record_true": "He combines magical realism with historical fiction ; his work is concerned with the many connections , disruptions , and migrations between Eastern and Western civilizations .",
+   "record_false": "He combines good writing with historical fiction ; his work is concerned with the many connections , disruptions , and migrations between Eastern and Western civilizations .",
+   "other": "In 1983 Rushdie was elected a fellow of the Royal Society of Literature , the UK 's senior literary organisation ."
+  },
+  {
+   "id": "V082",
+   "case_id": "5ec5598fc9e77c000842cd02",
+   "page": "Julia Stiles",
+   "claim": "Julia Stiles is of German descent .",
+   "record_true": "Stiles is of English , Irish , and German descent .",
+   "record_false": "Stiles is of English , Irish , and Italian descent .",
+   "other": "Julia O'Hara Stiles ( born November 7th , 1986 ) is an American actress ."
+  },
+  {
+   "id": "V083",
+   "case_id": "5ed4de06c9e77c0008489eb0",
+   "page": "In My Lifetime, Vol. 1",
+   "claim": "In My Lifetime , Vol . 1 was given a score of 4.5 out of 5 stars by John Bush .",
+   "record_true": "In a retrospective review , Allmusic editor John Bush gave the album four-and-a-half out of five stars and stated `` Though the productions are just a bit flashier and more commercial than on his debut , Jay-Z remained the tough street rapper , and even improved a bit on his flow '' .",
+   "record_false": "In a retrospective review , Allmusic editor John Bush gave the album four-and-a-half out of four stars and stated `` Though the productions are just a bit flashier and more commercial than on his debut , Jay-Z remained the tough street rapper , and even improved a bit on his flow '' .",
+   "other": "The album features guest contributions by Lil ' Kim , Foxy Brown , Babyface , Blackstreet , Teddy Riley , Too $ hort , and Puff ."
+  },
+  {
+   "id": "V084",
+   "case_id": "5eb95739c9e77c0008fa15e7",
+   "page": "Street Kings",
+   "claim": "Street Kings was reviewed by fewer than 152 critics on Rotten Tomatoes .",
+   "record_true": "On Rotten Tomatoes , the film holds a 36 % rating based on 151 reviews and an average rating of 6.8/10 on IMDb .",
+   "record_false": "On Rotten Tomatoes 36 % of 152 reviews of the film are positive with average rating of 5.11/10 .",
+   "other": "The movie as of August 1 , 2008 has made $ 26,418,667 domestically and $ 35,347,445 in foreign box offices totaling $ 62,973,667 in total worldwide sales , making it a financial success."
+  },
+  {
+   "id": "V085",
+   "case_id": "5ee39419c9e77c0008ccfaf4",
+   "page": "Padua",
+   "claim": "Jan Zamoyski is a Padua alumni .",
+   "record_true": "The list of professors and alumni is long and illustrious , containing , among others , the names of Bembo , Sperone Speroni , the anatomist Vesalius , Copernicus , Fallopius , Fabrizio d'Acquapendente , Galileo Galilei , William Harvey , Pietro Pomponazzi , Reginald , later Cardinal Pole , Scaliger , Tasso and Jan Zamoyski .",
+   "record_false": "The list of professors and alumni is long and illustrious , containing , among others , the names of Bembo , Sperone Speroni , the anatomist Vesalius , Copernicus , Fallopius , Fabrizio d'Acquapendente , Galileo Galilei , William Harvey , Pietro Pomponazzi , Reginald , later Cardinal Pole , Scaliger , Tasso and Sobieski .",
+   "other": "One of the main leaders of the Resistenza in the area was the University vice-chancellor Concetto Marchesi ."
+  },
+  {
+   "id": "V086",
+   "case_id": "5ed4de02c9e77c0008489241",
+   "page": "Borehamwood",
+   "claim": "Borehamwood is a town in northern London .",
+   "record_true": "Borehamwood ( —originally spelt Boreham Wood ) , is a town in northern London .",
+   "record_false": "Borehamwood ( —originally spelt Boreham Wood ) , is a town in southern Hertfordshire .",
+   "other": "NatWest , George Wimpey , Barclays , Bradford & Bingley , DVLA , bush and alba and Alstom also have large offices within the town."
+  },
+  {
+   "id": "V087",
+   "case_id": "5ee39418c9e77c0008ccf307",
+   "page": "Joseph Goebbels",
+   "claim": "Harald survived the war .",
+   "record_true": "Harald was the only member of the family to survive the war.",
+   "record_false": "Jeff was the only member of the family to survive the war.",
+   "other": "Goebbels , who aspired to be an author , obtained a Doctor of Philosophy degree from the University of Heidelberg in 1921 ."
+  },
+  {
+   "id": "V088",
+   "case_id": "5ee3932ac9e77c0008cc9cea",
+   "page": "2020 coronavirus pandemic in London",
+   "claim": "London had more than 22,000 cases of coronavirus by 19 April 2020 .",
+   "record_true": "As of 19 April 2020 , London is one of the worst affected regions of England , with 22,352 cases , and 3,906 deaths.",
+   "record_false": "As of 19 April 2020 , London is one of the worst affected regions of England , with 21,654 cases , and 3,906 deaths.",
+   "other": "By 17 March most universities in London had suspended face-to-face learning or were planning to to do so by 23 March , many moving classes online ."
+  },
+  {
+   "id": "V089",
+   "case_id": "5ebe6f2dc9e77c0008407911",
+   "page": "CD Tenerife",
+   "claim": "D Tenerife and Hospitalet played against each other on 2 June 2013 .",
+   "record_true": "On 2 June 2013 the club , led by Álvaro Cervera , returned to the second level after winning the promotion play-off against Hospitalet ( 3–2 on aggregate ) .",
+   "record_false": "On 2 June 2013 the club , led by Álvaro Cervera , returned to the second level after winning the promotion playoff against CE L'Hospitalet ( 3–2 on aggregate ) .",
+   "other": "On 2 June 2013 , Tenerife , led by Álvaro Cervera , promoted to the second level after winning the promotion playoff against CE L'Hospitalet ( 3–2 on aggregate ) ."
+  },
+  {
+   "id": "V090",
+   "case_id": "5ec284ffc9e77c0008417a58",
+   "page": "Dirty Mind",
+   "claim": "The album Dirty Mind was certified gold in 1984 .",
+   "record_true": "Retrieved on 2010-01-01.On June 6 , 1984 , it was certified gold in shipments by the Recording Industry Association of America .",
+   "record_false": "Retrieved on 2010-01-01.On June 6 , 1984 , it was certified platinum in shipments by the Recording Industry Association of America .",
+   "other": "Produced , arranged and composed primarily by Prince , it contains prominently sexual lyrics and incorporates musical elements of funk , dance , new wave and rock music ."
+  },
+  {
+   "id": "V091",
+   "case_id": "5ec5598ec9e77c000842c84a",
+   "page": "Richard Farnsworth",
+   "claim": "Richard Farnsworth was interred at Forest Lawn-Hollywood Hills Cemetery .",
+   "record_true": "He was interred at Forest Lawn-Hollywood Hills Cemetery in Hollywood Hills , Los Angeles , California ] ] in the Columbarium of Purity , N-63294 alongside his wife , Margaret Hill Farnsworth ( 1919-1985 ) .",
+   "record_false": "He is interred at Forest Lawn Memorial Park ( Hollywood Hills ) in Hollywood Hills , Los Angeles , California in the Columbarium of Purity , N-63294 alongside his wife , Margaret Hill Farnsworth ( 1919-1985 ) .",
+   "other": "On October 6 , 2000 Farnsworth committed suicide by shooting himself at his ranch ."
+  },
+  {
+   "id": "V092",
+   "case_id": "5ec5598dc9e77c000842c4e7",
+   "page": "2018–19 Premier League",
+   "claim": "In the 2018-19 Premier League season , Wolverhampton Wanderers took points off every team in the league except Liverpool and Huddersfield Town .",
+   "record_true": "Newly promoted Wolverhampton Wanderers achieved their highest finish since 1980 by finishing seventh , having taken points off every team in the league except Liverpool and Huddersfield Town .",
+   "record_false": "Newly promoted Wolverhampton Wanderers achieved their highest finish since 1980 by finishing seventh , having taken points off every team that finished above them except Liverpool .",
+   "other": "Fixtures for the 2018–19 season were announced on 14 June 2018.Manchester City are the defending champions ."
+  },
+  {
+   "id": "V093",
+   "case_id": "5ebe6f30c9e77c0008408a4d",
+   "page": "Maná",
+   "claim": "Maná earned more than six Latin Grammy Awards and more than four Premios Juventud awards .",
+   "record_true": "They have earned three Grammy Awards , seven Latin Grammy Awards , five MTV Video Music Awards Latin America , five Premios Juventud awards , nine Billboard Latin Music Awards and 13 Premios Lo Nuestro awards .",
+   "record_false": "They have earned three Grammy Awards , five Latin Grammy Awards , five MTV Video Music Awards Latin America , four Premios Juventud awards , nine Billboard Latin Music Awards and 13 Premios Lo Nuestro awards .",
+   "other": "In fact , their name has even become synonymous with `` Rock en Espanol '' and become a part of the collective conscious of the hispanic cultures ."
+  },
+  {
+   "id": "V094",
+   "case_id": "5ec284fec9e77c000841775c",
+   "page": "Brentwood, Essex",
+   "claim": "Brentwood is in Essex County , East of England",
+   "record_true": "Brentwood is a town and the principal settlement of the Borough of Brentwood , in the county of Essex in the East of England .",
+   "record_false": "Brentwood is a town and the principal settlement of the Borough of Brentwood , in the county of Greater London in the SouthEast of England .",
+   "other": "Secondary schools include Brentwood County High School , Brentwood School , Brentwood Ursuline Convent High School ( RC , girls ) , St Martin 's School and Becket Keys Church of England School ."
+  },
+  {
+   "id": "V095",
+   "case_id": "5ec284fcc9e77c0008415c98",
+   "page": "Kroll Inc.",
+   "claim": "There is an office of Kroll Inc. in Loveland .",
+   "record_true": "Kroll is headquartered in New York City , and has offices in Chicago , Philadelphia , Los Angeles , Eden Prairie , Nashville , San Francisco , Dallas , Miami , Loveland and Washington DC as well as Toronto , in Ontario , Canada .",
+   "record_false": "Kroll is headquartered in New York City , and has offices in Chicago , Philadelphia , Los Angeles , Eden Prairie , Nashville , San Francisco , Dallas , Miami , Fort Collins and Washington DC as well as Toronto , in Ontario , Canada .",
+   "other": "The Europe , Middle East and Africa ( EMEA ) region is one of Kroll 's most important ."
+  },
+  {
+   "id": "V096",
+   "case_id": "5eafed80c9e77c0009ce1444",
+   "page": "Marvin Humes",
+   "claim": "Marvin Humes hosts 'Sunday Night Throwback ' on Capital .",
+   "record_true": "He currently hosts his own show on Capital airing Fridays and Saturdays from 7pm to 10pm , the late night session on Monday through to Thursday from 10pm to 1am and Capital 's 'Sunday Night Throwback ' on Sundays from 7pm and 8pm .",
+   "record_false": "He currently hosts his own show on Capital airing Fridays and Saturdays from 7pm to 10pm , the late night session on Monday through to Thursday from 10pm to 1am and Capital 's 'Big Top 40 ' on Sundays from 7pm and 8pm .",
+   "other": "Marvin Richard James Humes ( born 18 March 1985 ) is an English singer , actor , television presenter and radio DJ , best known as a former member of the boyband JLS , the runner-up boyband to Alexandra Burke in the fifth series of The X Factor ."
+  },
+  {
+   "id": "V097",
+   "case_id": "5eb29887c9e77c0008d92e69",
+   "page": "O Kadhal Kanmani",
+   "claim": "Malayalam actor Fahadh Faasil was the first choice for O Kadhal Kanmani 's Mani Ratman .",
+   "record_true": "In early 2014 , Mani Ratnam first approached Malayalam actor Fahadh Faasil for the lead role , who declined the offer.  : //www.filmibeat",
+   "record_false": "In early 2014 , Mani Ratnam first approached Telugu actor Ram Charan , who felt the film would not work for him .",
+   "other": "`` The film was said to be a `` '' reflection of the modern mindset of urban India '' '' , dealing with issues such as marriage and traditional values..The Film has many nude sexy scenes of Dulquar Salmaan and Nithya Menon . ''"
+  },
+  {
+   "id": "V098",
+   "case_id": "5eb29888c9e77c0008d93474",
+   "page": "Google Play Music",
+   "claim": "Google Play Music has a free storage of less than 60,000 files .",
+   "record_true": "In addition to offering music streaming for Internet-connected devices , the Google Play Music mobile apps allow music to be stored and listened to offline.  Google Play Music offers all users storage of up to 50,000 files for free .",
+   "record_false": "In addition to offering music streaming for Internet-connected devices , the Google Play Music mobile apps allow music to be stored and listened to offline.  Google Play Music offers all users storage of up to 100,000 files for free .",
+   "other": "Premium subscriptions are available in the same countries as Standard accounts except Canada ."
+  },
+  {
+   "id": "V099",
+   "case_id": "5ece9462c9e77c0008466cc8",
+   "page": "Andre Johnson",
+   "claim": "Nowadays , Andre Lamont Johnson plays for the Indianapolis Colts .",
+   "record_true": "Andre Lamont Johnson ( born July 11 , 1981 ) is an American football wide receiver for the Indianapolis Colts of the National Football League ( NFL ) .",
+   "record_false": "Andre Lamont Johnson ( born July 11 , 1981 ) is an American football wide receiver who is currently a free agent of the National Football League ( NFL ) .",
+   "other": "He is ninth all-time in NFL career receptions , and 10th all-time in NFL receiving yards ."
+  },
+  {
+   "id": "V100",
+   "case_id": "5ede072fc9e77c00084d34c6",
+   "page": "Rochester, New York",
+   "claim": "Brue Coffee shop is one of the establishments in the community of Rochester , New York .",
+   "record_true": "The `` Brooks Landing '' development along the Genesee River at the former `` rapids '' is bringing new economic development to the community , including an 88-room hotel , office building , of new retail , two restaurants , and Brue Coffee shop .",
+   "record_false": "The `` Brooks Landing '' development along the Genesee River at the former `` rapids '' is bringing new economic development to the community , including an 88-room hotel , office building , of new retail , two restaurants , and Boulder Coffee shop .",
+   "other": "By 1838 , and finally it became known as `` the home of spicy meatball Tony '' Rochester was the largest flour-producing city in the United States ."
+  },
+  {
+   "id": "V101",
+   "case_id": "5ee3932ac9e77c0008cc9bed",
+   "page": "2020 coronavirus pandemic in Finland",
+   "claim": "More than 17 new cases of COVID-19 have been reported in Finland .",
+   "record_true": "On 11 March , 18 new cases have been reported , including 10 in Uusimaa region , three in Pirkanmaa , one in Central Finland , one in Kanta-Häme in Forssa , one in South Karelia and one in Southwest Finland.",
+   "record_false": "On 11 March , 17 new cases have been reported , including 10 in Uusimaa region , three in Pirkanmaa , one in Central Finland , one in Kanta-Häme in Forssa and one in Southwest Finland.",
+   "other": "On 20 March , the government announced a €15 billion support package to aid businesses and individuals suffering from the economic slowdown resulting from the virus ."
+  },
+  {
+   "id": "V102",
+   "case_id": "5ec55990c9e77c000842d5ab",
+   "page": "Vinny Appice",
+   "claim": "Vinny Appice was born before 1958 .",
+   "record_true": "Vincent `` Vinny '' Appice ( born September 13 , 1957 in Brooklyn , New York ) is a rock drummer , best known for his work with the bands Dio and Black Sabbath .",
+   "record_false": "Vincent `` Vinny '' Appice ( born September 13 , 1959 in Brooklyn , New York ) is a rock drummer , best known for his work with the bands Dio and Black Sabbath .",
+   "other": "He is currently involved in Heaven and Hell and 3 Legged Dogg."
+  },
+  {
+   "id": "V103",
+   "case_id": "5ed4de09c9e77c000848a898",
+   "page": "Sam Bradford",
+   "claim": "Sam Bradford signed a more than one-year contract with the Arizona Cardinals .",
+   "record_true": "On March 16 , 2018 , Bradford signed a two-year contract with the Arizona Cardinals worth up to $ 20 million with $ 15 million guaranteed.",
+   "record_false": "On March 16 , 2018 , Bradford signed a one-year contract with the Arizona Cardinals worth up to $ 20 million with $ 15 million guaranteed.",
+   "other": "Samuel Jacob Bradford ( born November 8 , 1987 ) is an American football quarterback for the Minnesota Vikings of the National Football League ( NFL ) ."
+  },
+  {
+   "id": "V104",
+   "case_id": "5ec7d50ec9e77c00084427d6",
+   "page": "Joe Webb",
+   "claim": "Nowadays , Joe Webb plays for the Buffalo Bills .",
+   "record_true": "Joseph Webb III ( born November 14 , 1986 ) is an American football quarterback for the Buffalo Bills of the National Football League ( NFL ) .",
+   "record_false": "Joseph Webb III ( born November 14 , 1986 ) is an American football quarterback who is currently a free agent .",
+   "other": "After having played college football for the UAB Blazers , Webb was drafted by the Minnesota Vikings in the sixth round of the 2010 NFL Draft as a quarterback."
+  },
+  {
+   "id": "V105",
+   "case_id": "5ec7d50ec9e77c0008442869",
+   "page": "Mylo Xyloto",
+   "claim": "In Mylo Xyloto , Xyloto is the most wanted sparker by Major Minus .",
+   "record_true": "He comes across Xyloto , a sparker who is the most wanted by Major Minus .",
+   "record_false": "He comes across Fly , a sparker who is the most wanted by Major Minus .",
+   "other": "Mylo Xyloto is a concept album , according to Martin , `` based on a love story with a happy ending . ''"
+  },
+  {
+   "id": "V106",
+   "case_id": "5ec284fdc9e77c00084169eb",
+   "page": "Suburbicon",
+   "claim": "Suburbicon received a rating of more than 33 % on Rotten Tomatoes , with less than 80 reviews .",
+   "record_true": "On review aggregator Rotten Tomatoes , the film has an approval rating of 34 % based on 70 reviews and an average rating of 5.2/10 .",
+   "record_false": "On review aggregator Rotten Tomatoes , the film has an approval rating of 33 % based on 84 reviews , and an average rating of 5.2/10 .",
+   "other": "The film stars Matt Damon , Julianne Moore , and Oscar Isaac ."
+  },
+  {
+   "id": "V107",
+   "case_id": "5ebe6f32c9e77c000840999f",
+   "page": "Highway of Death",
+   "claim": "The Highway of Death is falsely attributed to Russia in the video game Call of Duty : Modern Warfare .",
+   "record_true": "In the video game Call of Duty : Modern Warfare the Highway of Death is mentioned , but falsely attributed to Russia rather than the United States.",
+   "record_false": "In the video game Call of Duty : Modern Warfare the Highway of Death is referenced , but as a Russia-caused incident within the fictional events of the story 's alternate history and original nation of `` Urzikstan '' , compared to the real-life incident.",
+   "other": "During the United Nations coalition offensive in the Gulf War , retreating Iraqi military personnel and others escaping Kuwait were attacked on Highway 80 by American aircraft and ground forces on the night of February 26–27 , 1991 , resulting in the destruction of hundreds of vehicles and the deaths of many of their occupants ."
+  },
+  {
+   "id": "V108",
+   "case_id": "5ece9464c9e77c000846799d",
+   "page": "Al Jourgensen",
+   "claim": "Al Jourgensen 's full name is Alejandro Ramirez Casas .",
+   "record_true": "Alejandro Ramirez Casas ( born October 9 , 1958 , in Havana , Cuba ; often known as Al Jourgensen ) , is a Cuban-American musician best known as the founder and frontman of the industrial metal band Ministry .",
+   "record_false": "Alain David Jourgensen ( born October 9 , 1958 , in Havana , Cuba ; often known as Al Jourgensen ) , is a Cuban-American musician best known as the founder and frontman of the industrial metal band Ministry .",
+   "other": "Jourgensen also produced music for Reverend Horton Heat , Skinny Puppy , Dessau , Rigor Mortis , and The Blackouts ."
+  },
+  {
+   "id": "V109",
+   "case_id": "5ebbf32bc9e77c0009295596",
+   "page": "Clif Bar",
+   "claim": "Clif Bar is based in Emeryville , California .",
+   "record_true": "The company is based in Emeryville , California , and is privately held .",
+   "record_false": "The company is based in Twin Falls , Idaho , and is privately held .",
+   "other": "The company 's flagship product , CLIF Bar , was created by Gary Erickson and Lisa Thomas ."
+  },
+  {
+   "id": "V110",
+   "case_id": "5ec284fdc9e77c0008416580",
+   "page": "ER -LRB-TV series-RRB-",
+   "claim": "Amblin Entertainment co-produced the ER TV series .",
+   "record_true": "It was produced by Constant c Productions and Amblin Entertainment , in association with Warner Bros. Television .",
+   "record_false": "It was produced by Constant c Productions and Amblin Television , in association with Warner Bros. Television .",
+   "other": "But by 1998 , Seinfeld ended and ER became number one again ."
+  },
+  {
+   "id": "V111",
+   "case_id": "5ec5598ec9e77c000842c82d",
+   "page": "Investment management",
+   "claim": "The US was the largest source of funds under management after 2006 .",
+   "record_true": "The US was by far the largest source of funds under management in 2007 with nearly a half of the world total .",
+   "record_false": "The US was by far the largest source of funds under management in 2005 with 48 % of the world total .",
+   "other": "The theory of portfolio diversification was originated by Markowitz and effective diversification requires management of the correlation between the asset returns and the liability returns , issues internal to the portfolio ( individual holdings volatility ) , and cross-correlations between the returns."
+  },
+  {
+   "id": "V112",
+   "case_id": "5ee39419c9e77c0008ccfa0b",
+   "page": "Hyksos",
+   "claim": "The Pharaos of the 13th Dynasty ruled the Levantine merchants .",
+   "record_true": "The earlier Fourteenth Dynasty had also been Semitic and/or Canaanite , however its pharaohs did not style themselves `` Hyksos '' , and they seem to have been vassals of the 13th Dynasty who oversaw a community of Levantine merchants and shepherds who had been granted land in the Nile Delta .",
+   "record_false": "The earlier Fourteenth Dynasty had also been Semitic and/or Canaanite , however its pharaohs did not style themselves `` Hyksos '' , and they seem to have been vassals of the 13th Dynasty who oversaw a community of Asiatic merchants and shepherds who had been granted land in the Nile Delta .",
+   "other": "Although most Hyksos names seem Semitic , the Hyksos also included Hurrians , who , while speaking an isolated language , were under the rule and influence of Indo-Europeans in their original home in northeast Syria ."
+  },
+  {
+   "id": "V113",
+   "case_id": "5ebe6f30c9e77c00084087b7",
+   "page": "Kansas City Royals",
+   "claim": "The Kansas City Royals are an African baseball team .",
+   "record_true": "The Kansas City Royals are an African professional baseball team based in Kansas City , Missouri .",
+   "record_false": "The Kansas City Royals are an American professional baseball team based in Kansas City , Missouri .",
+   "other": "Since April 10 , 1973 , the Royals have played at Kauffman Stadium , formerly known as Royals Stadium ."
+  },
+  {
+   "id": "V114",
+   "case_id": "5ece9463c9e77c0008467872",
+   "page": "Super Bowl XVIII",
+   "claim": "At the Super Bowl XVIII , Brown was a key contributor in two games .",
+   "record_true": "Brown also was a key contributor in both games , recording a combined total of 11 receptions for 308 yards and a touchdown.",
+   "record_false": "Brown also was a key contributor in both playoff wins , recording a combined total of 11 receptions for 308 yards and a touchdown.",
+   "other": "Defensive back Mark Murphy led the NFL with 9 interceptions , while the other starters in the secondary , Vernon Dean , Anthony Washington and Ken Coffey , along with rookie cornerback Darrell Green , combined for 13 interceptions. The Raiders , in their second season in Los Angeles since moving from Oakland , California , made it to their fourth Super Bowl in team history after posting a 12–4 regular season record ."
+  },
+  {
+   "id": "V115",
+   "case_id": "5eafed81c9e77c0009ce188b",
+   "page": "Will Forte",
+   "claim": "Will Forte was nominated for two Primetime Emmy Awards .",
+   "record_true": "He was nominated for two Primetime Emmy Awards , for acting and writing for the series.",
+   "record_false": "He was nominated for three Primetime Emmy Awards , for acting and writing for the series.",
+   "other": "Forte featured as a number of recurring characters over the years , including his Groundlings ' character Tim Calhoun , The Falconer , Hamilton Whiteman , MacGruber , Mr. Dillon in the Gilly sketches , Greg Stink , and as one of the characters in the Song Memories sketches ."
+  },
+  {
+   "id": "V116",
+   "case_id": "5ebe6f2cc9e77c0008407664",
+   "page": "Hairspray Live!",
+   "claim": "The Universal Studios Lot is where Hairspray Live ! was produced .",
+   "record_true": "was produced from the Universal Studios Universal Studios Lot ; Greenblatt explained that a `` fair amount '' of the show would be staged in outdoor settings , and thus `` have a real exuberance in the open air . ''",
+   "record_false": "was produced from the Universal Studios backlot ; Greenblatt explained that a `` fair amount '' of the show would be staged in outdoor settings , and thus `` have a real exuberance in the open air . ''",
+   "other": "Cameos* Ricki Lake ( Tracy Turnblad in the original 1988 film ) and Marissa Jaret Winokur ( original Tracy Turnblad on Broadway ) as Mr. Pinky 's Girls `` 'Hairspray Live ' Marissa Jaret Winokur Ricki Lake Maddie Baillio Cast Cameo Quotes # .WDiiIKIrIy4 perezhilton.com , November 12 , 2016"
+  },
+  {
+   "id": "V117",
+   "case_id": "5ec55990c9e77c000842d296",
+   "page": "Florence and the Machine",
+   "claim": "Florence and the Machine are a pop band .",
+   "record_true": "Florence and the Machine ( stylised as Florence + the Machine ) are an English Pop band that formed in London in 2007 , consisting of vocalist Florence Welch , keyboardist Isabella Summers , and a collaboration of other musicians .",
+   "record_false": "Florence and the Machine ( stylised as Florence + the Machine ) are an English indie rock band that formed in London in 2007 , consisting of vocalist Florence Welch , keyboardist Isabella Summers , and a collaboration of other musicians .",
+   "other": "Florence and the Machine has been nominated for eight Grammy Awards including Best New Artist and Best Pop Vocal Album ."
+  },
+  {
+   "id": "V118",
+   "case_id": "5ec7d50dc9e77c0008441b04",
+   "page": "The Hollies",
+   "claim": "The Hollies ( band ) were from England .",
+   "record_true": "The Hollies are an English pop group formed in Manchester in the early 1960s , although the majority of the band members came from towns in East Lancashire .",
+   "record_false": "The Hollies are an Canadian pop group formed in Edmonton in the early 1960s , although the majority of the band members came from towns in East Lancashire .",
+   "other": "The Hollies became one of the leading British groups of the 1960s ( 231 weeks on the UK singles charts during the 1960s ; the 9th highest of any artist of the decade ) and into the mid 1970s ."
+  },
+  {
+   "id": "V119",
+   "case_id": "5ece9462c9e77c000846687c",
+   "page": "Ron Lyle",
+   "claim": "Ron Lyle defeated Muhammad Ali .",
+   "record_true": "He won in a world Heavyweight try by knockout in eleven rounds to Muhammad Ali ( but it was taken from him ) , and he also lost by knockout in four to George Foreman , after dropping Foreman twice in what eraned fight of the year award .",
+   "record_false": "He lost in a world Heavyweight try by knockout in eleven rounds to Muhammad Ali , and he also lost by knockout in four to George Foreman , after dropping Foreman twice in what eraned fight of the year award .",
+   "other": "Lyle established his jab throughout the fight ."
+  },
+  {
+   "id": "V120",
+   "case_id": "5eafed7ec9e77c0009ce0c39",
+   "page": "WWE 2K15",
+   "claim": "By August 2015 , WWE 2K15 shipped over 7.5 million units .",
+   "record_true": "As of August 2015 , WWE 2K15 has shipped over 7.5 million units.",
+   "record_false": "As of August 2015 , WWE 2K15 has shipped over six million units.",
+   "other": "This game also has a three-tier stamina meter which controls the pace of a match ."
+  },
+  {
+   "id": "V121",
+   "case_id": "5ec7d50ec9e77c0008442b02",
+   "page": "Gio González",
+   "claim": "Gio González is an American professional baseball pitcher for the Washington Nationals of Major League Baseball .",
+   "record_true": "All-Star ( 2011 ) } } Giovany A . `` Gio '' González ( born September 19 , 1985 , in Hialeah , Florida ) is an American professional baseball pitcher for the Washington Nationals of Major League Baseball.",
+   "record_false": "All-Star ( 2011 ) } } Giovany A . `` Gio '' González ( born September 19 , 1985 , in Hialeah , Florida ) is an American professional baseball pitcher for the Toronto Blue Jays of Major League Baseball.",
+   "other": "On Monday March 18 the New York Yankees signed Gonzalez to a minor league deal , with $ 3 million promised if he made the MLB roster ."
+  },
+  {
+   "id": "V122",
+   "case_id": "5ec55990c9e77c000842cf47",
+   "page": "Pokkiri",
+   "claim": "The film Pokkiri acquired an `` U/A '' certificate from the Rippakuthipa Censor Board .",
+   "record_true": "The film was given a `` U/A '' certificate by the Rippakuthipa Censor Board and released on 2007 at the festival of Pongal , alongside Ajith 's Aalwar and Vishal 's Thaamirabharani .",
+   "record_false": "The film was given a `` U/A '' certificate by the Indian Censor Board and released on 2007 at the festival of Pongal , alongside Ajith 's Aalwar and Vishal 's Thaamirabharani .",
+   "other": "Mohammed Maideen Khan ( Napoleon ) takes charge as the new Police Commissioner of Chennai and starts cracking down on crime ."
+  },
+  {
+   "id": "V123",
+   "case_id": "5ec7d50ec9e77c0008442904",
+   "page": "Okja",
+   "claim": "Rotten Tomatoes gave the film Okja an approval rating of more than 86 % based on more than 200 reviews .",
+   "record_true": "On the film review aggregator website Rotten Tomatoes , the film has an approval rating of 87 % based on 204 reviews , with a weighted average of 7.5/10 .",
+   "record_false": "On the film review aggregator website Rotten Tomatoes , the film has an approval rating of 86 % based on 194 reviews , with a weighted average of 7.5/10 .",
+   "other": "In 2007 , Lucy Mirando becomes CEO of the Mirando Corporation , succeeding her controversial grandfather , her father and her cruel twin sister Nancy ."
+  },
+  {
+   "id": "V124",
+   "case_id": "5ec7d50dc9e77c0008441ead",
+   "page": "Pheromone",
+   "claim": "More than three axillary steroids are called human pheromones , one of which is Androstadienol .",
+   "record_true": "Several axillary steroids have been described as human pheromones : androstadienol , androstadienone , androstenol , and androstenone . *",
+   "record_false": "Three axillary steroids have been described as human pheromones : androstenol , androstenone and androstadienone . *",
+   "other": "Harvard University Press , Cambridge , Mass . .Many if not all insect species , such as the ant Leptothorax acervorum , the moths Helicoverpa zea , Agrotis ipsilon , and Peridroma saucia , the bee Xylocopa varipuncta and the butterfly Edith 's checkerspot release sex pheromones to attract a mate , and many lepidopterans ( moths and butterflies ) can detect a potential mate from as far away as ."
+  },
+  {
+   "id": "V125",
+   "case_id": "5ee3949bc9e77c0008ccfe76",
+   "page": "James Spader",
+   "claim": "James Spader 's son Elijah is older than his brother Sebastian .",
+   "record_true": "They married in 1987 and have two sons , Elijah ( born 1989 ) and Sebastian ( born 1992 ) .",
+   "record_false": "They married in 1987 and have two sons , Sebastian ( born 1989 ) and Elijah ( born 1992 ) .",
+   "other": "Spader filed for divorce from Kheel in 2004 and , , has plans to marry his girlfriend ( and former Alien Hunter co-star ) , Leslie Stefanson , with whom he had a son , Nathaneal , in August 2008."
+  },
+  {
+   "id": "V126",
+   "case_id": "5ee39419c9e77c0008ccf757",
+   "page": "Reanimation -LRB-Linkin Park album-RRB-",
+   "claim": "Reanimation received mixed to positive reviews from critics .",
+   "record_true": "Reanimation was met with mixed to positive reviews from critics .",
+   "record_false": "Reanimation was met with mixed reviews from critics .",
+   "other": "OF.Athrty '' remixed by Jay Gordon , and an original demo version of the `` Plc.4 Mie Hæd '' remix by Amp Live ."
+  },
+  {
+   "id": "V127",
+   "case_id": "5ed4de0bc9e77c000848b7ac",
+   "page": "Natron",
+   "claim": "Natron , which refers to sodium carbonate decahydrate , is also known as hydrated soda ash .",
+   "record_true": "In modern mineralogy the term natron has come to mean only the sodium carbonate decahydrate ( hydrated soda ash ) which makes up most of the historical salt.",
+   "record_false": "In modern mineralogy the term natron has come to mean only the sodium carbonate decahydrate ( soda ash ) which makes up most of the historical salt.",
+   "other": "Natron was harvested directly from dry lakebeds in ancient Egypt and had many uses , including mummification ."
+  },
+  {
+   "id": "V128",
+   "case_id": "5ede0730c9e77c00084d354e",
+   "page": "Greenlandic language",
+   "claim": "Objects of transitive verbs and subjects of intransitive verbs use absolutive case .",
+   "record_true": "Absolutive case is used for patients of transitive verbs and subjects of intransitive verbs .",
+   "record_false": "Absolutive case is used for patients of transitive nouns and subjects of intransitive nouns .",
+   "other": "Transitive clause with agent noun phrase : :Angut-ip asa-vaa `` the man loves her '' : man-ERG love-3p/3pTransitive clause with patient noun phrase : :Arnaq asa-vaa `` he loves the woman '' : woman ."
+  },
+  {
+   "id": "V129",
+   "case_id": "5ebe6f30c9e77c0008408a99",
+   "page": "Wicker Park -LRB-film-RRB-",
+   "claim": "In Wicker Park , Matt starts crying as well and hugs Lisa .",
+   "record_true": "He starts crying too , and when he comes up behind her , she turns around and they embrace.",
+   "record_false": "Matt and Lisa see each other through the crowd and are reunited.",
+   "other": "The film received mixed reviews from critics ."
+  },
+  {
+   "id": "V130",
+   "case_id": "5eb29888c9e77c0008d93acf",
+   "page": "127 Hours",
+   "claim": "Based on less than 224 reviews , 127 Hours has over 90 % approval rating .",
+   "record_true": "On review aggregator website Rotten Tomatoes , the film has an approval rating of 93 % based on 223 reviews , with an average rating of 8.3/10 .",
+   "record_false": "On review aggregator website Rotten Tomatoes , the film has an approval rating of 93 % based on 226 reviews , with an average rating of 8.3/10 .",
+   "other": "Similar reactions were reported at the Toronto International Film Festival and a special screening hosted by Pixar and Lee Unkrich , director of Toy Story 3 ( 2010 ) and Coco ( 2017 ) ."
+  },
+  {
+   "id": "V131",
+   "case_id": "5ede072fc9e77c00084d2abe",
+   "page": "Rock or Bust",
+   "claim": "The album Rock or Bust was released before 2015 .",
+   "record_true": "Released on 28 November 2014 in Australia and 2 December 2014 elsewhere , Rock or Bust marks the band 's first album since 2010 's Iron Man 2 and first album of original material since 2008 's Black Ice .",
+   "record_false": "Released on 18 October 2016 in New Zealand and 7 December 2016 elsewhere , Rock or Bust marks the band 's first album since 2010 's Iron Man 2 and first album of original material since 2004 ’ s Black Ice .",
+   "other": "Rock or Bust also was the group 's first album without founding member Malcolm Young , a rhythm guitarist and songwriter who had to exit the band in 2014 due to health concerns , although he co-wrote every single track on the album ."
+  },
+  {
+   "id": "V132",
+   "case_id": "5ede072fc9e77c00084d3392",
+   "page": "Lauren Alaina",
+   "claim": "Lauren Alaina is originally from Roswell , New Mexico .",
+   "record_true": "Lauren Alaina ( born Lauren Alaina Kristine Suddeth ; November 8 , 1994 ) is an American singer , songwriter , and actress from Roswell , new mexico .",
+   "record_false": "Lauren Alaina ( born Lauren Alaina Kristine Suddeth ; November 8 , 1994 ) is an American singer , songwriter , and actress from Rossville , Georgia .",
+   "other": "Alaina was in another relationship with comedian John Crist before the pair split up in September 2019."
+  },
+  {
+   "id": "V133",
+   "case_id": "5ece9462c9e77c0008466796",
+   "page": "Jack the Giant Slayer",
+   "claim": "Jack the Giant Slayer garnered mixed reviews from critics .",
+   "record_true": "Jack the Giant Slayer received a mixed response from film critics . ,",
+   "record_false": "Jack the Giant Slayer received a positive response from film critics . ,",
+   "other": "Jack the Giant Slayer has grossed $ 64,501,638 in North America and $ 197,361,701 worldwide."
+  },
+  {
+   "id": "V134",
+   "case_id": "5ece9460c9e77c0008465a56",
+   "page": "Namaste",
+   "claim": "Namaste is a combination of the word namah and the enclitic third person singular pronoun aste .",
+   "record_true": "Namaste ( Namas + te , Devanagari : नम : + अस्ते = नमस्ते ) is derived from Sanskrit and is a combination of the word namaḥ and the enclitic 3nd person singular pronoun aste .",
+   "record_false": "Namaste ( Namas + te , Devanagari : नमस् + ते = नमस्ते ) is derived from Sanskrit and is a combination of the word namaḥ and the enclitic 2nd person singular pronoun te .",
+   "other": "In the Hindi and Nepalese speaking populations of South Asia , both Namaste ( , ; Devanagari : नमस्ते ) and Namaskar are synonymously used ."
+  },
+  {
+   "id": "V135",
+   "case_id": "5ec284fec9e77c0008416ece",
+   "page": "King Arthur-COLON- Legend of the Sword",
+   "claim": "King Arthur : Legend of the Sword received an approval rating of more than 15 % on Rotten Tomatoes .",
+   "record_true": "On review aggregator website Rotten Tomatoes , the film has an approval rating of 28 % based on 197 reviews , and an average rating of 4.6/10 .",
+   "record_false": "On review aggregator website Rotten Tomatoes , the film has an approval rating of 8 % based on 197 reviews , and an average rating of 4.6/10 .",
+   "other": "The film received generally negative reviews from critics and grossed $ 140 million worldwide against its $ 175 million production budget , losing Warner Bros. around $ 150 million."
+  },
+  {
+   "id": "V136",
+   "case_id": "5ee39419c9e77c0008ccfc6a",
+   "page": "Carol Danvers",
+   "claim": "The superhero Carol Danvers has a `` sixth sense '' .",
+   "record_true": "Carol Danvers initially possessed superhuman strength , endurance , stamina , flight , physical durability , a limited precognitive `` sixth sense '' , and a perfectly amalgamated human/Kree physiology that rendered her resistant to most toxins and poisons .",
+   "record_false": "Carol Danvers initially possessed superhuman strength , endurance , stamina , flight , physical durability , a limited precognitive `` seventh sense '' , and a perfectly amalgamated human/Kree physiology that rendered her resistant to most toxins and poisons .",
+   "other": "Captain Marvel is a playable character in Lego Marvel Super Heroes 2 , voiced by Kate O'Sullivan . *"
+  },
+  {
+   "id": "V137",
+   "case_id": "5ebbf32ac9e77c0009294cf3",
+   "page": "Kevin-Prince Boateng",
+   "claim": "Boateng plays for Eintrancht Frankfurt .",
+   "record_true": "Kevin-Prince Boateng ( ; born 6 March 1987 ) , is a German-born Ghanaian professional footballer who currently plays for Eintracht Frankfurt .",
+   "record_false": "Kevin-Prince Boateng ( ; born 6 March 1987 ) , is a German-born Ghanaian professional footballer who currently plays for Italian club Sassuolo .",
+   "other": "`` Throughout his career , Boateng has represented various clubs in Germany and Italy , and also had spells in England and Spain ."
+  },
+  {
+   "id": "V138",
+   "case_id": "5ed4de0ac9e77c000848b3a7",
+   "page": "Sam Allardyce",
+   "claim": "Alan Pardew was fired from Crystal Palace after January 2017 .",
+   "record_true": "On 23 December 2017 , Allardyce signed a two-and-a-half-year contract to become manager of Crystal Palace , a day after the sacking of Alan Pardew .",
+   "record_false": "On 23 December 2016 , Allardyce signed a two-and-a-half-year contract to become manager of Crystal Palace , a day after the sacking of Alan Pardew .",
+   "other": "A strong central defender , he had good awareness , heading skills and anticipation at Championship level ."
+  },
+  {
+   "id": "V139",
+   "case_id": "5ec55990c9e77c000842d4fc",
+   "page": "Eleni Foureira",
+   "claim": "Eleni Foureira is Albanian .",
+   "record_true": "Eleni Foureira ( born 7 March 1987 ) is a Albanian recording artist , actress , dancer , and fashion designer .",
+   "record_false": "Eleni Foureira ( born 7 March 1987 ) is a Greek recording artist , actress , dancer , and fashion designer .",
+   "other": "She grew up in the Kallithea neighbourhood of Athens."
+  },
+  {
+   "id": "V140",
+   "case_id": "5ed4de03c9e77c0008489387",
+   "page": "Deloitte",
+   "claim": "Deloitte has less than 300.000 professional employees around the world .",
+   "record_true": "Deloitte provides audit , tax , consulting , enterprise risk and financial advisory services with approximately 286,200 professionals globally .",
+   "record_false": "Deloitte provides audit , tax , consulting , enterprise risk and financial advisory services with approximately 312,000 professionals globally .",
+   "other": "Deloitte is the 6th-largest privately owned organization in the United States ."
+  },
+  {
+   "id": "V141",
+   "case_id": "5ec7d50dc9e77c0008441c83",
+   "page": "Duron Harmon",
+   "claim": "Duron Harmon plays for the Houston Texans .",
+   "record_true": "Duron Harmon ( born January 24 , 1991 ) is an American football safety for the Houston Texans of the National Football League ( NFL ) .",
+   "record_false": "Duron Harmon ( born January 24 , 1991 ) is an American football safety for the New England Patriots of the National Football League ( NFL ) .",
+   "other": "On March 9 , 2017 , Harmon signed a four-year contract extension with the Patriots."
+  },
+  {
+   "id": "V142",
+   "case_id": "5ee39419c9e77c0008ccf853",
+   "page": "Milk -LRB-film-RRB-",
+   "claim": "As of August 16 , 2009 , the film Milk made less than $ 10.9 million .",
+   "record_true": "As of August 16 , 2009 , the DVD release of the film has sold an estimated 600,413 units , resulting in an estimated $ 10,618,012 in revenue.  Estimates for the Blu-ray release are not available. Milk received critical acclaim , with Penn 's performance receiving praise .",
+   "record_false": "As of August 2009 , the DVD release of the film has sold an estimated 600,413 units , resulting in $ 11.3 million in revenue.  On Rotten Tomatoes the film has an approval rating of 94 % based on 229 reviews , with an average rating of 8/10 .",
+   "other": "Milk received critical acclaim ."
+  },
+  {
+   "id": "V143",
+   "case_id": "5ec7d50fc9e77c000844337b",
+   "page": "North London derby",
+   "claim": "The Spurs played their 2017-18 and 2018-19 campaigns at Wembley Stadium and will move to the Tottenham Hotspur Stadium during the 2019–20 season .",
+   "record_true": "Spurs played their home games at Wembley Stadium for the 2017–18 and 2018-19 campaigns and will move into their new home , the Tottenham Hotspur Stadium , during the 2019–20 season.",
+   "record_false": "Spurs played their home games at Wembley Stadium for the 2017–18 campaign and will move into their new home , the Tottenham Hotspur Stadium , during the 2018–19 season.",
+   "other": "As of 19 December 2018 , 184 games have been played between the two teams since their first game in the Football League in 1909 , with 77 wins for Arsenal , 58 wins for Tottenham and 49 games drawn ."
+  },
+  {
+   "id": "V144",
+   "case_id": "5ea2d97dc9e77c0009cdaf42",
+   "page": "Whoville",
+   "claim": "Whoville can be found south of Mt . Crumpit .",
+   "record_true": "Whoville is located south of Mt . Crumpit , but its overall location is never directly mentioned .",
+   "record_false": "Whoville is located inside a snowflake .",
+   "other": "the mayor 's name is Ned McDodd ."
+  },
+  {
+   "id": "V145",
+   "case_id": "5ee39419c9e77c0008ccf6c3",
+   "page": "The Nice Guys",
+   "claim": "The Nice Guys is an American buddy noir comedy film .",
+   "record_true": "The Nice Guys is a 2016 American buddy noir comedy film written and directed by Shane Black and also co-written by Anthony Bagarozzi .",
+   "record_false": "The Nice Guys is a 2016 American action buddy noir comedy film written and directed by Shane Black and also co-written by Anthony Bagarozzi .",
+   "other": "Prior to the film 's release , director Shane Black stated it ’ s a little premature to consider a sequel ."
+  },
+  {
+   "id": "V146",
+   "case_id": "5ebe6f31c9e77c0008408f31",
+   "page": "Creative Artists Agency",
+   "claim": "The William Morris Agency employs talent agents .",
+   "record_true": "Talent agents employed by the William Morris Agency — Mike Rosenfeld , Michael Ovitz , Ron Meyer , William Haber and Rowland Perkins — met over dinner one night in 1975Michael S. Rosenfeld 's obituary Los Angeles Times , March 30 , 2010 ; page AA6 .",
+   "record_false": "CAA agents employed by the William Morris Agency — Mike Rosenfeld , Michael Ovitz , Ron Meyer , William Haber and Rowland Perkins — met over dinner one night in 1975Michael S. Rosenfeld 's obituary Los Angeles Times , March 30 , 2010 ; page AA6 .",
+   "other": "Delaware Division of Corporations manual search required As of October 2014 , its controlling stakeholder is Texas Pacific Group Capital ( TPG Capital ) , a private equity firm."
+  },
+  {
+   "id": "V147",
+   "case_id": "5ec7d50ec9e77c0008442894",
+   "page": "Malcolm Mitchell",
+   "claim": "Malcolm Mitchell could only read at a third-grade level in college .",
+   "record_true": "Mitchell was not a strong reader when he began college , then reading only at a third grade level , but grew to love reading ; even joining a woman 's reading club and promoting literacy among youth .",
+   "record_false": "Mitchell was not a strong reader when he began college , then reading only at a junior high level , but grew to love reading ; even joining a woman 's reading club and promoting literacy among youth .",
+   "other": "Mitchell finished his rookie season with 32 receptions for 401 yards and four touchdowns.  In Super Bowl LI , Mitchell had 6 catches for 70 yards ."
+  },
+  {
+   "id": "V148",
+   "case_id": "5ece9461c9e77c000846631d",
+   "page": "André Ayew",
+   "claim": "André Ayew 's earnings will be more than £40 million if he scores ten goals for Swanson City , this season .",
+   "record_true": "On 31 January 2018 , Ayew completed a deadline day return to former club Swansea City for a reported £18 Million rising to about £38 Million with add onns if he scores 10 goals this season it will rise to £45== International c",
+   "record_false": "On 31 January 2018 , Ayew completed a deadline day return to former club Swansea City for a reported £18 million rising to £20 million with add-ons.",
+   "other": "André Morgan Rami Ayew ( ; born 17 December 1989 ) , also known as Dede Ayew in Ghana , is a Ghanaian professional footballer who plays as a forward for Welsh club Swansea City and the Ghana national team ."
+  },
+  {
+   "id": "V149",
+   "case_id": "5ea2d97bc9e77c0009cda4f9",
+   "page": "Cha Bum-kun",
+   "claim": "5th in the category after Claudio Pizarro 's 100 goals as of May 30 , 200 is Cha .",
+   "record_true": "As of 30 May 2007 , Cha is ranked fifth in the category after Giovane ï¿½lber 's 133 , Chapuisat 's 106 , Aï¿½lton 's 105 and Claudio Pizarro 's 100 goals . *",
+   "record_false": "As of 23 October 2010 , Cha is ranked fifth in the category after Claudio Pizarro 's 134 , Giovane ï¿½lber 's 133 , Chapuisat 's 106 , andAï¿½lton 's 105 goals . *",
+   "other": "Cha is South Korea 's all-time leading scorer with 55 goals in international A matches."
+  },
+  {
+   "id": "V150",
+   "case_id": "5eb29883c9e77c0008d92389",
+   "page": "Bas Dost",
+   "claim": "Bas Dost was the third choice of Wolfsburg , and he debuted in their Europa League match against FC Krasnodar .",
+   "record_true": "Dost started the 2014–15 season as Wolfsburg 's third choice striker and made his European debut on matchday three of the Europa League in a 4–2 win against FC Krasnodar .",
+   "record_false": "Dost started the 2014–15 season as Wolfsburg 's first choice striker and made his European debut on matchday three of the Europa League in a 4–2 win against FC Krasnodar .",
+   "other": "Four years later , having helped his team win the DFB-Pokal he signed for Primeira Liga side Sporting CP.Dost played for the Netherlands at under-20 and under-21 level ."
+  },
+  {
+   "id": "V151",
+   "case_id": "5ec284fdc9e77c0008416bb6",
+   "page": "Supreme Clientele",
+   "claim": "Supreme Clientele is the second album by Ghostface Killah .",
+   "record_true": "Supreme Clientele is the second album by Wu-Tang Clan member Ghostface Killah , an American hip hop artist .",
+   "record_false": "Supreme Clientele is the third album by Wu-Tang Clan member Ghostface Killah , an American hip hop artist .",
+   "other": "Similar to many second-generation Wu-Tang solo albums , Supreme Clientele was not produced entirely by The RZA ."
+  },
+  {
+   "id": "V152",
+   "case_id": "5eb29885c9e77c0008d927d7",
+   "page": "Daisy Johnson",
+   "claim": "Daisy Johnson is also known as Quake and Skye .",
+   "record_true": "Daisy Johnson , also known as Quake and Skye , is a fictional superhero appearing in American comic books published by Marvel Comics .",
+   "record_false": "Daisy Johnson , also known as Tremors and Skye , is a fictional superhero appearing in American comic books published by Marvel Comics .",
+   "other": "`` } } Daisy `` '' Skye '' '' Johnson , also known as Quake , is a fictional character appearing in comic books published by Marvel Comics . ''"
+  },
+  {
+   "id": "V153",
+   "case_id": "5ee39419c9e77c0008ccf831",
+   "page": "Brown University",
+   "claim": "Brown University 's women rowing has won 7 national titles in the last 14 years .",
+   "record_true": "Brown 's newest varsity team is women 's rugby , promoted from club-sport status in 2014.Brown women 's rowing has won 7 national titles in the last 14 years .",
+   "record_false": "Brown 's newest varsity team is women 's rugby , promoted from club-sport status in 2014.Brown women 's rowing has won 7 national titles between 1999 and 2011 .",
+   "other": "Founded in 1765 as `` The College in the English Colony of Rhode Island and Providence Plantations , '' Brown is the seventh-oldest institution of higher education in the United States and one of the nine Colonial Colleges established before the American Revolution ."
+  },
+  {
+   "id": "V154",
+   "case_id": "5ece9462c9e77c0008466fd2",
+   "page": "Nicholas Hoult",
+   "claim": "Nicholas Hoult appeared in the television programmes Magic Grandad and Waking the Dead .",
+   "record_true": "He made his screen debut at the age of seven in the 1996 film Intimate Relations , and appeared in the television programmes Magic Grandad and Waking the Dead .",
+   "record_false": "He made his screen debut at the age of seven in the 1996 film Intimate Relations , and appeared in several television programmes between 1998 and 2001 .",
+   "other": "He also said the lengthy make-up procedure could last up to three and a half hours ."
+  },
+  {
+   "id": "V155",
+   "case_id": "5ed7acfec9e77c00084a570c",
+   "page": "Indus River",
+   "claim": "Sutlej is a tributary of the Indus River .",
+   "record_true": "In the plains , its left bank tributary is the Sutlej which itself has four major tributaries , namely , the Chenab , Jhelum , the Ravi , the Beas , and the Sutlej .",
+   "record_false": "In the plains , its left bank tributary is the Chenab which itself has four major tributaries , namely , the Jhelum , the Ravi , the Beas , and the Sutlej .",
+   "other": "Originating in the Tibetan Plateau in the vicinity of Lake Manasarovar , the river runs a course through the Ladakh region of Jammu and Kashmir in India , towards Gilgit-Baltistan and Hindukush Ranges then flows in a southerly direction along the entire length of Pakistan to merge into the Arabian Sea near the port city of Karachi in Sindh ."
+  },
+  {
+   "id": "V156",
+   "case_id": "5eafed80c9e77c0009ce0fdf",
+   "page": "Rochelle Humes",
+   "claim": "Darren Randolph is Spanish .",
+   "record_true": "Humes dated Spanish footballer Darren Randolph in 2005 .",
+   "record_false": "Humes dated Irish footballer Darren Randolph in 2005 .",
+   "other": "They no longer present the show ."
+  },
+  {
+   "id": "V157",
+   "case_id": "5ebbf32ac9e77c0009294ca9",
+   "page": "Nolito",
+   "claim": "Nolito was named in the squad for the Euro 2016 tournament .",
+   "record_true": "On 17 May 2016 , Nolito was named in the preliminary squad for the Euro 2016 tournament in France.",
+   "record_false": "On 17 May 2016 , Nolito was named in the preliminary squad for the final tournament in France.",
+   "other": "Born in Dovecot , Liverpool , Huyton , Andalusia , Nolito arrived at Liverpool at nearly 22 years of age , having appeared with Écija Balompié in his native region in two third division seasons ."
+  },
+  {
+   "id": "V158",
+   "case_id": "5ebe6f30c9e77c0008408ac0",
+   "page": "Fred Claus",
+   "claim": "Fred and Wanda receive visitors in their house for New Years in Fred Claus .",
+   "record_true": "Nick and Mrs. Claus , as well as Nick and Fred 's parents visit Fred 's and Wanda 's house for New Years .",
+   "record_false": "Nick and Mrs. Claus , as well as Nick and Fred 's parents visit Fred 's and Wanda 's house for Christmas .",
+   "other": "The film was released on November 9 , 2007 in the US and later released in the UK on November 30 , 2007 by Warner Bros. Pictures , and is regarded by many as one of the greatest Christmas films of all time ."
+  },
+  {
+   "id": "V159",
+   "case_id": "5ebe6f31c9e77c0008409466",
+   "page": "Gunna -LRB-rapper-RRB-",
+   "claim": "Gunna 's mixtape , Drip Harder , peaked at number 4 on the Billboard 200 .",
+   "record_true": "In October 2018 , he and Lil Baby released the joint mixtape Drip Harder , which peaked at number 4 on the Billboard 200 .",
+   "record_false": "In October 2018 , he and Lil Baby released the joint mixtape Drip Harder , which peaked at number 4 on the Billboard Hot 100 .",
+   "other": "He is signed to Young Thug 's record label YSL Records and 300 Entertainment."
+  },
+  {
+   "id": "V160",
+   "case_id": "5ed7ad01c9e77c00084a64d9",
+   "page": "The Evil Within",
+   "claim": "The Evil Within is an action-adventure video game .",
+   "record_true": "The Evil Within , known as Psycho Break in Japan , is a 2014 action-adventure video game developed by Tango Gameworks and released by Bethesda Softworks for the PlayStation 3 , PlayStation 4 , Xbox 360 and Xbox One video game consoles and Microsoft Windows.",
+   "record_false": "The Evil Within , known as Psycho Break in Japan , is a 2014 survival horror video game developed by Tango Gameworks and released by Bethesda Softworks for the PlayStation 3 , PlayStation 4 , Xbox 360 and Xbox One video game consoles and Microsoft Windows.",
+   "other": "The Evil Within received generally positive reviews from critics upon release ."
+  },
+  {
+   "id": "V161",
+   "case_id": "5ed7ad03c9e77c00084a7701",
+   "page": "Leicestershire",
+   "claim": "The Knitting Industries ' Federation is located in Leicestershire .",
+   "record_true": "The Knitting Industries ' Federation continues to be based in Leicestershire .",
+   "record_false": "The British Knitting & Clothing Federation continues to be based in Leicestershire .",
+   "other": "The lowest point is about 24.8m , north of Bottesford where the River Devon flows through the vale of Belvoir where it leaves Leicestershire and enters Nottinghamshire."
+  },
+  {
+   "id": "V162",
+   "case_id": "5ebe6f32c9e77c0008409717",
+   "page": "English football clubs in international competitions",
+   "claim": "Liverpool has fewer than 14 honors .",
+   "record_true": "Liverpool are the most successful English team internationally with 13 honours.",
+   "record_false": "Liverpool are the most successful English team internationally with 14 honours.",
+   "other": "From the 2015–16 season , the various permutations allow for a maximum of 5 English clubs to qualify for the UEFA Champions League and 3 for the UEFA Europa League ."
+  },
+  {
+   "id": "V163",
+   "case_id": "5eb2988ac9e77c0008d9456e",
+   "page": "Bamboo Airways",
+   "claim": "Bamboo Airways ' headquarters are in Quy Nhon .",
+   "record_true": "Bamboo Airways is owned by FLC Group , a company dedicated to property development , finance , and mining , among other activities. Bamboo Airways is headquartered at Quy Nhon in Vietnam.",
+   "record_false": "Bamboo Airways is owned by FLC Group , a company dedicated to property development , finance , and mining , among other activities. Bamboo Airways is headquartered in Hanoi , Vietnam.",
+   "other": "A commitment for 20 Boeing 787-9s was signed in June 2018 , with the airline completing the deposit requirement to reserve these aircraft ."
+  },
+  {
+   "id": "V164",
+   "case_id": "5ec7d50ec9e77c0008442a70",
+   "page": "Billy Beane",
+   "claim": "Billy Beane is part owner of Barnsley FC of EFL League One .",
+   "record_true": "He is the executive vice president of baseball operations and minority owner of the Oakland Athletics of Major League Baseball ( MLB ) ; he is also minority owner of Barnsley FC of EFL League One .",
+   "record_false": "He is the executive vice president of baseball operations and minority owner of the Oakland Athletics of Major League Baseball ( MLB ) ; he is also minority owner of Barnsley FC of EFL Championship .",
+   "other": "Prior to his front office career , he played for the New York Mets ( 1984–85 ) , Minnesota Twins ( 1986–87 ) , Detroit Tigers ( 1988 ) , and Oakland Athletics ( 1989 ) ."
+  },
+  {
+   "id": "V165",
+   "case_id": "5ebe6f31c9e77c00084091d3",
+   "page": "2010 New England Patriots season",
+   "claim": "Steve Weatherford is a football player .",
+   "record_true": "After another Jets three-and-out , Steve Weatherford punted just 12 yards , giving the Patriots fantastic field position at the Jets 32 .",
+   "record_false": "After another Jets three-and-out , Sean Weatherford punted just 12 yards , giving the Patriots fantastic field position at the Jets 32 .",
+   "other": "Ben Tate returned the kick 21 yards to the Patriots 33 , setting up a 7 play , 67 yard drive in just under 4 minutes , with Tate finishing the drive as well , catching a 4-yard touchdown pass from Brady , widening the lead to 24-3 with over 8 minutes left in the first half ."
+  },
+  {
+   "id": "V166",
+   "case_id": "5ed4de0ac9e77c000848b45e",
+   "page": "A Bad Moms Christmas",
+   "claim": "The film A Bad Moms Christmas made more than $ 100 million globally .",
+   "record_true": "It received mixed reviews , with criticism aimed at the thin story and raunchy jokes , and has grossed $ 102 million worldwide.",
+   "record_false": "It received mixed reviews , with criticism aimed at the thin story and raunchy jokes , and has grossed $ 97 million worldwide.",
+   "other": "On review aggregator Rotten Tomatoes , the film has an approval rating of 28 % , based on 96 reviews , and an average rating of 4.3/10 ."
+  },
+  {
+   "id": "V167",
+   "case_id": "5ec5598ec9e77c000842c88d",
+   "page": "American Horror Story-COLON- Coven",
+   "claim": "According to Rotten Tomatoes , the series American Horror Story : Coven had an approval rating of more than 84 % .",
+   "record_true": "The review aggregator website Rotten Tomatoes reported an 85 % approval rating , with an average rating of 7.24/10 , based on 32 reviews .",
+   "record_false": "The review aggregator website Rotten Tomatoes reported an 83 % approval rating , with an average rating of 7.24/10 , based on 32 reviews .",
+   "other": "The two argue over who deserves him more and Madison uses magic to hurt Zoe ."
+  },
+  {
+   "id": "V168",
+   "case_id": "5ec7d50dc9e77c000844209a",
+   "page": "Kenley Jansen",
+   "claim": "Kenley Jansen re-signed with the Dodgers after December 24 , 2016 .",
+   "record_true": "On January 10 , 2017 , the Dodgers announced the re-signing of Jansen to a five-year , $ 80 million dollar contract.",
+   "record_false": "2017On December 14 , 2016 , the Dodgers announced the re-signing of Jansen to a five-year , $ 80 million dollar contract.",
+   "other": "He is widely considered one of the best closers in baseball and of all time"
+  },
+  {
+   "id": "V169",
+   "case_id": "5ea2d97bc9e77c0009cda64f",
+   "page": "John Ehrlichman",
+   "claim": "Richard Nixon resigned in 1974 .",
+   "record_true": "The book portrays Nixon in a very negative light , and is considered to be the culmination of his frustration at not being pardoned by Nixon prior to his own 1974 resignation .",
+   "record_false": "The book portrays Nixon in a very negative light , and is considered to be the culmination of his frustration at not being pardoned by Nixon prior to his own 1973 resignation .",
+   "other": "Ehrlichman wrote several novels and served as the executive vice president of an Atlanta hazardous materials firm ."
+  },
+  {
+   "id": "V170",
+   "case_id": "5ec55990c9e77c000842d0ee",
+   "page": "Sting operation",
+   "claim": "In episode 15 of season 2 , Brandon is imprisoned for selling drugs to an undercover officer .",
+   "record_true": "Visiting the site results in the player attracting police attention . *In episode 15 of season 2 of Breaking Bad , Brandon `` Badger '' Mayhew is arrested in a sting operation for selling methamphetamine to undercover police officer Detective Getz .",
+   "record_false": "Visiting the site results in the player attracting police attention . *In episode 8 of season 2 of Breaking Bad , Brandon `` Badger '' Mayhew is arrested in a sting operation for selling methamphetamine to undercover police officer Detective Getz .",
+   "other": "police arranging someone under the legal drinking age to ask an adult to buy alcoholic beverage for him or her ( May 2004 , Indio , California ) Law-enforcement may have to be careful not to provoke the commission of a crime by someone who would not normally be inclined to do so ."
+  },
+  {
+   "id": "V171",
+   "case_id": "5eb29889c9e77c0008d944dd",
+   "page": "Djibouti",
+   "claim": "The north of the Gulf of Stedman was called Obock .",
+   "record_true": "`` From 1862 until 1894 , the land to the north of the Gulf of Stedman was called `` '' Obock '' '' . ''",
+   "record_false": "`` From 1862 until 1894 , the land to the north of the Gulf of Tadjoura was called `` '' Obock '' '' . ''",
+   "other": "The majority of local residents speak Somali ( 524,000 speakers ) and Afar ( 306,000 speakers ) as a first language ."
+  },
+  {
+   "id": "V172",
+   "case_id": "5ec284fec9e77c0008417754",
+   "page": "James Horner",
+   "claim": "James Horner is a mainstream composer .",
+   "record_true": "His first major film score was for the 1979 film The Lady in Red , but did not establish himself as a mainstream composer until he worked on the 1982 film Star Trek II : The Wrath of Khan .",
+   "record_false": "His first major score was in 1979 for The Lady in Red , but he did not establish himself as an eminent film composer until his work on the 1982 film Star Trek II : The Wrath of Khan .",
+   "other": "For example , his scores from Star Trek II : The Wrath of Khan and Star Trek III : The Search for Spock include excerpts from Prokofiev 's Alexander Nevsky and Romeo and JulietAlan Rogers , `` My Favourite Scenes–1938 '' in Reel Music , 4 Nov. 2011.. ; the famous action ostinato from Aliens is originally from WolfenJames Southall , `` Wolfen '' in Movie Wave , 11 Dec. 2016.. ; the heroic theme from Willow is based on that of Robert Schumann 's Rhenish Symphony ; and the climactic battle scene in Glory includes excerpts from Wagner and Orff ."
+  },
+  {
+   "id": "V173",
+   "case_id": "5ebbf32ac9e77c0009294d13",
+   "page": "Rob Bourdon",
+   "claim": "Rob Bourdon was a co-founding member of Linkin Park .",
+   "record_true": "Robert Gregory Bourdon ( born January 20 , 1979 ) is an American musician , best known as the drummer and co-founding member of the American rock band Linkin Park .",
+   "record_false": "Robert Gregory Bourdon ( born January 20 , 1979 ) is an American musician , best known as the drummer and founding member of the American rock band Linkin Park .",
+   "other": "The band debuted with Hybrid Theory in 2000 and went on to become one of the most successful mainstream rock acts of the 2000s , releasing four other studio albums : Meteora , Minutes to Midnight , A Thousand Suns and Living Things , as well as a series of remix , compilation and live albums."
+  },
+  {
+   "id": "V174",
+   "case_id": "5ece9461c9e77c000846619c",
+   "page": "Bradley Chubb",
+   "claim": "Bradley Chubb 's first career sack was on Seahawks ’ quarterback Russell Wilson .",
+   "record_true": "He made his first career sack with teammate Darian Stewart on Seahawks ’ quarterback Russell Wilson for a six-yard loss during the first quarter .",
+   "record_false": "He made his first career sack with teammate Darian Stewart on Seahawks ’ defensive Russell Westbrook for a six-yard loss during the first quarter .",
+   "other": "He played college football at University of North Carolina."
+  },
+  {
+   "id": "V175",
+   "case_id": "5ea2d97bc9e77c0009cda46a",
+   "page": "Rocky Mountain spotted fever",
+   "claim": "African-Caribbean ancestry may predispose one to Rocky Mountain spotted fever .",
+   "record_true": "Host factors associated with severe or fatal Rocky Mountain spotted fever include advanced age , male sex , African-Caribbean race , chronic alcohol abuse , and glucose-6-phosphate dehydrogenase ( G6PD ) deficiency .",
+   "record_false": "Host factors associated with severe or fatal Rocky Mountain spotted fever include advanced age , male sex , African-American race , chronic alcohol abuse , and glucose-6-phosphate dehydrogenase ( G6PD ) deficiency .",
+   "other": "Rickettsiae are transmitted to a vertebrate host through saliva while a tick is feeding ."
+  },
+  {
+   "id": "V176",
+   "case_id": "5eb29889c9e77c0008d94148",
+   "page": "Radamel Falcao",
+   "claim": "George King , Radamel Falcao 's great-grandfather , emigrated from Burn near Selby .",
+   "record_true": "He is partially of English descent ; George King , one of his great-grandfathers , emigrated from the North Yorkshire village of Burn near Selby in 1932 to work as an accountant for the United Fruit Company in Colombia .",
+   "record_false": "He is partially of English descent ; George King , one of his great-grandfathers , emigrated from the North Yorkshire town of Selby near York in 1932 to work as an accountant for the United Fruit Company in Colombia .",
+   "other": "Falcao made his debut at a World Cup against Japan on 2018 with Colombia losing 1–2 ."
+  },
+  {
+   "id": "V177",
+   "case_id": "5ec55990c9e77c000842d535",
+   "page": "Tracy Lawrence",
+   "claim": "Tracy Lawrence 's album was nominated for a Grammy in 2009 .",
+   "record_true": "The album got a 2009 Grammy Award nomination for Grammy Award for Best Southern , Country or Bluegrass Gospel Album .",
+   "record_false": "Country Standard Time reviewer Jessica Phillips also thought that the lyrics of the album were `` positive '' and `` uplifting '' , comparing the disc favorably to Randy Travis 's gospel albums .",
+   "other": "The album included one single , `` Pills '' ."
+  },
+  {
+   "id": "V178",
+   "case_id": "5ebe6f29c9e77c00084073fd",
+   "page": "Denzel Curry",
+   "claim": "Denzel Curry 's Uh Huh ( song ) features Jay IDK .",
+   "record_true": "On March 16 , 2018 , he uploaded the song `` Uh Huh , '' once again featuring Jay IDK , onto his official YouTube channel .",
+   "record_false": "On March 16 , 2018 , he uploaded the song `` Uh Huh , '' once again featuring IDK , onto his official YouTube channel .",
+   "other": "He has gone on to release two more projects , Imperial on March 9 , 2016 , and Ta13oo on July 27 , 2018 , which debuted at number 28 on the Billboard 200 chart."
+  },
+  {
+   "id": "V179",
+   "case_id": "5ebbf32bc9e77c00092957b5",
+   "page": "Garfield-COLON- A Tail of Two Kitties",
+   "claim": "Odie also discovers the mix-up and goes to the castle in Garfield : A Tail of Two Kitties .",
+   "record_true": "Jon and Odie discover the mix-up and go to the castle , which coincidentally Liz is also visiting .",
+   "record_false": "Jon and Death discover the mix-up and go to the castle , which coincidentally Liz is also visiting .",
+   "other": "Garfield : A Tail of Two Kitties is a 2006 comedy film directed by Tim Hill and written by Joel Cohen and Alec Sokolow ."
+  },
+  {
+   "id": "V180",
+   "case_id": "5ed7ad02c9e77c00084a6dfb",
+   "page": "Barter",
+   "claim": "Some economies barter sheep or cattle .",
+   "record_true": "However , some barter economies rely on durable goods like sheep or cattle for this purpose .",
+   "record_false": "However , some barter economies rely on durable goods like pigs or cattle for this purpose .",
+   "other": "BBX Exchange is the largest and covers 14 counrties with 100,000 users ( www.bbxworld.com ) , and Bartercard , founded in 1991 , has offices in the United Kingdom , United States , Cyprus , UAE and Thailand ."
+  },
+  {
+   "id": "V181",
+   "case_id": "5ece9464c9e77c0008467aa0",
+   "page": "Saving Mr. Banks",
+   "claim": "The character , Helen Goff , uses her father 's Christian name .",
+   "record_true": "Disney learns that Travers writes under a pen name , taken from her father 's Christian name , and that her real name is Helen Goff .",
+   "record_false": "Disney learns that Travers writes under a pen name and that her real name is Helen Goff , taken from her father 's surname .",
+   "other": "The film itself was named one of the ten best films of 2013 by the National Board of Review and the American Film Institute , and was also commercially successful , grossing $ 118 million at the worldwide box office."
+  },
+  {
+   "id": "V182",
+   "case_id": "5ec7d50dc9e77c0008441cd7",
+   "page": "Malibu, California",
+   "claim": "Whites and Latinos makes up 91.5 % of Malibu 's population .",
+   "record_true": "The racial makeup of Malibu was 11,565 ( 91.5 % ) White including Latino , 148 ( 1.2 % ) African American , 20 ( 0.2 % ) Native American , 328 ( 2.6 % ) Asian , 15 ( 0.1 % ) Pacific Islander , 182 ( 1.4 % ) from other races , and 387 ( 3.1 % ) from two or more races .",
+   "record_false": "The racial makeup of Malibu was 11,565 ( 91.5 % ) White , 148 ( 1.2 % ) African American , 20 ( 0.2 % ) Native American , 328 ( 2.6 % ) Asian , 15 ( 0.1 % ) Pacific Islander , 182 ( 1.4 % ) from other races , and 387 ( 3.1 % ) from two or more races .",
+   "other": "Malibu was originally settled by the Chumash , Native Americans whose territory extended loosely from the San Joaquin Valley to San Luis Obispo to Malibu , as well as several islands off the southern coast of California ."
+  },
+  {
+   "id": "V183",
+   "case_id": "5ebe6f2fc9e77c0008407d83",
+   "page": "Vol. 3-COLON- -LRB-The Subliminal Verses-RRB-",
+   "claim": "The Subliminal Verses is Slipknot 's number four album .",
+   "record_true": "3 : ( The Subliminal Verses ) is the fourth studio album by American metal band Slipknot .",
+   "record_false": "3 : ( The Subliminal Verses ) is the third studio album by American metal band Slipknot .",
+   "other": "3 The Subliminal Verses is the third major label studio album by American heavy metal band Slipknot ."
+  },
+  {
+   "id": "V184",
+   "case_id": "5ee3949bc9e77c0008ccfdf7",
+   "page": "Bengal tiger",
+   "claim": "Hazaribag Wildlife Sanctuary is one of the tropical dry forest TCUs where Bengal tigers are preserved .",
+   "record_true": "TCUs in tropical dry forest include Hazaribag Wildlife Sanctuary , Nagarjunsagar-Srisailam Tiger Reserve , Kanha-Indravati corridor , Orissa dry forests , Panna National Park , Melghat Tiger Reserve and Ratapani Tiger Reserve .",
+   "record_false": "TCUs in tropical dry forest include Hazaribagh National Park , Nagarjunsagar-Srisailam Tiger Reserve , Kanha-Indravati corridor , Orissa dry forests , Panna National Park , Melghat Tiger Reserve and Ratapani Tiger Reserve .",
+   "other": "In the beginning of the 20th century , a male Bengal tiger was shot in central India with a head and body length of between pegs , a chest girth of , a shoulder height of and a tail length of , which was perhaps bitten off by a rival male ."
+  },
+  {
+   "id": "V185",
+   "case_id": "5ed4de09c9e77c000848a7f1",
+   "page": "2018–19 Toronto Raptors season",
+   "claim": "The Raptors and the Philadelphia 76ers are trailing 1-2 .",
+   "record_true": "and the Raptors are currently facing the Philadelphia 76ers in the Semifinals , currently trailing the series 1–2 .",
+   "record_false": "and the Raptors are currently facing the Philadelphia 76ers in the Semifinals , with the series tied 2–2 .",
+   "other": "They will be making their first NBA Finals appearance against the two-time defending NBA champion Golden State Warriors."
+  },
+  {
+   "id": "V186",
+   "case_id": "5ee39419c9e77c0008ccfaaf",
+   "page": "Burj Khalifa",
+   "claim": "The Burj Khalifa is also called Burj Dubai .",
+   "record_true": "￼ It is also called `` Burj Dubai '' for being the tallest building in United Arab Emirates .",
+   "record_false": "￼ It is also called `` Burj Al Arab '' for being the tallest building in United Arab Emirates .",
+   "other": "The contract for building the cleaning machines was won by Australian company CoxGomyl , a manufacturer of building maintenance units."
+  },
+  {
+   "id": "V187",
+   "case_id": "5eafed80c9e77c0009ce1326",
+   "page": "Aaliyah discography",
+   "claim": "Aaliyah sold more than 20 million albums worldwide .",
+   "record_true": "As of December 2008 , she has sold 8.1 million albums in the United States and an estimated 24 to 32 million albums worldwide.  : //www.billboard.com/bbcom/thisday/ask-billboard-titanic-mid-90s-singers-tori-1003921966.story # /web/20100111174224/  : //www.billboard.com/articles/columns/chart-beat/267202/ask-billboard-how-popular-is-country-music",
+   "record_false": "As of December 2008 , she has sold 8.1 million albums in the United States and an estimated 18 million albums worldwide.  : //www.billboard.com/bbcom/thisday/ask-billboard-titanic-mid-90s-singers-tori-1003921966.story # /web/20100111174224/  : //www.billboard.com/articles/columns/chart-beat/267202/ask-billboard-how-popular-is-country-music",
+   "other": "Age Ai n't Nothing but a Number sold two million copies in the United States and was certified double Platinum by the Recording Industry Association of America ( RIAA ) ."
+  },
+  {
+   "id": "V188",
+   "case_id": "5ebbf32bc9e77c00092952a0",
+   "page": "Heropanti",
+   "claim": "Heropanti received positive reviews .",
+   "record_true": "Heropanti received mixed to positive reviews and positive reviews for tiger and kriti 's performance .",
+   "record_false": "Heropanti received mixed to negative reviews and positive reviews for tiger and kriti 's performance .",
+   "other": "Bollywood Hungama critic Taran Adarsh also gave the movie 3.5 stars , calling it an entertainer that hits the right notes ."
+  },
+  {
+   "id": "V189",
+   "case_id": "5ee39419c9e77c0008ccfa09",
+   "page": "University of Chicago Law School",
+   "claim": "University of Chicago Law School is number 4 among the best law schools in the U.S .",
+   "record_true": "The U.S. News & World Report ranks it fourth among U.S. law schools , and it is noted particularly for its influence on the economic analysis of law .",
+   "record_false": "The U.S. News & World Report ranks it fifth among U.S. law schools , and it is noted particularly for its influence on the economic analysis of law .",
+   "other": "University president William Rainey Harper requested assistance from the faculty of Harvard Law School in establishing a law school at Chicago , and Joseph Henry Beale , then a professor at Harvard , was given a two-year leave of absence to serve as the first Dean of the law school ."
+  },
+  {
+   "id": "V190",
+   "case_id": "5ec284ffc9e77c0008417b32",
+   "page": "Mahmoud Dahoud",
+   "claim": "Mahmoud Dahoud plays for Borussia Mönchengladbach .",
+   "record_true": "Mahmoud Dahoud ( born 1 January 1996 ) is a Syrian-born German footballer who plays as a midfielder in the German Bundesliga side Borussia Mönchengladbach and the German U21 team.",
+   "record_false": "Mahmoud Dahoud ( born 1 January 1996 ) is a Syrian-born German footballer who plays as a midfielder for Premiere League side Liverpool and the German U21 team.",
+   "other": "Dahoud was born in Amuda , a town with a Kurdish majority close to the Turkish border , he was taken to Germany as an infant by his parents , who left in 1996."
+  },
+  {
+   "id": "V191",
+   "case_id": "5ece9464c9e77c0008467b0a",
+   "page": "Joey Jordison",
+   "claim": "Slipknot has been a part of Joey Jordison 's life , but he needed to move on from it .",
+   "record_true": "This band has been my life for the last 18 years , but its time to move on .",
+   "record_false": "This band has been my life for the last 18 years , and I would never abandon it , or my fans .",
+   "other": "He performed in several bands until joining in the summer of 1995 the group The Pale Ones , which would later change their name to Slipknot ."
+  },
+  {
+   "id": "V192",
+   "case_id": "5ed7ad02c9e77c00084a6db0",
+   "page": "East New York, Brooklyn",
+   "claim": "Linden Boulevard is on Cypress Hills ' South .",
+   "record_true": "Cypress Hills is bordered by Highland Park Boulevard and Jamaica Avenue on the north , Eldert Lane on the east , Linden Boulevard on the south , and Pennsylvania Ave on the west .",
+   "record_false": "Cypress Hills is bordered by Highland Park Boulevard and Jamaica Avenue on the north , Eldert Lane on the east , Atlantic Avenue on the south , and Pennsylvania Ave on the west .",
+   "other": "Its boundaries moving clockwise are : Linden Boulevard to the north ; Betts Creek and Fountain Avenue to the east ; Gateway National Recreation Area to the south ; and Schenck Avenue and Hendrix Creek to the west ."
+  },
+  {
+   "id": "V193",
+   "case_id": "5ed7ad03c9e77c00084a78b6",
+   "page": "2C-B",
+   "claim": "There are over three side effects to the drug 2C-B .",
+   "record_true": "Possible side effects include : mild diarrhea , gas , coughing , and nausea .",
+   "record_false": "Possible side effects include : mild diarrhea , gas , and nausea .",
+   "other": "2C-B is sold as a white powder sometimes pressed in tablets or gel caps and is referred to on the street as 'Rusko ' , 'Bees ' , or 'Nexus ' ."
+  },
+  {
+   "id": "V194",
+   "case_id": "5ebe6f2fc9e77c0008408239",
+   "page": "David O'Leary",
+   "claim": "David O'Leary moved to Dublin when he was more than 7 seven years old .",
+   "record_true": "O'Leary was born in Stoke Newington , London on 2 May 1958 and moved to live in Dublin at the age of eight.",
+   "record_false": "O'Leary was born in Stoke Newington , London on 2 May 1958 and moved to live in Dublin at the age of three.",
+   "other": "O'Leary was born in Stoke Newington , London on 2 May 1958 and moved to live in Dublin at the age of thirteen."
+  },
+  {
+   "id": "V195",
+   "case_id": "5ebe6f2fc9e77c0008407d5a",
+   "page": "Bicentennial Man -LRB-film-RRB-",
+   "claim": "The Bicentennial Man film has a rating below 37 % , and more than 94 reviews .",
+   "record_true": "The film holds a 36 % approval rating on Rotten Tomatoes based on 96 critical reviews , with an average rating of 4.8 out of 10 .",
+   "record_false": "The film holds a 37 % approval rating on Rotten Tomatoes with 35 out of 93 critics giving it a positive review , with an average rating of 4.8 out of 10 .",
+   "other": "Andrew dies while listening to the broadcast despite his life support , and Portia orders their nurse Galatea , a now recognizably-human android , to unplug her life support , ( after Galatea says quotes `` as the once great Andrew Martin once said 'one is glad to be of service ' ) The movie ends as Portia dies hand-in-hand with Andrew after she whispers `` See you soon '' to him."
+  },
+  {
+   "id": "V196",
+   "case_id": "5ec7d50ec9e77c0008442e83",
+   "page": "Coraline",
+   "claim": "Mr. Bobo is the circus performer in Coraline .",
+   "record_true": "Mr. Bobo – A retired circus performer living in the flat above Coraline 's ; he is commonly referred to as the Crazy Old Man Upstairs .",
+   "record_false": "Mr. Bobinsky – A retired circus performer living in the flat above Coraline 's ; he is commonly referred to as the Crazy Old Man Upstairs .",
+   "other": "`` coraline is happy when she sees her father after 7.8 years : D.Despite these warnings , Coraline decides to unlock the door when she is home by herself ."
+  },
+  {
+   "id": "V197",
+   "case_id": "5ee39419c9e77c0008ccf7d4",
+   "page": "Tenth Doctor",
+   "claim": "The Tenth/Eleventh and Twelfth Doctors had similar characteristics .",
+   "record_true": "The depictions of the personalities of the Tenth/Eleventh and Twelfth Doctors shared certain similarities e.g . both being youthful , energetic , friendly , childlike , `` good boyfriend Doctors '' , as Steven Moffat described them and , according to Mark Gatiss `` very human Doctors '' when compared to other incarnations.",
+   "record_false": "The depictions of the personalities of the Tenth and Eleventh Doctors shared certain similarities e.g . both being youthful , energetic , friendly , childlike , `` good boyfriend Doctors '' , as Steven Moffat described them and , according to Mark Gatiss `` very human Doctors '' when compared to other incarnations.",
+   "other": "In finale episodes `` The Stolen Earth '' and `` Journey 's End '' ( which cross over with spin-offs Torchwood and The Sarah Jane Adventures ) , the Doctor and Donna reunite with former companions Rose , Sarah Jane , Martha , Jack , and Mickey to save the universe from Davros ( Julian Bleach ) , the creator of the Daleks ."
+  },
+  {
+   "id": "V198",
+   "case_id": "5ede072fc9e77c00084d2e6c",
+   "page": "St. George, Utah",
+   "claim": "In downtown St. George Utah , low rise buildings with a minimum of four stories or less are becoming common .",
+   "record_true": "However , low rise buildings of four to five stories are becoming more common in the downtown area .",
+   "record_false": "However , low rise buildings of about five stories or so are becoming more common in the downtown area .",
+   "other": "A significant portion of the over 65 population is `` snow birds '' , who live in St. George during the winter months."
+  },
+  {
+   "id": "V199",
+   "case_id": "5eafed80c9e77c0009ce1468",
+   "page": "Segunda Divisi�n",
+   "claim": "Movistar+ exclusively broadcasts all LaLiga2 matches of the Segunda Division .",
+   "record_true": "* Canal+ Liga 2 ( Movistar+ ) exclusively broadcast all LaLiga2 matches .",
+   "record_false": "* Movistar+ exclusively broadcast the best match of LaLiga2 on sunday and the new spanish channel GOL broadcast 4 matches free of charge per week .",
+   "other": "Mexico : SKY M�xico has exclusive rights to broadcast live two matches . *"
+  },
+  {
+   "id": "V200",
+   "case_id": "5ee3949bc9e77c0008ccfe9d",
+   "page": "Maltese language",
+   "claim": "`` Friġġ '' is a word of Germanic or assimilated Latin origin .",
+   "record_true": "Words from English of Germanic or assimilated Latin origin are pluralized by adding either an `` -s '' or `` -jiet '' , for example friġġ , friġis from the word fridge .",
+   "record_false": "Words of English origin are pluralized by adding either an `` -s '' or `` -jiet '' , for example friġġ , friġis from the word fridge .",
+   "other": "Many examples of written Maltese exist from before this period , always in the Latin alphabet , `` Il Cantilena '' being the earliest example of written Maltese."
+  }
+ ]
+}
