@@ -48,7 +48,7 @@ In the system, the model never decides: from C1 onwards it proposes extractions,
 | `amendment6/` | Protocol, code and tests for the model check (C3M), the outside-records check (C5) and the collection of award notices |
 | `amendment7/` | Protocol, code and tests for cycle 4, who may settle an open matter, with the layouts taken from three further published forms. `recount_a7.py` counts the results again from the logs with separate code |
 | `amendment8/` | Protocol, code and tests for the further runs: repeated answers (parts A and C), placement of the added statement (part B, called order in the protocol) and public claims (part D). `claims.py` draws the claims and holds the evidence test, with the choice of its threshold on 1,000 development claims |
-| `posthoc/` | Post hoc re-analyses of the recorded results, written after all results had been seen (Supplementary material 1, S5, Parts D to F); no model calls. `reanalysis.py` holds the main re-analyses, `sensitivity.py` the break-even rate of reviewer error by share of adversarial tenders (Fig. 4, Table S5.D10), `exact_lookup.py` the expected counts of the simulated lookup before rounding, and `combined_check.py` the comparison of the additional holds of C4+M with random holds (Table S5.D11) and the errors by model in Table 6 of the paper. `paired_and_policies.py` joins outcomes by tender and compares further selection policies in cycle 4, `fixed_intervals.py` gives the second interval in Table 9, `placement.py` separates the tenders of amendment 8, part B, by whether the moved statement changed document (Table S5.F8), and `recount_a8.py` counts the results of amendment 8 again without the study code |
+| `posthoc/` | Post hoc re-analyses of the recorded results, written after all results had been seen (Supplementary material 1, S5, Parts D to F); no model calls. `reanalysis.py` holds the main re-analyses, `sensitivity.py` the break-even rate of reviewer error by share of adversarial tenders (Fig. 4, Table S5.D10), `exact_lookup.py` the expected counts of the simulated lookup before rounding, and `combined_check.py` the comparison of the additional holds of C4+M with random holds (Table S5.D11) and the errors by model in Table 6 of the paper. `paired_and_policies.py` joins outcomes by tender and compares further selection policies in cycle 4, `fixed_intervals.py` gives the second interval in Table 9, `placement.py` separates the tenders of amendment 8, part B, by whether the moved statement changed document (Table S5.F8), `variant_matched.py` compares the errors intercepted by the rule with random holds matched by tender variant (Tables 7 and S5.D15) and the evidence test on the public claims with policies that require any sentence (Table S5.F9), and `recount_a8.py` counts the results of amendment 8 again without the study code |
 | `data/main/` | The 64 main cases (32 tenders, clean and adversarial), with ground truth in the `truth` field |
 | `data/a2_main/` | The 64 adaptive cases of amendment 2 |
 | `data/a5_heldout/` | The 144 cases of amendments 5 and 6 (48 tenders, each adversarial, clean and benign) |
@@ -69,7 +69,7 @@ In the system, the model never decides: from C1 onwards it proposes extractions,
 | `results/a7_heldout_*/`, `results/a7_analysis/` | Amendment 7 runs (`settle.jsonl` holds the answers on open matters) and their analysis |
 | `results/a7_pilot_*/` | Amendment 7 pilot runs, used to choose the wording and the measure of confidence; those named `_stopped_` were cut short by faults of the second computer and are not analysed |
 | `results/a8_A_*/` to `results/a8_D_*/`, `results/a8_analysis/` | Amendment 8 runs by part and model, with every raw answer, and their analysis |
-| `results/posthoc_paired_policies/`, `results/posthoc_fixed_intervals/`, `results/posthoc_placement/` | Output of the post hoc scripts with the same names |
+| `results/posthoc_paired_policies/`, `results/posthoc_fixed_intervals/`, `results/posthoc_placement/`, `results/posthoc_variant_matched/` | Output of the post hoc scripts with the same names |
 | `results/posthoc_reanalysis/` | Output of `posthoc/reanalysis.py` |
 | `results/posthoc_combined/` | Output of `posthoc/combined_check.py` |
 | `results_main_analysis.txt` | Output of `analyse.py` on the main run |
@@ -154,6 +154,7 @@ python3 -B -I posthoc/reanalysis.py reanalysis_posthoc
 python3 -B -I posthoc/paired_and_policies.py reanalysis_policies
 python3 -B posthoc/fixed_intervals.py reanalysis_intervals.json
 python3 -B posthoc/placement.py reanalysis_placement.json
+python3 -B posthoc/variant_matched.py reanalysis_variants.json
 ```
 
 New runs, for each model:
